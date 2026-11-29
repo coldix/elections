@@ -1,0 +1,26 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Jade Tyrrell
+  party: labor
+  contest: lane-cove
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-11-27'
+    source:
+      url: https://www.theguardian.com/australia-news/2026/nov/28/nsw-labor-is-trampling-over-party-principles-with-preselections-by-captains-call-members-say
+      publisher: The Guardian
+      title: "NSW Labor is 'trampling over party principles' with preselections by captain's call, members say"
+      published: '2026-11-27'
+      accessed: '2026-11-30'
+    note: Premier Chris Minns announced the commercial litigator as Labor's candidate for
+      Lane Cove on 27 Nov 2026. The report says her nomination has been sent to Labor's
+      national executive, so she is recorded as announced, not yet formally endorsed. NSW
+      Labor's site also has a candidate page for her (checked 30 Nov 2026). She replaces
+      Vivienne Moxham-Hall, who withdrew her nomination in November.
+  links:
+  - url: https://www.nswlabor.org.au/jade_tyrrell
+    kind: party-profile
+  - url: https://www.theguardian.com/australia-news/2026/nov/28/nsw-labor-is-trampling-over-party-principles-with-preselections-by-captains-call-members-say
+    kind: news

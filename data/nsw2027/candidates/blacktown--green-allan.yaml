@@ -1,0 +1,24 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Allan Green
+  party: liberal
+  contest: blacktown
+  chamber: assembly
+  status: endorsed
+  background: Blacktown City Councillor for more than two decades; former high school teacher.
+  history:
+  - status: endorsed
+    date: '2026-11-30'
+    source:
+      url: https://nswliberal.org.au/allan-green
+      publisher: Liberal Party NSW
+      title: Allan Green is your Liberal candidate for Blacktown
+      accessed: '2026-11-30'
+    note: NSW Liberal candidate page (also listed as "Liberal for Blacktown" on the State
+      Liberals page). No announcement date given, so the access date is used. Opened via
+      headless Chrome because the site blocks plain requests.
+  links:
+  - url: https://nswliberal.org.au/allan-green
+    kind: party-profile
+  - url: https://nswliberal.org.au/state-liberals
+    kind: party

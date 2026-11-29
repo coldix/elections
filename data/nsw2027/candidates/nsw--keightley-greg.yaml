@@ -1,0 +1,21 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Greg Keightley
+  party: animal-justice
+  contest: nsw
+  chamber: council
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-11-30'
+    source:
+      url: https://nsw.animaljusticeparty.org/greg_keightley
+      publisher: Animal Justice Party NSW
+      title: Greg Keightley - Animal Justice Party NSW
+      accessed: '2026-11-30'
+    note: Listed under Upper House Candidates on the Animal Justice Party NSW 2027 state election pages. No ticket position is given. No announcement date given, so the access date is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/greg_keightley
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

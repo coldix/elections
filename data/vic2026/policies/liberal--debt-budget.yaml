@@ -76,3 +76,26 @@ policy:
       title: A better future for Melbourne Market
       published: '2026-10-21'
       accessed: '2026-10-26'
+  - id: liberal-debt-asset-recycling-2026-11
+    statement: >-
+      In its pre-election costings (26 Nov 2026) the Coalition would lease Melbourne Water's Eastern and Western sewage treatment plants under an Asset Recycling Program that also includes government land sales. The PBO estimates the program would bring about $13.63 billion to the state by 2030–31. Jess Wilson said household water bills would not rise and rejected calling a long-term lease privatisation. The same costings restate the cash surplus target as the 2032–33 financial year.
+    kind: costed_measure
+    fiscal:
+      taxpayer_label: Debt / interest
+      amount_aud: 13630000000
+      amount_display: $13.63 billion to 2030–31 (PBO estimate)
+      timeframe: 2026–27 to 2030–31
+      financing: unspecified
+      pbo_status: pbo_costed
+      pbo_ref:
+        url: https://static.pbo.vic.gov.au/v3/2026_election/files/9825/Election%20Platform%20Assessment%20-%20Liberals%20and%20Nationals.pdf
+        publisher: Parliamentary Budget Office (Victoria)
+        title: Election Platform Assessment - Liberal and National Parties Victoria
+        published: '2026-11-26'
+        accessed: '2026-11-30'
+    source:
+      url: https://www.abc.net.au/news/2026-11-26/coalition-costings-victorian-state-election-2026/107430554
+      publisher: ABC News
+      title: Coalition unveils plans to partly privatise Melbourne's sewerage and axe level crossing removals
+      published: '2026-11-26'
+      accessed: '2026-11-30'

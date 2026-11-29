@@ -1,0 +1,21 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Ellie Robertson
+  party: animal-justice
+  contest: holsworthy
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-11-30'
+    source:
+      url: https://nsw.animaljusticeparty.org/ellie_robertson
+      publisher: Animal Justice Party NSW
+      title: Ellie Robertson - Animal Justice Party NSW
+      accessed: '2026-11-30'
+    note: Animal Justice Party NSW candidate page says she is standing for the electorate of Holsworthy. No announcement date given, so the access date is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/ellie_robertson
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

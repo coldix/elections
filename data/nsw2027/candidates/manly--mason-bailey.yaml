@@ -4,7 +4,7 @@ candidate:
   party: animal-justice
   contest: manly
   chamber: assembly
-  status: announced
+  status: endorsed
   history:
   - status: announced
     date: '2026-10-30'
@@ -17,3 +17,17 @@ candidate:
     note: Named as the Animal Justice Party candidate for Manly and spoke at a Meet the
       Candidates forum. Not yet confirmed on the AJP NSW candidates page, which listed no
       candidates when checked on 25 Nov 2026.
+  - status: endorsed
+    date: '2026-11-30'
+    source:
+      url: https://nsw.animaljusticeparty.org/bailey_mason_2027
+      publisher: Animal Justice Party NSW
+      title: Bailey Mason - Animal Justice Party NSW
+      accessed: '2026-11-30'
+    note: Animal Justice Party NSW candidate page now names him as the party's candidate for
+      Manly. No announcement date given, so the access date is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/bailey_mason_2027
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

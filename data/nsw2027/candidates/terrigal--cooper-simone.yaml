@@ -1,0 +1,21 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Simone Cooper
+  party: animal-justice
+  contest: terrigal
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-11-30'
+    source:
+      url: https://nsw.animaljusticeparty.org/simone_cooper
+      publisher: Animal Justice Party NSW
+      title: Simone Cooper - Animal Justice Party NSW
+      accessed: '2026-11-30'
+    note: Animal Justice Party NSW candidate page names her as the party's candidate for Terrigal. No announcement date given, so the access date is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/simone_cooper
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

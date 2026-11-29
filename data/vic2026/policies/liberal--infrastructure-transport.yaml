@@ -56,3 +56,26 @@ policy:
       title: "Next Stop: Reconnecting the Wimmera and Mallee by rail"
       published: '2026-10-19'
       accessed: '2026-10-19'
+  - id: liberal-infra-level-crossings-2026-11
+    statement: >-
+      In its pre-election costings (26 Nov 2026) the Coalition would cancel the planned level crossing removals at Yarraville, Spotswood and along the Upfield line in Brunswick and Parkville, and delay the Seaford removals beyond 2030. Wilson said breaking the existing Yarraville and Spotswood contracts would cost $90 million. The PBO puts the total saving at about $2.13 billion.
+    kind: costed_measure
+    fiscal:
+      taxpayer_label: Upfront capital
+      amount_aud: 2127700000
+      amount_display: $2.13 billion saving (PBO estimate, including $90 million contract break cost)
+      timeframe: Total estimated investment
+      financing: taxpayer
+      pbo_status: pbo_costed
+      pbo_ref:
+        url: https://static.pbo.vic.gov.au/v3/2026_election/files/9825/Election%20Platform%20Assessment%20-%20Liberals%20and%20Nationals.pdf
+        publisher: Parliamentary Budget Office (Victoria)
+        title: Election Platform Assessment - Liberal and National Parties Victoria
+        published: '2026-11-26'
+        accessed: '2026-11-30'
+    source:
+      url: https://www.abc.net.au/news/2026-11-26/coalition-costings-victorian-state-election-2026/107430554
+      publisher: ABC News
+      title: Coalition unveils plans to partly privatise Melbourne's sewerage and axe level crossing removals
+      published: '2026-11-26'
+      accessed: '2026-11-30'
