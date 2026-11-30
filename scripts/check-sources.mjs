@@ -82,7 +82,8 @@ async function probe(url) {
       headers,
     });
     // Many news CDNs reject HEAD or bot-block it — retry GET once.
-    if (res.status === 405 || res.status === 501 || res.status === 403 || res.status === 401) {
+    // Some PDF servers (e.g. Vic PBO) answer 404 to HEAD but serve the file on GET.
+    if (res.status === 405 || res.status === 501 || res.status === 403 || res.status === 401 || res.status === 404) {
       res = await fetch(url, {
         method: "GET",
         redirect: "follow",
