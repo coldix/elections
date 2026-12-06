@@ -1,0 +1,41 @@
+policy:
+  party: nationals
+  issue: immigration
+  headline: Cut net overseas migration to 100,000; cap it below new home completions
+  claims:
+    - id: nats-nom-100k
+      statement: >-
+        The Nationals plan would cut net overseas migration to 100,000 a year for two years,
+        levelling out at around 160,000 in year four, and cap net overseas migration each year
+        below the number of new homes completed.
+      kind: pledge
+      source:
+        url: https://nationalsplan.org.au/our-plan/migration/
+        publisher: The Nationals
+        title: Less Migration and More Homes
+        published: 2026-10-08
+        accessed: 2026-12-07
+    - id: nats-temp-visas-students
+      statement: >-
+        The plan would reduce temporary visa holders by around 650,000 over four years
+        (excluding visitors and New Zealanders), reduce annual international student
+        commencements by 55,000 and abolish Temporary Graduate Visas, while keeping the
+        permanent program capped at 185,000 places a year.
+      kind: pledge
+      source:
+        url: https://nationalsplan.org.au/our-plan/migration/
+        publisher: The Nationals
+        title: Less Migration and More Homes
+        published: 2026-10-08
+        accessed: 2026-12-07
+    - id: nats-regional-humanitarian
+      statement: >-
+        The plan would protect regional migration programs that support agriculture, health,
+        tourism and hospitality, and cut the humanitarian intake to 10,000 places a year.
+      kind: pledge
+      source:
+        url: https://nationalsplan.org.au/our-plan/migration/
+        publisher: The Nationals
+        title: Less Migration and More Homes
+        published: 2026-10-08
+        accessed: 2026-12-07

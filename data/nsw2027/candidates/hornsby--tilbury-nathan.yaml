@@ -1,0 +1,22 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Nathan Tilbury
+  party: independent
+  contest: hornsby
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-02'
+    source:
+      url: https://galstoncommunity.com.au/tilbury-runs-hornsby-state-election/
+      publisher: Galston, Glenorie & Hills Rural Community News
+      title: Clr Nathan Tilbury Running as Independent for State Election in Hornsby
+      published: '2026-12-02'
+      accessed: '2026-12-07'
+    note: Statement by Cr Nathan Tilbury, Hornsby Shire councillor, announcing he will run as an independent
+      for Hornsby at the 13 March 2027 state election. His campaign site (nathantilbury4hornsby.com) also
+      states he is running as an independent for Hornsby.
+  links:
+  - url: https://www.nathantilbury4hornsby.com/
+    kind: campaign-site

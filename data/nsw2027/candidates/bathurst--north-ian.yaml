@@ -1,0 +1,18 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Ian North
+  party: one-nation
+  contest: bathurst
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-04'
+    source:
+      url: https://www.dailyliberal.com.au/story/9403325/one-nation-names-peter-rothwell-as-dubbo-candidate-for-2027/
+      publisher: Daily Liberal
+      title: One Nation names Peter Rothwell as Dubbo candidate for 2027
+      published: '2026-12-04'
+      accessed: '2026-12-07'
+    note: The Daily Liberal reports former Bathurst mayor Ian North as One Nation's newly announced Bathurst
+      candidate, appearing with NSW leader Mike Newman in Orange on 5 Dec 2026.

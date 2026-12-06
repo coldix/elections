@@ -1,0 +1,23 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Kenneth Kolloen
+  party: socialist-alliance
+  contest: blue-mountains
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-07'
+    source:
+      url: https://socialist-alliance.org/candidates/kenneth-kolloen-blue-mountains
+      publisher: Socialist Alliance
+      title: Kenneth Kolloen for Blue Mountains
+      accessed: '2026-12-07'
+    note: Socialist Alliance candidate page states he is the Socialist Alliance candidate for Blue Mountains;
+      also listed under Legislative Assembly on the NSW 2027 campaign page (accessed 7 Dec 2026). No announcement
+      date given, so the access date is used.
+  links:
+  - url: https://socialist-alliance.org/candidates/kenneth-kolloen-blue-mountains
+    kind: party-profile
+  - url: https://socialist-alliance.org/elections/people-planet-before-profit-2027-nsw-election-campaign
+    kind: party

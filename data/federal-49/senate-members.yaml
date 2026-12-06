@@ -375,14 +375,19 @@ senate_members:
   term_status: continuing
   term_note: State term ends 30 June 2031; not ordinarily up at the next half-Senate election.
   handbook_url: https://handbook.aph.gov.au/Parliamentarian/250026
-- name: Jonno Duniam
+- name: Sarah Courtney
   party: liberal
   state: tas
   parliament: 48
   end_term: 2028
   term_status: up
-  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election.
-  handbook_url: https://handbook.aph.gov.au/Parliamentarian/263418
+  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election. Chosen by the Parliament of Tasmania on 26 Nov 2026 (section 15) to fill Jonno Duniam's casual vacancy (resigned).
+  handbook_url: https://handbook.aph.gov.au/parliamentarians/325235
+  term_source:
+    url: https://handbook.aph.gov.au/voting/casual-vacancies
+    publisher: Parliament of Australia
+    title: Parliamentary Handbook — Casual Vacancies
+    accessed: '2026-12-07'
 - name: Josh Dolega
   party: labor
   state: tas
@@ -399,14 +404,19 @@ senate_members:
   term_status: continuing
   term_note: State term ends 30 June 2031; not ordinarily up at the next half-Senate election.
   handbook_url: https://handbook.aph.gov.au/Parliamentarian/JKM
-- name: Peter Stuart Whish-Wilson
+- name: Vanessa Elizabeth Bleyer
   party: greens
   state: tas
   parliament: 48
   end_term: 2028
   term_status: up
-  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election.
-  handbook_url: https://handbook.aph.gov.au/Parliamentarian/195565
+  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election. Chosen by the Parliament of Tasmania on 20 Aug 2026 (section 15) to fill Peter Whish-Wilson's casual vacancy (resigned).
+  handbook_url: https://handbook.aph.gov.au/parliamentarians/25813
+  term_source:
+    url: https://handbook.aph.gov.au/voting/casual-vacancies
+    publisher: Parliament of Australia
+    title: Parliamentary Handbook — Casual Vacancies
+    accessed: '2026-12-07'
 - name: Richard Dowling
   party: labor
   state: tas
@@ -431,14 +441,19 @@ senate_members:
   term_status: up
   term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election.
   handbook_url: https://handbook.aph.gov.au/Parliamentarian/300639
-- name: Wendy Askew
+- name: Chris Gatenby
   party: liberal
   state: tas
   parliament: 48
   end_term: 2028
   term_status: up
-  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election.
-  handbook_url: https://handbook.aph.gov.au/Parliamentarian/281558
+  term_note: State term ends 30 June 2028; ordinarily faces voters at the next half-Senate election. Chosen by the Parliament of Tasmania on 13 Aug 2026 (section 15) to fill Wendy Askew's casual vacancy (resigned).
+  handbook_url: https://handbook.aph.gov.au/parliamentarians/324140
+  term_source:
+    url: https://handbook.aph.gov.au/voting/casual-vacancies
+    publisher: Parliament of Australia
+    title: Parliamentary Handbook — Casual Vacancies
+    accessed: '2026-12-07'
 - name: Bridget McKENZIE
   party: nationals
   state: vic

@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Peter Rothwell
+  party: one-nation
+  contest: dubbo
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-04'
+    source:
+      url: https://www.dailyliberal.com.au/story/9403325/one-nation-names-peter-rothwell-as-dubbo-candidate-for-2027/
+      publisher: Daily Liberal
+      title: One Nation names Peter Rothwell as Dubbo candidate for 2027
+      published: '2026-12-04'
+      accessed: '2026-12-07'
+    note: The Daily Liberal reports One Nation has announced Peter (Pete) Rothwell, a Dubbo farmer and
+      VRA Rescue board director, as its Dubbo candidate, to be formally unveiled at an Orange event on
+      5 Dec 2026 with NSW leader Mike Newman.

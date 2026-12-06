@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Jen McDonald
+  party: labor
+  contest: cronulla
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-05'
+    source:
+      url: https://www.theleader.com.au/story/9401837/labor-names-jen-mcdonald-as-its-cronulla-election-candidate/
+      publisher: St George & Sutherland Shire Leader
+      title: Labor names Jen McDonald as its Cronulla election candidate
+      published: '2026-12-05'
+      accessed: '2026-12-07'
+    note: The Leader reports she has been named as the Labor candidate for Cronulla, quoting Premier Chris
+      Minns announcing her. Not yet on the NSW Labor candidates page (checked 7 Dec 2026), so recorded
+      as announced, as for other 2027 Labor candidates named by the Premier.

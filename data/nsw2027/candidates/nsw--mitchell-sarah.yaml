@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Sarah Mitchell
+  party: nationals
+  contest: nsw
+  chamber: council
+  ticket_position: 2
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-05'
+    source:
+      url: https://www.smh.com.au/politics/nsw/nsw-liberal-elder-damien-tudehope-secures-preselection-for-another-eight-year-term-20261205-p61jsq.html
+      publisher: The Sydney Morning Herald
+      title: NSW Liberal elder Damien Tudehope secures preselection for another eight-year term
+      published: '2026-12-05'
+      accessed: '2026-12-07'
+    note: Sitting MLC. The Herald reports Natalie Ward has been locked in at the top of the Coalition
+      upper house ticket, followed by senior Nationals frontbencher Sarah Mitchell.

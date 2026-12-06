@@ -1,0 +1,23 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Dianne Becker
+  party: animal-justice
+  contest: heathcote
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-07'
+    source:
+      url: https://nsw.animaljusticeparty.org/dianne_becker
+      publisher: Animal Justice Party NSW
+      title: Dianne Becker - Animal Justice Party NSW
+      accessed: '2026-12-07'
+    note: Animal Justice Party NSW candidate page for the 2027 state election, listed for Heathcote on
+      the party candidates index (accessed 7 Dec 2026). No announcement date given, so the access date
+      is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/dianne_becker
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

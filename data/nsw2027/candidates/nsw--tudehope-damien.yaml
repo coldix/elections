@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Damien Tudehope
+  party: liberal
+  contest: nsw
+  chamber: council
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-05'
+    source:
+      url: https://www.smh.com.au/politics/nsw/nsw-liberal-elder-damien-tudehope-secures-preselection-for-another-eight-year-term-20261205-p61jsq.html
+      publisher: The Sydney Morning Herald
+      title: NSW Liberal elder Damien Tudehope secures preselection for another eight-year term
+      published: '2026-12-05'
+      accessed: '2026-12-07'
+    note: Sitting MLC. The Herald reports he won Liberal Legislative Council preselection 40 votes to
+      25 over Blake Keating at West Gosford RSL on Saturday 5 Dec 2026, and that he and Scott Farlow will
+      take the third and fourth ticket positions (order between them not stated).

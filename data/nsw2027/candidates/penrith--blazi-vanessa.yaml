@@ -1,0 +1,23 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Vanessa Blazi
+  party: animal-justice
+  contest: penrith
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-07'
+    source:
+      url: https://nsw.animaljusticeparty.org/vanessa_blazi
+      publisher: Animal Justice Party NSW
+      title: Vanessa Blazi - Animal Justice Party NSW
+      accessed: '2026-12-07'
+    note: Animal Justice Party NSW candidate page for the 2027 state election, listed for Penrith on the
+      party candidates index (accessed 7 Dec 2026). The candidate page itself does not name the electorate;
+      Penrith is from the candidates index. No announcement date given, so the access date is used.
+  links:
+  - url: https://nsw.animaljusticeparty.org/vanessa_blazi
+    kind: party-profile
+  - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
+    kind: party

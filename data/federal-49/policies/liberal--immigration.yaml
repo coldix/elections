@@ -37,3 +37,17 @@ policy:
         title: Coalition Launches First Wave of Australian Values Migration Plan
         published: 2026-04-14
         accessed: 2026-10-05
+    - id: lib-australia-first-migration-plan-2026-10
+      statement: >-
+        The Liberals and Nationals' Australia-First Migration Plan would cut net overseas
+        migration to 100,000 a year for the first two years, levelling out at around 160,000 in
+        year four, reduce the stock of temporary visa holders by around 650,000 over four years,
+        and keep the permanent skilled program capped at 185,000 places a year, on a
+        budget-neutral basis.
+      kind: pledge
+      source:
+        url: https://www.angustaylor.com.au/media/liberals-and-nationals-australia-first-migration-plan-cut-the-numbers-raise-the-standards
+        publisher: Angus Taylor MP (Liberal leader, media release)
+        title: "Liberals and Nationals' Australia-First Migration Plan: Cut the numbers, raise the standards"
+        published: 2026-10-06
+        accessed: 2026-12-07
