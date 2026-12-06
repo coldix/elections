@@ -1,0 +1,31 @@
+id: roy-morgan-2026-11-30
+pollster: "Roy Morgan"
+commissioner: self
+commissioner_type: self
+fieldwork_start: 2026-11-16
+fieldwork_end: 2026-11-29
+sample_size: 2636
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Federal primary voting intention. Finding 10401. Two-week sample 16–29 Nov (no overlap with roy-morgan-2026-11-16). L-NP reported as Liberals 22.5% + Nationals 4%. Independent/Others 13%. Respondent-allocated 2PP L-NP 52.5–47.5 ALP and ALP 53.5–46.5 over One Nation not encoded. Supersedes roy-morgan-2026-11-16 in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 23.5
+  lnp: 26.5
+  onp: 21.5
+  grn: 15.5
+  others: 13
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.roymorgan.com/findings/10401-federal-voting-intention-november-30-2026
+    publisher: Roy Morgan
+    title: "Federal Vote: L-NP Coalition consolidates two-party preferred lead as Coalition in Victoria sweeps to landslide election win"
+    published: 2026-11-30
+    accessed: 2026-12-07
+  - url: https://www.pollbludger.net/2026/12/02/federal-polls-yougov-roy-morgan-essential-research-open-thread/
+    publisher: The Poll Bludger
+    title: "Federal polls: YouGov, Roy Morgan, Essential Research (open thread)"
+    published: 2026-12-02
+    accessed: 2026-12-07

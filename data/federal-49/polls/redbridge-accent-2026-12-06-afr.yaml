@@ -1,0 +1,31 @@
+id: redbridge-accent-2026-12-06-afr
+pollster: "RedBridge / Accent"
+commissioner: australian-financial-review
+commissioner_type: media
+fieldwork_start: 2026-11-23
+fieldwork_end: 2026-12-03
+sample_size: 3007
+design_effect: null
+mode: other
+population: australian-electors
+question_notes: "Federal primary voting intention, AFR/RedBridge/Accent final poll for 2026, published 6 Dec (AFR) and discussed by Poll Bludger 7 Dec. Primaries ALP 25, L/NP 25, ONP 28, GRN 14 per Poll Bludger; others 8 is the residual (sums to 100). Fieldwork dates: Poliwave and auspol tracker give 23 Nov–3 Dec; Poll Bludger says only 'Monday to Thursday' (ending Thu 3 Dec); the start date is therefore not firmly established. MoE ±1.9 per Nine/AFR. Interview mode not stated in accessible text (mode other = unspecified); undecided handling not stated. Respondent-allocated 2PP Coalition 56–44 over Labor, Coalition 52–48 and Labor 52–48 over One Nation not encoded. Supersedes redbridge-accent-2026-11-08-afr in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 25
+  lnp: 25
+  onp: 28
+  grn: 14
+  others: 8
+undecided_handling: not-stated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.pollbludger.net/2026/12/07/redbridge-group-labor-25-one-nation-28-coalition-25-open-thread/
+    publisher: The Poll Bludger
+    title: "RedBridge Group: Labor 25, One Nation 28, Coalition 25 (open thread)"
+    published: 2026-12-07
+    accessed: 2026-12-07
+  - url: https://www.afr.com/politics/federal/labor-hits-record-low-as-voters-warm-to-angus-taylor-20261206-p61k5l
+    publisher: Australian Financial Review
+    title: Labor hits record low as voters warm to Angus Taylor
+    published: 2026-12-06
+    accessed: 2026-12-07

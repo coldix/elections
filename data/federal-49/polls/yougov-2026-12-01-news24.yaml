@@ -1,0 +1,31 @@
+id: yougov-2026-12-01-news24
+pollster: YouGov
+commissioner: news24
+commissioner_type: media
+fieldwork_start: 2026-11-24
+fieldwork_end: 2026-12-01
+sample_size: 1520
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Federal primary voting intention (fortnightly News24 Pulse / YouGov). Fieldwork Tuesday–Tuesday 24 Nov–1 Dec; n=1520 per Poll Bludger (Polling Forecast lists 1,500; Poll Bludger figure used). Primaries ALP 24, L/NP 23, ONP 27, GRN 14 per Poll Bludger and Polling Forecast; others 12 is the residual. Previous-election-flows 2PP (50–50) and respondent-allocated Labor v One Nation 52–48 not encoded. Supersedes yougov-2026-11-17-news24 in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 24
+  lnp: 23
+  onp: 27
+  grn: 14
+  others: 12
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.pollbludger.net/2026/12/02/federal-polls-yougov-roy-morgan-essential-research-open-thread/
+    publisher: The Poll Bludger
+    title: "Federal polls: YouGov, Roy Morgan, Essential Research (open thread)"
+    published: 2026-12-02
+    accessed: 2026-12-07
+  - url: https://www.pollingforecast.com/au/polls/1001633
+    publisher: Polling Forecast
+    title: "YouGov Australia, 1 December 2026: Next federal election"
+    published: 2026-12-01
+    accessed: 2026-12-07
