@@ -20,9 +20,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare
+        # Original page (www.premier.vic.gov.au/labor-delivers-better-free-healthcare) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 18 October 2026.
+        url: "https://web.archive.org/web/20261018075004/https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare"
         publisher: Premier of Victoria
-        title: Labor Delivers Better, Free Healthcare
+        title: Labor Delivers Better, Free Healthcare (archived 18 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-health-hospital-certainty
@@ -38,9 +39,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare
+        # Original page (www.premier.vic.gov.au/labor-delivers-better-free-healthcare) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 18 October 2026.
+        url: "https://web.archive.org/web/20261018075004/https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare"
         publisher: Premier of Victoria
-        title: Labor Delivers Better, Free Healthcare
+        title: Labor Delivers Better, Free Healthcare (archived 18 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-health-new-capacity
@@ -57,9 +59,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare
+        # Original page (www.premier.vic.gov.au/labor-delivers-better-free-healthcare) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 18 October 2026.
+        url: "https://web.archive.org/web/20261018075004/https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare"
         publisher: Premier of Victoria
-        title: Labor Delivers Better, Free Healthcare
+        title: Labor Delivers Better, Free Healthcare (archived 18 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-health-paediatric-surgery
@@ -75,9 +78,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare
+        # Original page (www.premier.vic.gov.au/labor-delivers-better-free-healthcare) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 18 October 2026.
+        url: "https://web.archive.org/web/20261018075004/https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare"
         publisher: Premier of Victoria
-        title: Labor Delivers Better, Free Healthcare
+        title: Labor Delivers Better, Free Healthcare (archived 18 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-health-free-alternatives
@@ -86,9 +90,10 @@ policy:
         Care Clinics, the Victorian Virtual Emergency Department and Chemist Care Now.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare
+        # Original page (www.premier.vic.gov.au/labor-delivers-better-free-healthcare) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 18 October 2026.
+        url: "https://web.archive.org/web/20261018075004/https://www.premier.vic.gov.au/labor-delivers-better-free-healthcare"
         publisher: Premier of Victoria
-        title: Labor Delivers Better, Free Healthcare
+        title: Labor Delivers Better, Free Healthcare (archived 18 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
 

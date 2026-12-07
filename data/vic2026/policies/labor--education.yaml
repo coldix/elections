@@ -53,9 +53,10 @@ policy:
         vocational education and training funding to TAFE.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-our-childrens-future
+        # Original page (www.premier.vic.gov.au/labor-delivers-our-childrens-future) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 October 2026.
+        url: "https://web.archive.org/web/20261005124547/https://www.premier.vic.gov.au/labor-delivers-our-childrens-future"
         publisher: Premier of Victoria
-        title: Labor Delivers For Our Children's Future
+        title: Labor Delivers For Our Children's Future (archived 5 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-edu-disability-inclusion
@@ -71,9 +72,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-our-childrens-future
+        # Original page (www.premier.vic.gov.au/labor-delivers-our-childrens-future) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 October 2026.
+        url: "https://web.archive.org/web/20261005124547/https://www.premier.vic.gov.au/labor-delivers-our-childrens-future"
         publisher: Premier of Victoria
-        title: Labor Delivers For Our Children's Future
+        title: Labor Delivers For Our Children's Future (archived 5 Oct 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-edu-school-upgrades-2026-11

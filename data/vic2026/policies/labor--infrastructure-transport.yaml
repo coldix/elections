@@ -20,9 +20,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/record-roads-blitz-target-potholes-and-graffiti
+        # Original page (www.premier.vic.gov.au/record-roads-blitz-target-potholes-and-graffiti) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 23 June 2026.
+        url: "https://web.archive.org/web/20260623062649/https://www.premier.vic.gov.au/record-roads-blitz-target-potholes-and-graffiti"
         publisher: Premier of Victoria
-        title: Record Roads Blitz To Target Potholes And Graffiti
+        title: Record Roads Blitz To Target Potholes And Graffiti (archived 23 Jun 2026)
         published: '2026-04-27'
         accessed: '2026-08-02'
     - id: labor-infra-xtrapolis-trains
@@ -39,9 +40,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year
+        # Original page (www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 4 June 2026.
+        url: "https://web.archive.org/web/20260604051532/https://www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year"
         publisher: Premier of Victoria
-        title: More Trains And More Services — And PT Cheaper All Year
+        title: More Trains And More Services — And PT Cheaper All Year (archived 4 Jun 2026)
         published: '2026-04-20'
         accessed: '2026-08-02'
     - id: labor-infra-extra-services
@@ -57,9 +59,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year
+        # Original page (www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 4 June 2026.
+        url: "https://web.archive.org/web/20260604051532/https://www.premier.vic.gov.au/more-trains-and-more-services-and-pt-cheaper-all-year"
         publisher: Premier of Victoria
-        title: More Trains And More Services — And PT Cheaper All Year
+        title: More Trains And More Services — And PT Cheaper All Year (archived 4 Jun 2026)
         published: '2026-04-20'
         accessed: '2026-08-02'
     - id: labor-infra-rail-freight
@@ -76,9 +79,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/keeping-victorias-rail-freight-track
+        # Original page (www.premier.vic.gov.au/keeping-victorias-rail-freight-track) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 8 May 2026.
+        url: "https://web.archive.org/web/20260508085309/https://www.premier.vic.gov.au/keeping-victorias-rail-freight-track"
         publisher: Premier of Victoria
-        title: Keeping Victoria's Rail Freight On Track
+        title: Keeping Victoria's Rail Freight On Track (archived 8 May 2026)
         accessed: '2026-08-02'
 
     - id: labor-infra-royalties-for-regions-2026-10

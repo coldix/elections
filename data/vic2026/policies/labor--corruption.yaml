@@ -12,9 +12,10 @@ policy:
         being limited to conduct directly linked to a public officer or body.
       kind: pledge
       source:
-        url: https://www.premier.vic.gov.au/ibac-powers-be-expanded
+        # Original page (www.premier.vic.gov.au/ibac-powers-be-expanded) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 10 November 2026.
+        url: "https://web.archive.org/web/20261110053348/https://www.premier.vic.gov.au/sites/default/files/2026-06/260601-IBAC-Powers-To-Be-Expanded.pdf"
         publisher: Premier of Victoria
-        title: IBAC Powers To Be Expanded
+        title: IBAC Powers To Be Expanded (archived 10 Nov 2026)
         published: '2026-06-01'
         accessed: '2026-08-02'
     - id: labor-integrity-retrospective
@@ -24,9 +25,10 @@ policy:
         involved.
       kind: pledge
       source:
-        url: https://www.premier.vic.gov.au/ibac-powers-be-expanded
+        # Original page (www.premier.vic.gov.au/ibac-powers-be-expanded) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 10 November 2026.
+        url: "https://web.archive.org/web/20261110053348/https://www.premier.vic.gov.au/sites/default/files/2026-06/260601-IBAC-Powers-To-Be-Expanded.pdf"
         publisher: Premier of Victoria
-        title: IBAC Powers To Be Expanded
+        title: IBAC Powers To Be Expanded (archived 10 Nov 2026)
         published: '2026-06-01'
         accessed: '2026-08-02'
     - id: labor-integrity-reference-group
@@ -37,9 +39,10 @@ policy:
         recommendations in principle and is reviewing eight others.
       kind: pledge
       source:
-        url: https://www.premier.vic.gov.au/ibac-powers-be-expanded
+        # Original page (www.premier.vic.gov.au/ibac-powers-be-expanded) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 10 November 2026.
+        url: "https://web.archive.org/web/20261110053348/https://www.premier.vic.gov.au/sites/default/files/2026-06/260601-IBAC-Powers-To-Be-Expanded.pdf"
         publisher: Premier of Victoria
-        title: IBAC Powers To Be Expanded
+        title: IBAC Powers To Be Expanded (archived 10 Nov 2026)
         published: '2026-06-01'
         accessed: '2026-08-02'
     - id: labor-integrity-existing-reforms
@@ -49,8 +52,9 @@ policy:
         Commission.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/ibac-powers-be-expanded
+        # Original page (www.premier.vic.gov.au/ibac-powers-be-expanded) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 10 November 2026.
+        url: "https://web.archive.org/web/20261110053348/https://www.premier.vic.gov.au/sites/default/files/2026-06/260601-IBAC-Powers-To-Be-Expanded.pdf"
         publisher: Premier of Victoria
-        title: IBAC Powers To Be Expanded
+        title: IBAC Powers To Be Expanded (archived 10 Nov 2026)
         published: '2026-06-01'
         accessed: '2026-08-02'

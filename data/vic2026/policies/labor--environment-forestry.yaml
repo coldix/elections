@@ -29,9 +29,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/our-plan-victorias-great-outdoors
+        # Original page (www.premier.vic.gov.au/our-plan-victorias-great-outdoors) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 24 November 2025.
+        url: "https://web.archive.org/web/20251124064327/https://www.premier.vic.gov.au/our-plan-victorias-great-outdoors"
         publisher: Premier of Victoria
-        title: Our Plan For Victoria's Great Outdoors
+        title: Our Plan For Victoria's Great Outdoors (archived 24 Nov 2025)
         published: '2025-10-21'
         accessed: '2026-08-02'
     - id: labor-env-bushbank

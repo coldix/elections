@@ -18,9 +18,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0
+        # Original page (www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 May 2026.
+        url: "https://web.archive.org/web/20260505051159/https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0"
         publisher: Premier of Victoria
-        title: Labor Delivers What We Need To Keep Victorians Safe
+        title: Labor Delivers What We Need To Keep Victorians Safe (archived 5 May 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-social-information-sharing
@@ -36,9 +37,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0
+        # Original page (www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 May 2026.
+        url: "https://web.archive.org/web/20260505051159/https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0"
         publisher: Premier of Victoria
-        title: Labor Delivers What We Need To Keep Victorians Safe
+        title: Labor Delivers What We Need To Keep Victorians Safe (archived 5 May 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-social-protection-laws
@@ -66,8 +68,9 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-supporting-lgbtiqa-victorians
+        # Original page (www.premier.vic.gov.au/labor-supporting-lgbtiqa-victorians) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 7 May 2026.
+        url: "https://web.archive.org/web/20260507140155/https://www.premier.vic.gov.au/labor-supporting-lgbtiqa-victorians"
         publisher: Premier of Victoria
-        title: Labor Is Supporting LGBTIQA+ Victorians
+        title: Labor Is Supporting LGBTIQA+ Victorians (archived 7 May 2026)
         published: '2026-05-07'
         accessed: '2026-08-02'

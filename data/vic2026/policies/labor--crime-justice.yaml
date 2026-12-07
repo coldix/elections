@@ -19,9 +19,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0
+        # Original page (www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 May 2026.
+        url: "https://web.archive.org/web/20260505051159/https://www.premier.vic.gov.au/labor-delivers-what-we-need-keep-victorians-safe-0"
         publisher: Premier of Victoria
-        title: Labor Delivers What We Need To Keep Victorians Safe
+        title: Labor Delivers What We Need To Keep Victorians Safe (archived 5 May 2026)
         published: '2026-05-05'
         accessed: '2026-08-02'
     - id: labor-crime-tougher-bail
@@ -31,9 +32,10 @@ policy:
         magistrates.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/victorias-tough-bail-laws-full-effect
+        # Original page (www.premier.vic.gov.au/victorias-tough-bail-laws-full-effect) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 June 2026.
+        url: "https://web.archive.org/web/20260605092725/https://www.premier.vic.gov.au/victorias-tough-bail-laws-full-effect"
         publisher: Premier of Victoria
-        title: Victoria's Tough Bail Laws In Full Effect
+        title: Victoria's Tough Bail Laws In Full Effect (archived 5 Jun 2026)
         published: '2026-03-30'
         accessed: '2026-08-02'
     - id: labor-crime-adult-time
@@ -43,9 +45,10 @@ policy:
         where community safety and victim impact receive greater weight.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/adult-time-violent-crime-now-effect
+        # Original page (www.premier.vic.gov.au/adult-time-violent-crime-now-effect) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 27 November 2026.
+        url: "https://web.archive.org/web/20261127044057/https://www.premier.vic.gov.au/sites/default/files/2026-02/260227-Adult-Time-For-Violent-Crime-Is-Now-In-Effect.pdf"
         publisher: Premier of Victoria
-        title: Adult Time For Violent Crime Is Now In Effect
+        title: Adult Time For Violent Crime Is Now In Effect (archived 27 Nov 2026)
         published: '2026-02-27'
         accessed: '2026-08-02'
     - id: labor-crime-vru
@@ -62,9 +65,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/violence-reduction-unit-here-stay
+        # Original page (www.premier.vic.gov.au/violence-reduction-unit-here-stay) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 11 August 2026.
+        url: "https://web.archive.org/web/20260811040114/https://www.premier.vic.gov.au/violence-reduction-unit-here-stay"
         publisher: Premier of Victoria
-        title: The Violence Reduction Unit Is Here To Stay
+        title: The Violence Reduction Unit Is Here To Stay (archived 11 Aug 2026)
         accessed: '2026-08-02'
     - id: labor-crime-sentencing-review
       statement: >-
@@ -79,9 +83,10 @@ policy:
         financing: taxpayer
         pbo_status: uncosted
       source:
-        url: https://www.premier.vic.gov.au/sentencing-must-meet-community-expectations
+        # Original page (www.premier.vic.gov.au/sentencing-must-meet-community-expectations) returns 404 after the 28 November 2026 election; linked to the Wayback Machine copy of 5 May 2026.
+        url: "https://web.archive.org/web/20260505015157/https://www.premier.vic.gov.au/sentencing-must-meet-community-expectations"
         publisher: Premier of Victoria
-        title: Sentencing Must Meet Community Expectations
+        title: Sentencing Must Meet Community Expectations (archived 5 May 2026)
         accessed: '2026-08-02'
 
     - id: labor-crime-jacks-law-2026-09

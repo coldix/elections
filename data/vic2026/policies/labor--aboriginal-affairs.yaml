@@ -13,9 +13,10 @@ policy:
         commenced on 12 December 2025.
       kind: position
       source:
-        url: https://www.premier.vic.gov.au/victorias-treaty-becomes-law
+        # Original page (www.premier.vic.gov.au/victorias-treaty-becomes-law) returns 404 and has no HTML snapshot; linked to the Wayback Machine copy of the official media-release PDF of 23 November 2025.
+        url: "https://web.archive.org/web/20251123205600/https://www.premier.vic.gov.au/sites/default/files/2025-11/251113-Victoria's-Treaty-Becomes-Law.pdf"
         publisher: Premier of Victoria
-        title: Victoria's Treaty Becomes Law
+        title: Victoria's Treaty Becomes Law (archived 23 Nov 2025)
         published: '2025-11-13'
         accessed: '2026-08-02'
     - id: labor-treaty-gellung-warl
