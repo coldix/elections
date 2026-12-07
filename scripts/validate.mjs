@@ -842,5 +842,44 @@ if (existsSync(EXTRAS)) {
   console.log(`_poll-extras: ${(vg.tables ?? []).length} voter-group tables, ${(uh.projections ?? []).length} upper-house projections`);
 }
 
+
+// Removed sources: status: removed plus removed_on, original url kept.
+// Applies to any source or candidate link object in data/**/*.yaml.
+function checkRemovedMarkers() {
+  const walkDir = (dir) => {
+    for (const name of readdirSync(dir)) {
+      if (name.startsWith(".") || name.startsWith("_")) continue;
+      const p = join(dir, name);
+      if (statSync(p).isDirectory()) walkDir(p);
+      else if (name.endsWith(".yaml") || name.endsWith(".yml")) {
+        const rel = p.slice(DATA_DIR.length - "data/".length);
+        let doc;
+        try { doc = parse(readFileSync(p, "utf8")); } catch { continue; }
+        visit(rel, doc, "");
+      }
+    }
+  };
+  const visit = (file, node, ctx) => {
+    if (node == null || typeof node !== "object") return;
+    if (Array.isArray(node)) {
+      node.forEach((item, i) => visit(file, item, `${ctx}[${i}]`));
+      return;
+    }
+    const hasUrl = typeof node.url === "string";
+    if (node.status === "removed") {
+      if (!hasUrl) fail(file, `${ctx || "root"}: status 'removed' is only allowed on an object with a url`);
+      const d = node.removed_on instanceof Date ? node.removed_on.toISOString().slice(0, 10) : node.removed_on;
+      if (!isDate(d)) fail(file, `${ctx || "root"}: removed_on must be YYYY-MM-DD when status is 'removed'`);
+      if (node.archive_url) fail(file, `${ctx || "root"}: a removed source must not also have archive_url`);
+    } else if (node.removed_on != null && hasUrl) {
+      fail(file, `${ctx || "root"}: removed_on requires status: removed`);
+    }
+    for (const [k, v] of Object.entries(node)) visit(file, v, ctx ? `${ctx}.${k}` : k);
+  };
+  walkDir(DATA_DIR);
+}
+
+checkRemovedMarkers();
+
 if (errors) { console.error(`\n${errors} error(s)`); process.exit(1); }
 console.log("OK: all data valid");

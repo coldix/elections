@@ -2,9 +2,15 @@
 // Reachability check for every source URL in data/**/*.yaml.
 // Report-only: never mutates data. Exit 1 only on clear dead links (404/410/DNS).
 // Soft-fail (WARN, exit 0) for bot walls, rate limits, and timeouts.
+// Sources marked `status: removed` (original page deleted, no archive copy)
+// are skipped when every reference to the URL is marked removed. They are
+// listed separately as REMOVED and never count as FAILs. For each FAIL the
+// output suggests the next step: use a Wayback copy if one exists, otherwise
+// mark the source removed. Nothing here edits data.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { parse } from "yaml";
+import { pathToFileURL } from "node:url";
 
 const DATA_DIR = new URL("../data/", import.meta.url).pathname;
 const CONCURRENCY = 12;
@@ -18,6 +24,10 @@ const WARN_STATUSES = new Set([401, 403, 429, 451, 500, 502, 503, 504, 999]);
 
 /** @type {Map<string, string[]>} url -> ["file path", ...] */
 const refs = new Map();
+/** URLs with at least one reference that is not marked removed. */
+const liveRefs = new Set();
+/** @type {Map<string, string[]>} url -> removed_on dates of removed references */
+const removedRefs = new Map();
 
 function walk(dir) {
   for (const name of readdirSync(dir)) {
@@ -49,10 +59,26 @@ function walkObject(file, node) {
   }
   if (typeof node !== "object") return;
 
+  const markedRemoved = node.status === "removed";
   for (const [k, v] of Object.entries(node)) {
-    if (k === "url" && typeof v === "string") add(v, file);
-    else walkObject(file, v);
+    if (k === "url" && typeof v === "string") {
+      add(v, file);
+      if (!/^https?:\/\//i.test(v)) {
+        // not a web address; nothing to classify
+      } else if (markedRemoved) {
+        if (!removedRefs.has(v)) removedRefs.set(v, []);
+        const d = node.removed_on instanceof Date ? node.removed_on.toISOString().slice(0, 10) : node.removed_on;
+        if (d) removedRefs.get(v).push(String(d));
+      } else {
+        liveRefs.add(v);
+      }
+    } else walkObject(file, v);
   }
+}
+
+/** True when every reference to this URL is marked status: removed. */
+function isRemovedUrl(url) {
+  return removedRefs.has(url) && !liveRefs.has(url);
 }
 
 function collect(filePath) {
@@ -127,9 +153,48 @@ function classify(result) {
   return "warn";
 }
 
+/**
+ * Look for an Internet Archive copy that returned HTTP 200.
+ * Uses the CDX API (the availability API can report a later 204 capture as
+ * "closest"). Returns a Wayback URL, null if none, undefined if unknown.
+ */
+async function findWayback(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20_000);
+  try {
+    const api =
+      `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(url)}` +
+      "&output=json&fl=timestamp,statuscode&filter=statuscode:200&limit=-1";
+    const res = await fetch(api, { signal: controller.signal, headers: { "User-Agent": UA } });
+    if (!res.ok) return undefined;
+    const text = (await res.text()).trim();
+    if (!text) return null;
+    const rows = JSON.parse(text);
+    const hits = (Array.isArray(rows) ? rows : []).filter((r) => /^\d{14}$/.test(r?.[0]) && r?.[1] === "200");
+    if (!hits.length) return null;
+    const ts = hits[hits.length - 1][0];
+    return `https://web.archive.org/web/${ts}/${url}`;
+  } catch {
+    return undefined;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function nextStep(o) {
+  if (o.wayback) return `Next step: archive it. Wayback copy found: ${o.wayback}`;
+  if (o.wayback === null) return "Next step: no Wayback copy found. Mark it removed (status: removed, removed_on: YYYY-MM-DD).";
+  return "Next step: could not check the Internet Archive. Look for a Wayback copy; if none exists, mark it removed.";
+}
+
+const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+if (isMain) await main();
+
+async function main() {
 walk(DATA_DIR);
 
-const urls = [...refs.keys()].sort();
+const removedOnly = [...refs.keys()].filter(isRemovedUrl).sort();
+const urls = [...refs.keys()].filter((u) => !isRemovedUrl(u)).sort();
 console.log(`Checking ${urls.length} unique source URL(s) (concurrency ${CONCURRENCY})…\n`);
 
 const outcomes = await mapPool(urls, CONCURRENCY, async (url) => {
@@ -141,12 +206,13 @@ const ok = outcomes.filter((o) => o.level === "ok");
 const warn = outcomes.filter((o) => o.level === "warn");
 const fail = outcomes.filter((o) => o.level === "fail");
 
-function printGroup(label, list) {
+function printGroup(label, list, suggest = false) {
   if (!list.length) return;
   console.log(`\n=== ${label} (${list.length}) ===`);
   for (const o of list) {
     const status = o.error ? o.error : `HTTP ${o.status}`;
     console.log(`${status}\t${o.url}`);
+    if (suggest) console.log(`    ${nextStep(o)}`);
     for (const ref of (refs.get(o.url) || []).slice(0, 3)) {
       console.log(`    ↳ ${ref}`);
     }
@@ -156,10 +222,24 @@ function printGroup(label, list) {
   }
 }
 
-printGroup("FAIL — fix or archive", fail);
+// For dead links, suggest: archive if a Wayback copy exists, else mark removed.
+await mapPool(fail, 4, async (o) => {
+  o.wayback = await findWayback(o.url);
+});
+
+printGroup("FAIL — fix or archive", fail, true);
 printGroup("WARN — re-check in browser / often bot-block", warn);
 
-console.log(`\nSummary: ${ok.length} ok, ${warn.length} warn, ${fail.length} fail (${urls.length} total)`);
+if (removedOnly.length) {
+  console.log(`\n=== REMOVED: original page deleted, no archive copy, linked to /sources/removed (${removedOnly.length}) ===`);
+  for (const url of removedOnly) {
+    const dates = [...new Set(removedRefs.get(url) || [])].sort();
+    console.log(`removed${dates.length ? ` ${dates.join(", ")}` : ""}\t${url}`);
+    for (const ref of (refs.get(url) || []).slice(0, 3)) console.log(`    ↳ ${ref}`);
+  }
+}
+
+console.log(`\nSummary: ${ok.length} ok, ${warn.length} warn, ${fail.length} fail, ${removedOnly.length} removed (${urls.length + removedOnly.length} total)`);
 
 if (fail.length) {
   console.error("\nSource health: FAIL");
@@ -167,3 +247,6 @@ if (fail.length) {
 }
 console.log("\nSource health: OK (warnings allowed)");
 process.exit(0);
+}
+
+export { isRemovedUrl, findWayback, nextStep };

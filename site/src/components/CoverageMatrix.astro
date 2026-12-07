@@ -21,6 +21,7 @@
  */
 import { LIVE_STATUSES, STATUS_LABELS } from "../../../scripts/lib/data.mjs";
 import { partyColour } from "../lib/site.mjs";
+import { sourceHref } from "../../../scripts/lib/removed-sources.mjs";
 
 const { data, coverage } = Astro.props;
 
@@ -118,7 +119,7 @@ const defaultParty = panels[0]?.party;
                   {" "}
                   The party states it will contest all {p.assembly_seats_total} seats —
                   a claim recorded from{" "}
-                  <a href={p.commitments[0].source.url}>its own announcement</a>, not a
+                  <a href={sourceHref(p.commitments[0].source)}>its own announcement</a>, not a
                   verified count.
                 </span>
               )}

@@ -1,0 +1,132 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+
+<Base
+  title="This source page has been removed"
+  description="Why some source links on the Australian Election Tracker lead here: the original page has been deleted and no Internet Archive copy was found."
+>
+  <div class="wrap wrap-narrow section">
+    <p class="eyebrow">Sources</p>
+    <h1>This source page has been removed</h1>
+    <p class="lede">
+      The original page you were looking for has been deleted from the internet, and we could
+      not find a copy of it in the Internet Archive.
+    </p>
+
+    <section id="source-details" class="notice" role="note" hidden>
+      <strong>The source you followed</strong>
+      <dl>
+        <div data-field="title" hidden>
+          <dt>Title</dt>
+          <dd data-value="title"></dd>
+        </div>
+        <div data-field="url" hidden>
+          <dt>Original address</dt>
+          <dd data-value="url" class="mono"></dd>
+        </div>
+        <div data-field="removed" hidden>
+          <dt>Found gone</dt>
+          <dd data-value="removed"></dd>
+        </div>
+      </dl>
+    </section>
+
+    <h2>Why this happens</h2>
+    <p>
+      In election coverage, pages are often removed from the internet. Candidate pages are
+      regularly taken down after an election, and party and government media releases can
+      disappear too.
+    </p>
+
+    <h2>What we do about it</h2>
+    <p>
+      For historical accuracy, we keep the record. When a page we cite has gone, we replace
+      our link with an Internet Archive copy if we can find one. When no archive copy exists,
+      we link to this page instead and tell you that the original page has been deleted.
+    </p>
+    <p>
+      We keep the record itself, the original address and the date we found the page gone.
+      Our goal is that there are no dead links on this site.
+    </p>
+
+    <p>
+      See our <a href="/methodology#removed-sources">methodology</a> for the full sourcing
+      rules.
+    </p>
+  </div>
+</Base>
+
+<script>
+  // Show which source the reader came from, using the query string:
+  //   /sources/removed?url=...&title=...&removed=YYYY-MM-DD
+  // Everything is written with textContent and shown as plain text, never as a
+  // link, so the original address cannot be followed or run as code.
+  const params = new URLSearchParams(window.location.search);
+  const section = document.getElementById("source-details");
+
+  function cleanText(value, max) {
+    if (!value) return null;
+    const text = value.replace(/[\u0000-\u001f\u007f]/g, " ").trim();
+    return text ? text.slice(0, max) : null;
+  }
+
+  function cleanUrl(value) {
+    const text = cleanText(value, 2000);
+    if (!text) return null;
+    try {
+      const u = new URL(text);
+      if (u.protocol !== "http:" && u.protocol !== "https:") return null;
+      return u.href;
+    } catch {
+      return null;
+    }
+  }
+
+  function formatDay(value) {
+    const text = cleanText(value, 10);
+    if (!text || !/^\d{4}-\d{2}-\d{2}$/.test(text)) return null;
+    const [y, m, d] = text.split("-").map(Number);
+    const date = new Date(Date.UTC(y, m - 1, d));
+    if (date.getUTCFullYear() !== y || date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) return null;
+    return date.toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  }
+
+  const values = {
+    title: cleanText(params.get("title"), 300),
+    url: cleanUrl(params.get("url")),
+    removed: formatDay(params.get("removed")),
+  };
+
+  let shown = 0;
+  for (const [key, value] of Object.entries(values)) {
+    if (!value || !section) continue;
+    const row = section.querySelector(`[data-field="${key}"]`);
+    const cell = section.querySelector(`[data-value="${key}"]`);
+    if (row && cell) {
+      cell.textContent = value;
+      row.hidden = false;
+      shown++;
+    }
+  }
+  if (section && shown > 0) section.hidden = false;
+</script>
+
+<style>
+  #source-details dl {
+    margin: 0.5rem 0 0;
+  }
+  #source-details dl > div {
+    margin-top: 0.4rem;
+  }
+  #source-details dt {
+    font-weight: 600;
+  }
+  #source-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  [hidden] {
+    display: none !important;
+  }
+</style>

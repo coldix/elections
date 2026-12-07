@@ -98,7 +98,12 @@
         "publisher": { "type": "string" },
         "title": { "type": "string" },
         "published": { "type": "string", "format": "date" },
-        "accessed": { "type": "string", "format": "date" }
+        "accessed": { "type": "string", "format": "date" },
+        "status": {
+          "enum": ["removed"],
+          "description": "Set to 'removed' when the original page has been deleted and no Internet Archive copy exists."
+        },
+        "removed_on": { "type": "string", "format": "date" }
       }
     }
   }

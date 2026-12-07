@@ -9,6 +9,8 @@ candidate:
       date: 2026-10-26
       source:
         url: https://vic.onenation.org.au/clay-esler
+        status: removed
+        removed_on: 2026-12-07
         title: "Clay Ester for Eastern Victoria Region"
         publisher: "Pauline Hanson's One Nation Victoria"
         accessed: 2026-10-26
@@ -43,5 +45,7 @@ candidate:
   links:
     - url: https://vic.onenation.org.au/clay-esler
       kind: party-profile
+      status: removed
+      removed_on: 2026-12-07
     - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -19,6 +19,8 @@ candidate:
     date: '2026-11-17'
     source:
       url: https://www.nswlabor.org.au/sam_boughton
+      status: removed
+      removed_on: 2026-11-25
       publisher: NSW Labor
       title: Sam Boughton - Labor Candidate for Terrigal
       accessed: '2026-11-17'

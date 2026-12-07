@@ -2,6 +2,7 @@
 import StatusLegend from "../../components/StatusLegend.astro";
 import Base from "../../layouts/Base.astro";
 import SourceLink from "../../components/SourceLink.astro";
+import { isRemoved, removedHref } from "../../../../scripts/lib/removed-sources.mjs";
 import {
   loadElection,
   LIVE_STATUSES,
@@ -175,13 +176,15 @@ const schema = {
                       profile: "Profile",
                     };
                     const label = labels[l.kind] ?? l.kind ?? "link";
+                    const removed = isRemoved(l);
                     return (
                       <a
-                        href={l.url}
-                        target="_blank"
-                        rel="nofollow noopener noreferrer"
+                        href={removed ? removedHref(l) : l.url}
+                        target={removed ? undefined : "_blank"}
+                        rel={removed ? undefined : "nofollow noopener noreferrer"}
+                        title={removed ? "Original page removed: how we handle deleted sources" : undefined}
                       >
-                        {label}
+                        {removed ? `${label} (removed)` : label}
                       </a>
                     );
                   })}

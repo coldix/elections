@@ -35,6 +35,17 @@ Rumour and speculation are **not** statuses and are not recorded.
   where possible.
 - Social-media posts count as evidence only when they come from a confidently
   identified official account of the party or candidate.
+- Removed pages. In election coverage, pages are often removed from the
+  internet (candidate pages after an election, party and government releases).
+  For historical accuracy, a dead link is replaced with an Internet Archive
+  copy when one exists. When none exists, mark the source (or candidate link)
+  with `status: removed` and `removed_on: YYYY-MM-DD` (the date we found it
+  gone) and keep the original `url`. The site then links it to
+  `/sources/removed`, which explains this process and shows the original
+  address, title and date from the link's query string. A removed source must
+  not also carry `archive_url`. `npm run check:sources` lists removed sources
+  separately and does not count them as FAILs; for a FAIL it suggests whether
+  a Wayback copy exists.
 
 ### Source quality hierarchy (project standard)
 

@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { loadElection } from "../../../scripts/lib/data.mjs";
 import { SITE, partyColour, formatDate, formatDateLong } from "../lib/site.mjs";
+import { sourceHref } from "../../../scripts/lib/removed-sources.mjs";
 
 const data = loadElection("vic2026");
 const retirements = [...data.retirements].sort((a, b) =>
@@ -87,7 +88,7 @@ const byParty = data.parties
                   </td>
                   <td class="mono">{formatDate(r.announced)}</td>
                   <td>
-                    <a href={r.source.url} rel="noopener">
+                    <a href={sourceHref(r.source)} rel="noopener">
                       {r.source.publisher}
                     </a>
                   </td>
@@ -125,7 +126,7 @@ const byParty = data.parties
                   </td>
                   <td class="mono">{formatDate(r.announced)}</td>
                   <td>
-                    <a href={r.source.url} rel="noopener">
+                    <a href={sourceHref(r.source)} rel="noopener">
                       {r.source.publisher}
                     </a>
                   </td>
