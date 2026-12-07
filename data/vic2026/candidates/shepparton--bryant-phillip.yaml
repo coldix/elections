@@ -8,13 +8,15 @@ candidate:
     - status: endorsed
       date: 2026-09-02
       source:
-        url: https://vic.onenation.org.au/phillip-bryant
-        title: Phillip Bryant for Shepparton
+        url: https://web.archive.org/web/20261001040434/https://vic.onenation.org.au/phillip-bryant
+        title: Phillip Bryant for Shepparton (archived 1 Oct 2026)
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-09-02
       note: >-
-        Party candidate page lists Phillip as One Nation's candidate for
-        Shepparton.
+        Party candidate page lists Phillip as One Nation's candidate for Shepparton.
+        The original page (vic.onenation.org.au/phillip-bryant) returns 404 after the
+        28 November 2026 election; linked to the Wayback Machine copy of 1 October
+        2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -36,7 +38,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/phillip-bryant
+    - url: https://web.archive.org/web/20261001040434/https://vic.onenation.org.au/phillip-bryant
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -8,13 +8,15 @@ candidate:
     - status: endorsed
       date: 2026-09-02
       source:
-        url: https://vic.onenation.org.au/alexander-lopez
-        title: Alexander Lopez for Footscray
+        url: https://web.archive.org/web/20260918115756/https://vic.onenation.org.au/alexander-lopez
+        title: Alexander Lopez for Footscray (archived 18 Sep 2026)
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-09-02
       note: >-
-        Party candidate page lists Alexander as One Nation's candidate for
-        Footscray.
+        Party candidate page lists Alexander as One Nation's candidate for Footscray.
+        The original page (vic.onenation.org.au/alexander-lopez) returns 404 after the
+        28 November 2026 election; linked to the Wayback Machine copy of 18 September
+        2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -36,7 +38,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/alexander-lopez
+    - url: https://web.archive.org/web/20260918115756/https://vic.onenation.org.au/alexander-lopez
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -21,7 +21,7 @@ sources:
 
   - id: onenation-vic
     type: html-onenation
-    url: https://vic.onenation.org.au/candidates
+    url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
     note: Party list; often thin until bulk announce.
 
   - id: lcv-vic

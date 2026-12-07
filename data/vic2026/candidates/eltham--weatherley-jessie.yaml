@@ -48,12 +48,12 @@ candidate:
         ("Jessie Weatherley for Eltham"). The party page is a primary source and
         outranks the wiki table under the methodology source hierarchy.
       source:
-        url: https://vic.onenation.org.au/candidates
+        url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
         publisher: Pauline Hanson's One Nation (Victoria)
-        title: One Nation Candidates
+        title: One Nation Candidates (archived 27 Nov 2026)
         accessed: 2026-08-23
   links:
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party-profile
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

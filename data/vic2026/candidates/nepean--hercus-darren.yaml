@@ -8,18 +8,19 @@ candidate:
     - status: endorsed
       date: 2026-07-27
       source:
-        url: https://vic.onenation.org.au/candidates
+        url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
         publisher: One Nation Victoria
-        title: Candidates
+        title: Candidates (archived 27 Nov 2026)
         accessed: 2026-07-27
       note: >-
         Party's own site currently lists Hercus as the One Nation candidate for
-        Nepean. He previously contested the 2 May 2026 Nepean by-election as the
-        One Nation candidate and was defeated (Liberal's Anthony Marsh won on
-        preferences). This entry reflects his current live listing for the seat,
-        not a separately dated Nov 2026 re-endorsement announcement — the party
-        page carries no publish date. Re-verify closer to nominations (13 Nov
-        2026).
+        Nepean. He previously contested the 2 May 2026 Nepean by-election as the One
+        Nation candidate and was defeated (Liberal's Anthony Marsh won on
+        preferences). This entry reflects his current live listing for the seat, not a
+        separately dated Nov 2026 re-endorsement announcement — the party page carries
+        no publish date. Re-verify closer to nominations (13 Nov 2026). The original
+        page (vic.onenation.org.au/candidates) returns 404 after the 28 November 2026
+        election; linked to the Wayback Machine copy of 27 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,5 +42,5 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/candidate/darren-hercus
+    - url: https://web.archive.org/web/20260902061956/https://vic.onenation.org.au/darren-hercus
       kind: candidate-profile

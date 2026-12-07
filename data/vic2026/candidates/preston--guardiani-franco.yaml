@@ -8,12 +8,15 @@ candidate:
     - status: endorsed
       date: 2026-10-12
       source:
-        url: https://vic.onenation.org.au/candidates
-        title: "One Nation Victoria candidates"
+        url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
+        title: "One Nation Victoria candidates (archived 27 Nov 2026)"
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-12
       note: >-
-        Party candidates page lists Franco Guardiani as One Nation's candidate for Preston.
+        Party candidates page lists Franco Guardiani as One Nation's candidate for
+        Preston. The original page (vic.onenation.org.au/candidates) returns 404 after
+        the 28 November 2026 election; linked to the Wayback Machine copy of 27
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,5 +48,5 @@ candidate:
         longer part of the party after social media posts about Hitler and
         the Holocaust circulated.
   links:
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -8,13 +8,14 @@ candidate:
     - status: endorsed
       date: 2026-09-02
       source:
-        url: https://vic.onenation.org.au/josh-geard
-        title: Josh Geard for South Barwon
+        url: https://web.archive.org/web/20261016015745/https://vic.onenation.org.au/josh-geard
+        title: Josh Geard for South Barwon (archived 16 Oct 2026)
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-09-02
       note: >-
-        Party candidate page lists Josh as One Nation's candidate for South
-        Barwon.
+        Party candidate page lists Josh as One Nation's candidate for South Barwon.
+        The original page (vic.onenation.org.au/josh-geard) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 16 October 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -36,7 +37,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/josh-geard
+    - url: https://web.archive.org/web/20261016015745/https://vic.onenation.org.au/josh-geard
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

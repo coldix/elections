@@ -10,13 +10,15 @@ candidate:
     - status: endorsed
       date: 2026-09-16
       source:
-        url: https://vic.onenation.org.au/troy-steans
-        title: Troy Steans for Kalkallo
+        url: https://web.archive.org/web/20261013124803/https://vic.onenation.org.au/troy-steans
+        title: Troy Steans for Kalkallo (archived 13 Oct 2026)
         publisher: Pauline Hanson's One Nation Victoria
         published: 2026-09-16
         accessed: 2026-09-19
       note: >-
-        Party candidate page lists Troy as One Nation's candidate for Kalkallo.
+        Party candidate page lists Troy as One Nation's candidate for Kalkallo. The
+        original page (vic.onenation.org.au/troy-steans) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 13 October 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,7 +40,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/troy-steans
+    - url: https://web.archive.org/web/20261013124803/https://vic.onenation.org.au/troy-steans
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

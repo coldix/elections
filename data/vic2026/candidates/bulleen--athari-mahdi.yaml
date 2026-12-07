@@ -10,14 +10,16 @@ candidate:
     - status: endorsed
       date: 2026-10-05
       source:
-        url: https://vic.onenation.org.au/mahdi-athari
-        title: "Mahdi Athari for Bulleen"
+        url: https://web.archive.org/web/20261202170557/https://vic.onenation.org.au/candidate/mahdi-athari
+        title: "Mahdi Athari for Bulleen (archived 2 Dec 2026)"
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-05
       note: >-
-        Party candidate page lists Mahdi as One Nation's candidate for Bulleen.
-        Page carries no publication date; status dated to when verified on the
-        party site.
+        Party candidate page lists Mahdi as One Nation's candidate for Bulleen. Page
+        carries no publication date; status dated to when verified on the party site.
+        The original page (vic.onenation.org.au/mahdi-athari) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 2 December 2026
+        (vic.onenation.org.au/candidate/mahdi-athari).
     - status: nominated
       date: 2026-11-09
       source:
@@ -39,7 +41,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/mahdi-athari
+    - url: https://web.archive.org/web/20261202170557/https://vic.onenation.org.au/candidate/mahdi-athari
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -11,13 +11,16 @@ candidate:
     - status: endorsed
       date: 2026-09-16
       source:
-        url: https://vic.onenation.org.au/john-cowell
-        title: John Cowell for St Albans
+        url: https://web.archive.org/web/20260916042534/https://vic.onenation.org.au/john-cowell
+        title: John Cowell for St Albans (archived 16 Sep 2026)
         publisher: Pauline Hanson's One Nation Victoria
         published: 2026-09-16
         accessed: 2026-09-19
       note: >-
-        Party candidate page lists John as One Nation's candidate for St Albans.
+        Party candidate page lists John as One Nation's candidate for St Albans. The
+        original page (vic.onenation.org.au/john-cowell) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 16 September
+        2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -39,7 +42,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/john-cowell
+    - url: https://web.archive.org/web/20260916042534/https://vic.onenation.org.au/john-cowell
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

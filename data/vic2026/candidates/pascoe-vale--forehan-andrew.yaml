@@ -8,12 +8,15 @@ candidate:
     - status: endorsed
       date: 2026-10-12
       source:
-        url: https://vic.onenation.org.au/candidates
-        title: "One Nation Victoria candidates"
+        url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
+        title: "One Nation Victoria candidates (archived 27 Nov 2026)"
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-12
       note: >-
-        Party candidates page lists Andrew Forehan as One Nation's candidate for Pascoe Vale.
+        Party candidates page lists Andrew Forehan as One Nation's candidate for
+        Pascoe Vale. The original page (vic.onenation.org.au/candidates) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy of 27
+        November 2026.
   links:
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

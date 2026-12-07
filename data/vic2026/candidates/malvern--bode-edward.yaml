@@ -10,13 +10,16 @@ candidate:
     - status: endorsed
       date: 2026-09-16
       source:
-        url: https://vic.onenation.org.au/edward-bode
-        title: Edward Bode for Malvern
+        url: https://web.archive.org/web/20260916042541/https://vic.onenation.org.au/edward-bode
+        title: Edward Bode for Malvern (archived 16 Sep 2026)
         publisher: Pauline Hanson's One Nation Victoria
         published: 2026-09-16
         accessed: 2026-09-19
       note: >-
-        Party candidate page lists Edward as One Nation's candidate for Malvern.
+        Party candidate page lists Edward as One Nation's candidate for Malvern. The
+        original page (vic.onenation.org.au/edward-bode) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 16 September
+        2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,7 +41,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/edward-bode
+    - url: https://web.archive.org/web/20260916042541/https://vic.onenation.org.au/edward-bode
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

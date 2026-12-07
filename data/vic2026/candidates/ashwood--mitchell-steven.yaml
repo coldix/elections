@@ -8,14 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-10-19
       source:
-        url: https://vic.onenation.org.au/steven-mitchell
-        title: "Steven Mitchell for Ashwood"
+        url: https://web.archive.org/web/20261018003923/https://vic.onenation.org.au/steven-mitchell
+        title: "Steven Mitchell for Ashwood (archived 18 Oct 2026)"
         publisher: "Pauline Hanson's One Nation Victoria"
         accessed: 2026-10-19
       note: >-
-        Party candidate page lists Steven as One Nation's candidate for Ashwood.
-        Page carries no publication date; status dated to when verified on the
-        party site.
+        Party candidate page lists Steven as One Nation's candidate for Ashwood. Page
+        carries no publication date; status dated to when verified on the party site.
+        The original page (vic.onenation.org.au/steven-mitchell) returns 404 after the
+        28 November 2026 election; linked to the Wayback Machine copy of 18 October
+        2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -37,7 +39,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/steven-mitchell
+    - url: https://web.archive.org/web/20261018003923/https://vic.onenation.org.au/steven-mitchell
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

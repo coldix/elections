@@ -11,14 +11,16 @@ candidate:
     - status: endorsed
       date: 2026-10-05
       source:
-        url: https://vic.onenation.org.au/maxwell-gratton
-        title: "Maxwell Gratton for North-East Metro"
+        url: https://web.archive.org/web/20261013124718/https://vic.onenation.org.au/maxwell-gratton
+        title: "Maxwell Gratton for North-East Metro (archived 13 Oct 2026)"
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-05
       note: >-
         Party candidate page describes Maxwell as a One Nation candidate for the
         North-Eastern Metropolitan Region (Legislative Council). Page carries no
-        publication date; status dated to when verified on the party site.
+        publication date; status dated to when verified on the party site. The
+        original page (vic.onenation.org.au/maxwell-gratton) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 13 October 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,7 +43,7 @@ candidate:
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
   links:
-    - url: https://vic.onenation.org.au/maxwell-gratton
+    - url: https://web.archive.org/web/20261013124718/https://vic.onenation.org.au/maxwell-gratton
       kind: party-profile
-    - url: https://vic.onenation.org.au/candidates
+    - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party
