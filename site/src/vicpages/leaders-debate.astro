@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { SITE, VIC2026, formatDateLong } from "../lib/site.mjs";
 import { findCampaignEvent } from "../../../scripts/lib/campaign-events.mjs";
+import { isRemoved, sourceHref } from "../../../scripts/lib/removed-sources.mjs";
 
 const event = findCampaignEvent("peoples-forum-2026-11-17");
 const room = [
@@ -149,7 +150,7 @@ const schema = {
     <ul class="sources">
       {event.sources.map((s) => (
         <li>
-          {s.publisher}, <a href={s.url} rel="noopener">{s.title ?? s.url}</a>
+          {s.publisher}, <a href={sourceHref(s)} rel="noopener">{s.title ?? s.url}</a>{isRemoved(s) && <> (original page removed)</>}
           {s.published && <> ({formatDateLong(s.published)})</>}
         </li>
       ))}

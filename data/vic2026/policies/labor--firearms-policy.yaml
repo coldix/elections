@@ -40,6 +40,8 @@ policy:
     kind: position
     source:
       url: https://www.premier.vic.gov.au/even-harder-gun-fall-wrong-hands
+      status: removed
+      removed_on: 2026-12-07
       publisher: Victorian Government
       title: Making it even harder for a gun to fall into the wrong hands
       published: '2026-05-25'

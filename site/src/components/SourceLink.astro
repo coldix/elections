@@ -3,20 +3,32 @@
  *  without following the link. rel="nofollow" because we cite sources rather
  *  than endorse them. */
 import { formatDate } from "../lib/site.mjs";
+import { isRemoved, removedHref } from "../../../scripts/lib/removed-sources.mjs";
 const { source, showAccessed = true } = Astro.props;
+// Removed sources (original page deleted, no archive copy) link to the
+// explainer page instead of the dead address.
+const removed = isRemoved(source);
+const href = removed ? removedHref(source) : source?.url;
 ---
 
 {
   source && (
     <span class="src">
       <a
-        href={source.url}
-        target="_blank"
-        rel="nofollow noopener noreferrer"
-        title={source.title}
+        href={href}
+        target={removed ? undefined : "_blank"}
+        rel={removed ? undefined : "nofollow noopener noreferrer"}
+        title={removed ? "Original page removed: how we handle deleted sources" : source.title}
+        class={removed ? "src-removed" : undefined}
       >
         {source.publisher}
       </a>
+      {removed && (
+        <>
+          {" "}
+          <span class="muted src-removed-note">(original page removed)</span>
+        </>
+      )}
       {source.published && (
         <>
           {" "}

@@ -51,6 +51,8 @@ policy:
       kind: position
       source:
         url: https://www.premier.vic.gov.au/new-laws-protect-women-and-children
+        status: removed
+        removed_on: 2026-12-07
         publisher: Premier of Victoria
         title: New Laws To Protect Women And Children
         published: '2025-11-13'

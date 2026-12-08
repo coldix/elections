@@ -107,7 +107,16 @@
         "title": { "type": "string" },
         "published": { "type": "string", "format": "date" },
         "accessed": { "type": "string", "format": "date" },
-        "archive_url": { "type": "string", "format": "uri" }
+        "archive_url": { "type": "string", "format": "uri" },
+        "status": {
+          "enum": ["removed"],
+          "description": "Set to 'removed' when the original page has been deleted and no Internet Archive copy exists. The original url is kept; the site links to /sources/removed instead."
+        },
+        "removed_on": {
+          "type": "string",
+          "format": "date",
+          "description": "Date we found the original page gone. Required when status is removed."
+        }
       }
     }
   }
