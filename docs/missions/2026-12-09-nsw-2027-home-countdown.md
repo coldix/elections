@@ -32,7 +32,8 @@ Source: https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-el
 - [x] Home page: NSW 2027 first, Victoria 2026 as an archived link block
 - [x] AI visibility: title, meta description, JSON-LD, llms.txt, llms-full.txt
 - [x] Tests and build pass
-- [ ] PR opened (label `agent:claude`), not merged or deployed
+- [x] PR #94 opened (label `agent:claude`), not merged or deployed
+- Finished: 09/12/2026 11:07 AEDT
 
 ## Notes
 
