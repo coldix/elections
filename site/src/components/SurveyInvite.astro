@@ -2,9 +2,10 @@
 /**
  * Homepage survey invitation.
  *
- * The issues card is the NSW 2027 State Election Survey. The Victorian
- * monthly poll and Victoria 2026 issues survey closed on 28 November 2026.
- * Version 1.1.0, 09/12/2026 11:30 AEDT (Melbourne)
+ * The open NSW 2027 State Election Survey leads and is the main button. The
+ * Victorian monthly poll and Victoria 2026 issues survey closed on
+ * 28 November 2026, so they sit second as one archive card.
+ * Version 1.2.0, 09/12/2026 12:35 AEDT (Melbourne)
  *
  * There are two genuinely different open surveys, and the homepage previously
  * linked the monthly one three times (hero block, section, header). This
@@ -14,23 +15,25 @@
  * Contextual pages keep their own single invitation: OzeMonthlySurvey on the
  * poll pages, OzeIssuesSurvey on the policy and matrix pages.
  */
-import { OZE_MONTHLY_POLL, OZE_NSW_2027_SURVEY } from "../lib/site.mjs";
+import { OZE_MONTHLY_POLL, OZE_ISSUES_SURVEY, OZE_NSW_2027_SURVEY } from "../lib/site.mjs";
 
 const surveys = [
   {
-    href: OZE_MONTHLY_POLL.url,
-    kicker: "Closed 28 November 2026",
-    title: "Monthly voting poll archive",
-    body: "The monthly poll on Victorian and federal voting intention closed on election day. The results from August to November 2026 are still online.",
-    cta: "See the poll archive",
+    href: OZE_NSW_2027_SURVEY.url,
+    kicker: "Open until 13 March 2027 · about 3 minutes",
+    title: "What matters most to you ahead of the NSW 2027 election?",
+    body: "Pick your top issues and answer a few short questions about the NSW state election on Saturday 13 March 2027. Anonymous, and you can see the results once enough people have answered.",
+    cta: "Take the NSW 2027 survey",
+    secondary: { href: OZE_NSW_2027_SURVEY.results, label: "See results so far" },
     primary: true,
   },
   {
-    href: OZE_NSW_2027_SURVEY.url,
-    kicker: "Open · about 3 minutes",
-    title: "What matters most to you ahead of the NSW 2027 election?",
-    body: "Pick your top issues and answer a few short questions about the NSW state election on Saturday 13 March 2027.",
-    cta: "Take the NSW 2027 survey",
+    href: OZE_MONTHLY_POLL.url,
+    kicker: "Closed 28 November 2026",
+    title: "Victoria 2026 survey archive",
+    body: "The monthly voting poll and the Victoria 2026 issues survey closed on election day. Their results from August to November 2026 are still online.",
+    cta: "See the poll archive",
+    secondary: { href: OZE_ISSUES_SURVEY.url, label: "Issues survey archive" },
     primary: false,
   },
 ];
@@ -41,9 +44,9 @@ const surveys = [
     <p class="eyebrow">Surveys</p>
     <h2 id="survey-h">Have your say</h2>
     <p>
-      Run by oze. The NSW 2027 survey is open to anyone with the link. The monthly voting poll
-      is now an archive. Neither is a scientific poll, and neither
-      feeds the tracker&rsquo;s poll average.
+      Run by oze. The NSW 2027 survey is open to anyone with the link. The Victorian surveys
+      are now an archive. None of them is a scientific poll, and none feeds the
+      tracker&rsquo;s poll average.
     </p>
   </div>
 
@@ -58,6 +61,7 @@ const surveys = [
             <a class:list={["btn", !s.primary && "btn-ghost"]} href={s.href}>
               {s.cta}
             </a>
+            {s.secondary && <a class="survey-secondary" href={s.secondary.href}>{s.secondary.label}</a>}
           </p>
         </article>
       ))
@@ -66,6 +70,10 @@ const surveys = [
 </section>
 
 <style>
+  .survey-secondary {
+    align-self: center;
+    font-weight: 600;
+  }
   .survey-card {
     display: flex;
     flex-direction: column;

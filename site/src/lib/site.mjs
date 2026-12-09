@@ -52,6 +52,7 @@ export const OZE_ISSUES_SURVEY = {
 /** Open oze NSW 2027 State Election Survey (8 short steps, about 3 minutes). */
 export const OZE_NSW_2027_SURVEY = {
   url: "https://survey.oze.au/s/nsw-2027",
+  results: "https://survey.oze.au/s/nsw-2027/results",
   home: "https://survey.oze.au",
 };
 
