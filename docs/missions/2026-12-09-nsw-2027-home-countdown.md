@@ -74,7 +74,7 @@ Colin asked Number One to fix the two review points and merge.
   archive. `SurveyInvite` is only used on the home page. The survey cards on the
   Victoria and federal pages are unchanged.
 
-## Follow-up, 09/12/2026 12:50 AEDT: survey links
+## Follow-up, 09/12/2026 12:35 AEDT: survey links
 
 survey.oze.au already leads with the NSW 2027 survey and archives the Victorian
 surveys, so nothing changed there. On this site:
