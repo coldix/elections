@@ -1,5 +1,5 @@
 // NSW 2027 forecast: 2023 baseline data, the no-data state and the model run.
-// Version 1.0.0, 09/12/2026 15:50 AEDT (Melbourne)
+// Version 1.1.0, 09/12/2026 16:15 AEDT (Melbourne). Adds the One Nation calibration check.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -81,4 +81,19 @@ test("every ledger poll is listed with a source, and only average inputs are mar
   assert.equal(rows.length, polls.length);
   assert.deepEqual(rows.filter((r) => r.in_average).map((r) => r.id).sort(), [...avg.included_poll_ids].sort());
   for (const r of rows) assert.match(r.url, /^https:\/\//, r.id);
+});
+
+test("NSW default One Nation start is calibrated so the implied statewide vote matches the poll average", async () => {
+  const { calibrateOnpBaseline, DEFAULT_PARAMS } = await import("../scripts/lib/forecast.mjs");
+  const average = computePollAverage(loadPolls("nsw2027"));
+  const b = calibrateOnpBaseline(average.primaries, results, districts, NSW_MODEL);
+  const mp = buildMultiPartyForecast(average.primaries, results, districts, { onpBaseline: b }, NSW_MODEL);
+  assert.ok(Math.abs(mp.onp_implied_statewide - mp.onp_poll_average) <= 0.5, "implied " + mp.onp_implied_statewide + " vs poll " + mp.onp_poll_average);
+  // Sits on the NSW slider step (0.1).
+  assert.equal(Math.round(b * 10) / 10, b);
+  // The old 5% start implied well above the poll average.
+  const old = buildMultiPartyForecast(average.primaries, results, districts, { onpBaseline: DEFAULT_PARAMS.onpBaseline }, NSW_MODEL);
+  assert.ok(old.onp_implied_statewide - old.onp_poll_average > 3);
+  // Victoria keeps its editor-set 5%.
+  assert.equal(DEFAULT_PARAMS.onpBaseline, 5);
 });

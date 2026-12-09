@@ -1,6 +1,6 @@
 # Mission: States menu and NSW 2027 forecast
 
-Version 1.0.0, 09/12/2026 15:52 AEDT (Melbourne)
+Version 1.1.0, 09/12/2026 16:10 AEDT (Melbourne)
 
 - Repo: coldix/elections, branch `nsw-states-menu-forecast` (from main at d2aad9a, after PR #95)
 - AI: Claude (Opus 5.5)
@@ -50,3 +50,33 @@ Version 1.0.0, 09/12/2026 15:52 AEDT (Melbourne)
   to this session, so they were not re-checked here. DemosAU November was
   re-checked against its published page.
 - Site-wide title suffix and footer still contain em dashes (shared layout).
+
+
+## One Nation start recalibrated (Number One, 09/12/2026)
+
+Colin asked for the One Nation default to be fixed, then merge.
+
+- Before: NSW used the Victorian editor-set start of 5% in districts where One
+  Nation did not stand in 2023. The model then implied 27.8% statewide for One
+  Nation, against a poll average of 24%.
+- After: a new function, `calibrateOnpBaseline` in `scripts/lib/forecast.mjs`,
+  finds the starting share that makes the model's implied statewide One Nation
+  vote match the poll average. With the current average it is 0.3%, and the
+  implied statewide figure is 24.0% against the 24% poll average. It is worked
+  out at build time from the model itself, so it follows the poll average if
+  that changes.
+- Central scenario, seats each party leads (in doubt shown apart):
+  before, Labor 39, Coalition 29, Greens 2, One Nation 0, independents 9, with
+  14 in doubt. After, Labor 39, Coalition 27, Greens 2, One Nation 0,
+  independents 10, with 15 in doubt.
+- The reader slider stays. On the NSW page its step is 0.1 so 0.3% is a step
+  and Reset returns to it. The browser script now compares against the NSW
+  defaults, which are passed in the page data.
+- Victoria is unchanged: its default is still 5%, and its slider step is 0.5.
+  The built Victorian forecast pages differ from before only in the build stamp.
+- Page copy on /forecast/nsw-2027 now says the start is set so the model's
+  statewide One Nation vote matches the poll average. llms.txt, llms-full.txt
+  and the methodology page did not mention the 5% figure.
+- Test added in `tests/nsw-forecast.test.mjs`: the implied statewide One
+  Nation vote at the NSW default is within 0.5 points of the poll average.
+  `npm test`: 105 pass, 0 fail. `npm run build`: passes.

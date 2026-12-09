@@ -402,3 +402,40 @@ export function buildMultiPartyForecast(rawAverage, results, districts, params =
     twoParty,
   };
 }
+
+/**
+ * NSW only: choose the One Nation starting share for districts where it did
+ * not stand in 2023 so that the model's implied statewide One Nation vote
+ * matches the One Nation poll average the model uses. Victoria keeps its
+ * editor-set 5% (DEFAULT_PARAMS.onpBaseline).
+ *
+ * The implied figure rises steadily with the starting share, so a bisection
+ * finds the match. Result is rounded to 0.1 points. If no starting share in
+ * [0, maxBaseline] reaches the poll average, the closest end is returned.
+ */
+export function calibrateOnpBaseline(rawAverage, results, districts, model = NSW_MODEL, { maxBaseline = 12 } = {}) {
+  const formal = new Map(results.districts.map((d) => [d.slug, d.formal ?? 1]));
+  const run = (b) => buildMultiPartyForecast(rawAverage, results, districts, { onpBaseline: b }, model);
+  // Unrounded implied statewide figure (the reported one is rounded to 0.1).
+  const implied = (b) => {
+    let w = 0, o = 0;
+    for (const s of run(b).seats) {
+      if (!s.primaries) continue;
+      const f = formal.get(s.slug) ?? 1;
+      w += f;
+      o += f * s.primaries.onp;
+    }
+    return w ? o / w : null;
+  };
+  const target = run(0).onp_poll_average;
+  if (target == null) return 0;
+  let lo = 0, hi = maxBaseline;
+  if (implied(lo) >= target) return 0;
+  if (implied(hi) <= target) return maxBaseline;
+  for (let i = 0; i < 40; i++) {
+    const mid = (lo + hi) / 2;
+    if (implied(mid) < target) lo = mid;
+    else hi = mid;
+  }
+  return Math.round(((lo + hi) / 2) * 10) / 10;
+}

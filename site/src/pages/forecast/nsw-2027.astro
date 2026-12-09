@@ -11,7 +11,7 @@
 import Base from "../../layouts/Base.astro";
 import { SITE, NSW2027, formatDate } from "../../lib/site.mjs";
 import { loadPolls, computePollAverage } from "../../../../scripts/lib/polls.mjs";
-import { buildMultiPartyForecast, loadNswInputs, NSW_MODEL, DEFAULT_PARAMS, PARTY_LABEL } from "../../../../scripts/lib/forecast.mjs";
+import { buildMultiPartyForecast, loadNswInputs, NSW_MODEL, DEFAULT_PARAMS, PARTY_LABEL, calibrateOnpBaseline } from "../../../../scripts/lib/forecast.mjs";
 import { renderResults, slidersFor, NSW_VIEW } from "../../lib/forecast-view.mjs";
 import { forecastState, baselineRows, seats2023, pollSources, NSW_SEATS, NSW_MAJORITY } from "../../lib/nsw-forecast.mjs";
 import buildMeta from "../../generated/build-meta.json";
@@ -21,9 +21,16 @@ const polls = loadPolls("nsw2027");
 const average = computePollAverage(polls);
 const state = forecastState(average);
 const { results, districts } = await loadNswInputs();
-const mp = state.mode === "model" ? buildMultiPartyForecast(average.primaries, results, districts, {}, NSW_MODEL) : null;
+// One Nation's starting share in districts it did not contest in 2023 is set so the
+// model's implied statewide One Nation vote matches the poll average (0.3% now).
+const NSW_DEFAULTS = Object.freeze({
+  ...DEFAULT_PARAMS,
+  onpBaseline: state.mode === "model" ? calibrateOnpBaseline(average.primaries, results, districts, NSW_MODEL) : 0,
+});
+const mp = state.mode === "model" ? buildMultiPartyForecast(average.primaries, results, districts, NSW_DEFAULTS, NSW_MODEL) : null;
 const fc = mp ? mp.twoParty : null;
-const SLIDERS = slidersFor(2023);
+// 0.1 steps so the calibrated default (0.3%) sits on a slider step and Reset returns to it.
+const SLIDERS = slidersFor(2023).map((sl) => (sl.key === "onpBaseline" ? { ...sl, step: 0.1 } : sl));
 const baseline = baselineRows(results);
 const won2023 = seats2023(results);
 const sources = pollSources(polls, average);
@@ -32,6 +39,7 @@ const updated = buildMeta?.built_at_utc ? buildMeta.built_at_utc.slice(0, 10) : 
 const resultSources = results.statewide.sources;
 
 const clientData = mp ? {
+  defaults: NSW_DEFAULTS,
   average: average.primaries,
   districts: districts.map((d) => ({ slug: d.slug, name: d.name })),
   results: {
@@ -142,8 +150,8 @@ const schema = [
                 Labor {mp.baseline.tpp_alp}% two-party preferred. Labor won {won2023.labor} of 93 seats.
               </p>
               <p class="small muted">
-                One Nation contested only some districts in 2023. Where it did not stand, the model starts it at {DEFAULT_PARAMS.onpBaseline}%,
-                our own assumption, which you can change below. Implied statewide One Nation vote in the model: {mp.onp_implied_statewide}%
+                One Nation contested only some districts in 2023. Where it did not stand, the model starts it at {NSW_DEFAULTS.onpBaseline}%,
+                set so the model's statewide One Nation vote matches the poll average. You can change it below. Implied statewide One Nation vote in the model: {mp.onp_implied_statewide}%
                 (poll average {mp.onp_poll_average}%).
               </p>
             </section>
@@ -155,9 +163,9 @@ const schema = [
                 {SLIDERS.map((sl) => (
                   <div class="sl">
                     <label for={`sl-${sl.key}`}>{sl.label}</label>
-                    <input type="range" id={`sl-${sl.key}`} name={sl.key} min={sl.min} max={sl.max} step={sl.step} value={DEFAULT_PARAMS[sl.key]} aria-describedby={`out-${sl.key}`} />
-                    <output id={`out-${sl.key}`} for={`sl-${sl.key}`}>{sl.fmt(DEFAULT_PARAMS[sl.key])}</output>
-                    <span class="def small muted">default {sl.fmt(DEFAULT_PARAMS[sl.key])}</span>
+                    <input type="range" id={`sl-${sl.key}`} name={sl.key} min={sl.min} max={sl.max} step={sl.step} value={NSW_DEFAULTS[sl.key]} aria-describedby={`out-${sl.key}`} />
+                    <output id={`out-${sl.key}`} for={`sl-${sl.key}`}>{sl.fmt(NSW_DEFAULTS[sl.key])}</output>
+                    <span class="def small muted">default {sl.fmt(NSW_DEFAULTS[sl.key])}</span>
                   </div>
                 ))}
                 <p><button type="reset" id="fc-reset">Reset to defaults</button></p>
@@ -243,7 +251,7 @@ const schema = [
 </Base>
 
 <script>
-  import { buildMultiPartyForecast, DEFAULT_PARAMS, NSW_MODEL } from "../../../../scripts/lib/forecast.mjs";
+  import { buildMultiPartyForecast, NSW_MODEL } from "../../../../scripts/lib/forecast.mjs";
   import { renderResults, NSW_VIEW } from "../../lib/forecast-view.mjs";
   const dataEl = document.getElementById("fc-data");
   const form = document.getElementById("fc-form") as HTMLFormElement | null;
@@ -253,7 +261,8 @@ const schema = [
     const data = JSON.parse(dataEl.textContent || "{}");
     form.hidden = false;
     const read = () => Object.fromEntries([...form.querySelectorAll("input[type=range]")].map((i) => [(i as HTMLInputElement).name, Number((i as HTMLInputElement).value)]));
-    const isDefault = (p) => Object.keys(DEFAULT_PARAMS).every((k) => Math.abs(p[k] - DEFAULT_PARAMS[k]) < 1e-9);
+    const defaults = data.defaults;
+    const isDefault = (p) => Object.keys(defaults).every((k) => Math.abs(p[k] - defaults[k]) < 1e-9);
     const run = () => {
       const p = read();
       for (const i of form.querySelectorAll("input[type=range]")) {
