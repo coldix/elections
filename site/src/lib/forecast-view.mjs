@@ -21,7 +21,21 @@ export function onpClosest(mp, n = 8) {
   return { finalTwo: o.length, leads, trails };
 }
 
-export function renderResults(mp, { label = "Our default assumptions" } = {}) {
+/** Where seat links go and how the chamber is described. Victoria is the default. */
+export const VIC_VIEW = Object.freeze({
+  seatHref: (slug) => `/elections/vic/2026/districts/${slug}`,
+  majority: 45,
+  chamber: "Victorian Legislative Assembly",
+  dash: " — ",
+});
+export const NSW_VIEW = Object.freeze({
+  seatHref: (slug) => `/elections/nsw/2027/districts/${slug}`,
+  majority: 47,
+  chamber: "NSW Legislative Assembly",
+  dash: ": ",
+});
+
+export function renderResults(mp, { label = "Our default assumptions", view = VIC_VIEW } = {}) {
   const tot = (k) => mp.summary[k].firm + mp.summary[k].leaning + mp.summary[k].doubt;
   const rows = PARTIES.map(([k, l]) => `<tr><th scope="row">${l}</th><td>${mp.summary[k].firm}</td><td>${mp.summary[k].leaning}</td><td>${mp.summary[k].doubt}</td><td>${tot(k)}</td></tr>`).join("");
   const ranges = mp.scenarios.map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${s.tpp_alp}%</td>${PARTIES.map(([k]) => `<td>${mp.ranges[s.id][k]}</td>`).join("")}</tr>`).join("");
@@ -31,19 +45,19 @@ export function renderResults(mp, { label = "Our default assumptions" } = {}) {
       ? `${s.name}: ${PARTY_LABEL[s.finalists[0]]} v ${PARTY_LABEL[s.finalists[1]]}; ${PARTY_LABEL[s.leader]} ahead by ${s.margin_central} pts (${RATING[s.rating]}); method: ${s.method}${s.lower_confidence ? `. ${s.note}` : ""}`
       : `${s.name}: ${s.reason}`;
     const fin = s.status === "modelled" ? `<span class="fin">${PARTY_LABEL[s.finalists[0]]} v ${PARTY_LABEL[s.finalists[1]]}</span>` : "";
-    return `<li class="tile ${cls}${s.lower_confidence ? " lowconf" : ""}" title="${esc(tip)}"><a href="/elections/vic/2026/districts/${esc(s.slug)}" aria-label="${esc(tip)}">${esc(s.name)}${s.lower_confidence ? "*" : ""}${fin}</a></li>`;
+    return `<li class="tile ${cls}${s.lower_confidence ? " lowconf" : ""}" title="${esc(tip)}"><a href="${esc(view.seatHref(s.slug))}" aria-label="${esc(tip)}">${esc(s.name)}${s.lower_confidence ? "*" : ""}${fin}</a></li>`;
   }).join("");
   const c = onpClosest(mp);
-  const li = (s, sign) => `<li><strong>${esc(s.name)}</strong> — One Nation ${sign} ${PARTY_LABEL[s.finalists.find((x) => x !== "onp")]} by ${s.margin_central} pts (${RATING[s.rating].toLowerCase()})</li>`;
+  const li = (s, sign) => `<li><strong>${esc(s.name)}</strong>${view.dash}One Nation ${sign} ${PARTY_LABEL[s.finalists.find((x) => x !== "onp")]} by ${s.margin_central} pts (${RATING[s.rating].toLowerCase()})</li>`;
   return `
 <p class="fc-label"><strong>${esc(label)}</strong> · One Nation start ${mp.params.onpBaseline}% · Coalition↔One Nation (both ways) ${Math.round(mp.params.lnpOnp * 100)}% · Others→One Nation ${Math.round(mp.params.othersOnp * 100)}% · Greens→Labor ${Math.round(mp.params.grn * 100)}% · Others→Labor ${Math.round(mp.params.othersAlp * 100)}% · One Nation poll shift ${mp.params.onpShift > 0 ? "+" : ""}${mp.params.onpShift} pts</p>
-${renderHemicycle(mp)}
+${renderHemicycle(mp, view)}
 <section class="fc-summary">
   <div class="card">
     <h2>Seats by party and rating (central scenario)</h2>
     <table class="fc-table"><thead><tr><th scope="col">Ahead</th><th scope="col">Firm</th><th scope="col">Leaning</th><th scope="col">In doubt</th><th scope="col">Total</th></tr></thead>
     <tbody>${rows}<tr><th scope="row">Independent/other contest, not modelled</th><td colspan="3"></td><td>${mp.ind_contest}</td></tr><tr><th scope="row">Not modelled (no baseline)</th><td colspan="3"></td><td>${mp.not_modelled}</td></tr></tbody></table>
-    <p class="small muted">In doubt: two-candidate margin within ${IN_DOUBT_PP} points of 50–50. Leaning: ${IN_DOUBT_PP}–${LEANING_PP} points. Firm: more than ${LEANING_PP}. 45 seats are needed for a majority. Implied statewide One Nation vote: ${mp.onp_implied_statewide}% (poll average ${mp.onp_poll_average}%).</p>
+    <p class="small muted">In doubt: two-candidate margin within ${IN_DOUBT_PP} points of 50–50. Leaning: ${IN_DOUBT_PP}–${LEANING_PP} points. Firm: more than ${LEANING_PP}. ${view.majority} seats are needed for a majority. Implied statewide One Nation vote: ${mp.onp_implied_statewide}% (poll average ${mp.onp_poll_average}%).</p>
   </div>
   <div class="card">
     <h2>Scenario ranges</h2>
@@ -66,6 +80,9 @@ ${renderHemicycle(mp)}
 }
 
 /** Slider definitions: key, label, min, max, step, unit scale. */
+export function slidersFor(year) {
+  return SLIDERS.map((sl) => (sl.key === "onpBaseline" ? { ...sl, label: `One Nation starting share where it did not stand in ${year}` } : sl));
+}
 export const SLIDERS = [
   { key: "onpBaseline", label: "One Nation starting share where it did not stand in 2022", min: 0, max: 12, step: 0.5, fmt: (v) => `${v}%` },
   { key: "lnpOnp", label: "Coalition to One Nation, and One Nation to Coalition (same rate both ways)", min: 0.4, max: 0.95, step: 0.05, fmt: (v) => `${Math.round(v * 100)}%` },
@@ -79,7 +96,6 @@ export const SLIDERS = [
 // Hemicycle: an SVG chamber of all 88 seats, built from the same model result.
 // Pure string output (no framework), so it renders at build time and the
 // sliders can re-render it in the browser.
-const MAJORITY = 45;
 // Left to right: left bloc, the contested middle, right bloc.
 const GROUPS = [
   ["grn", "firm"], ["grn", "leaning"], ["alp", "firm"], ["alp", "leaning"],
@@ -120,7 +136,8 @@ export function hemicyclePoints(n, { rows = 6, r0 = 0.42, r1 = 1 } = {}) {
   return pts.sort((p, q) => q.a - p.a || q.r - p.r);
 }
 
-export function renderHemicycle(mp) {
+export function renderHemicycle(mp, view = VIC_VIEW) {
+  const MAJORITY = view.majority;
   const byGroup = new Map(GROUPS.map(([p, r]) => [r ? `${p}-${r}` : p, []]));
   for (const s of mp.seats) byGroup.get(seatGroup(s))?.push(s);
   // Within a group, safest seats sit furthest from the centre.
@@ -144,7 +161,7 @@ export function renderHemicycle(mp) {
   const dots = ordered.map(({ s, g }, i) => {
     const p = pts[i];
     const x = (cx + p.x * R).toFixed(1), y = (cy - p.y * R).toFixed(1);
-    return `<a href="/elections/vic/2026/districts/${esc(s.slug)}" class="hc-seat"><title>${esc(tip(s))}</title><circle cx="${x}" cy="${y}" r="${dot}" fill="${FILL[g]}"${s.lower_confidence ? ' stroke="#111" stroke-width="2.2" stroke-dasharray="3 2"' : g === "doubt" ? ' stroke="#7a6a3a" stroke-width="1.2"' : ""}/></a>`;
+    return `<a href="${esc(view.seatHref(s.slug))}" class="hc-seat"><title>${esc(tip(s))}</title><circle cx="${x}" cy="${y}" r="${dot}" fill="${FILL[g]}"${s.lower_confidence ? ' stroke="#111" stroke-width="2.2" stroke-dasharray="3 2"' : g === "doubt" ? ' stroke="#7a6a3a" stroke-width="1.2"' : ""}/></a>`;
   }).join("");
   const verdict = (k, label) => k >= MAJORITY ? `${label} has a majority` : `${MAJORITY - k} short of a majority`;
   const leader = Math.max(...["alp", "lnp", "onp", "grn"].map(party));
@@ -163,7 +180,7 @@ export function renderHemicycle(mp) {
   </div>
   <figure class="hc-fig">
     <svg viewBox="0 0 ${W} 340" role="img" aria-labelledby="hc-t hc-d" class="hc-svg">
-      <title id="hc-t">Projected Victorian Legislative Assembly, ${n} seats</title>
+      <title id="hc-t">Projected ${view.chamber}, ${n} seats</title>
       <desc id="hc-d">Left bloc ${left} seats, right bloc ${right}, ${doubt} in doubt, ${party("others")} independent, ${other} not modelled. ${MAJORITY} seats are needed to govern. The table below lists the same numbers.</desc>
       <defs>
         <pattern id="hc-doubt" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#efe8d4"/><rect width="3" height="6" fill="#cbbd92"/></pattern>
@@ -185,7 +202,7 @@ export function renderHemicycle(mp) {
       <tbody>${["lnp", "onp", "alp", "grn", "others"].filter((p) => p !== "others" || party(p)).map(row).join("")}<tr><th scope="row">In doubt</th><td colspan="2"></td><td>${doubt}</td></tr>${other ? `<tr><th scope="row">Not modelled</th><td colspan="2"></td><td>${other}</td></tr>` : ""}</tbody></table>
     <div>
       <h3 class="small">Seats in doubt, closest first</h3>
-      ${doubtSeats.length ? `<ol class="hc-doubt small">${doubtSeats.map((s) => `<li><a href="/elections/vic/2026/districts/${esc(s.slug)}">${esc(s.name)}</a> <span class="muted">${PARTY_LABEL[s.leader]} by ${s.margin_central} v ${PARTY_LABEL[s.finalists.find((x) => x !== s.leader)]}</span></li>`).join("")}</ol>` : `<p class="small muted">None.</p>`}
+      ${doubtSeats.length ? `<ol class="hc-doubt small">${doubtSeats.map((s) => `<li><a href="${esc(view.seatHref(s.slug))}">${esc(s.name)}</a> <span class="muted">${PARTY_LABEL[s.leader]} by ${s.margin_central} v ${PARTY_LABEL[s.finalists.find((x) => x !== s.leader)]}</span></li>`).join("")}</ol>` : `<p class="small muted">None.</p>`}
     </div>
   </div>
 </section>`;

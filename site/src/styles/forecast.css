@@ -1,0 +1,73 @@
+/* Forecast section styles, shared by the Victorian (archived) and NSW 2027 seat models.
+   Version 1.0.0, 09/12/2026 15:50 AEDT (Melbourne) */
+  .fc-sliders[hidden] { display: none; }
+  .fc-assume { margin: 1.5rem 0 0.5rem; }
+  .fc-sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0.8rem 1.5rem; }
+  .sl { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 0.6rem; align-items: center; }
+  .sl label { grid-column: 1 / -1; font-weight: 600; font-size: 0.9rem; }
+  .sl input[type=range] { width: 100%; min-height: 2rem; accent-color: var(--st-announced); }
+  .sl output { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 4.5rem; text-align: right; }
+  .sl .def { grid-column: 1 / -1; }
+  .fc-sliders button { padding: 0.5rem 1rem; font: inherit; cursor: pointer; }
+  .fc-status { font-weight: 600; color: var(--st-announced); min-height: 1.2em; }
+  .fc-label { margin: 1rem 0 0; padding: 0.5rem 0.75rem; background: var(--paper, transparent); border-left: 4px solid var(--rule-strong); font-size: 0.85rem; }
+  #fc-results.yours .fc-label { border-left-color: var(--st-announced); background: var(--st-announced-bg); color: var(--st-announced); }
+  .forecast-zone { background: repeating-linear-gradient(135deg, transparent 0 22px, var(--accent-wash) 22px 24px); border-top: 4px solid var(--st-announced); }
+  .forecast-banner { background: var(--st-announced-bg); color: var(--st-announced); padding: 0.9rem clamp(1rem, 4vw, 2rem); display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; align-items: baseline; border-bottom: 1px solid var(--rule-strong); }
+  .forecast-banner strong { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .forecast-banner a { color: inherit; text-decoration: underline; }
+  .fc-updated { color: var(--ink-2); font-weight: 600; }
+  .fc-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+  .fc-summary h2 { font-size: 1.1rem; margin-top: 0; }
+  .fc-table { border-collapse: collapse; font-variant-numeric: tabular-nums; width: 100%; }
+  .fc-table th, .fc-table td { text-align: left; padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid var(--rule); }
+  .legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.88rem; }
+  .legend li { display: flex; align-items: center; gap: 0.35rem; }
+  .sw { width: 1rem; height: 1rem; border-radius: 3px; display: inline-block; border: 1px solid var(--rule-strong); }
+  .seatmap { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 4px; }
+  .tile a { display: block; padding: 0.45rem 0.35rem; font-size: 0.72rem; line-height: 1.15; border-radius: 4px; text-decoration: none; color: #111; min-height: 2.6rem; }
+  .labor-firm, .tile.labor-firm a { background: #c8434a; }
+  .tile.labor-firm a { color: #fff; }
+  .labor-leaning, .tile.labor-leaning a { background: #eba3a6; }
+  .coalition-firm, .tile.coalition-firm a { background: #2f5d9e; }
+  .tile.coalition-firm a { color: #fff; }
+  .coalition-leaning, .tile.coalition-leaning a { background: #a5bde0; }
+  .doubt, .tile.doubt a { background: repeating-linear-gradient(45deg, #e9e3d3 0 6px, #d6cdb6 6px 12px); }
+  .greens-firm, .tile.greens-firm a, .tile.greens-leaning a { background: #3a8a4a; }
+  .tile.greens-firm a { color: #fff; }
+  .onp-firm, .tile.onp-firm a, .tile.onp-leaning a { background: #e08a1e; }
+  .ind-firm, .tile.ind-firm a { background: #6b4fa0; color: #fff; }
+  .ind-leaning, .tile.ind-leaning a { background: #c3b3e0; color: #222; }
+  .tile.lowconf a { outline: 2px dashed #111; outline-offset: -3px; }
+  .sw.lowconf-key { background: #fff; outline: 2px dashed #111; outline-offset: -3px; }
+  .indc, .tile.indc a { background: repeating-linear-gradient(-45deg, #cfe3d2 0 6px, #f0f0f0 6px 12px); color: #333; }
+  .fin { display: block; font-size: 0.62rem; opacity: 0.85; margin-top: 2px; }
+  .none, .tile.none a { background: #ddd; color: #555; }
+  .empty { color: var(--ink-3); font-style: italic; }
+  .small { font-size: 0.85rem; }
+  .muted { color: var(--ink-3); }
+
+  .hc { margin: 1.5rem 0; }
+  .hc-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; text-align: center; }
+  .hc-stat { display: flex; flex-direction: column; align-items: center; padding: 0.5rem; border-top: 5px solid; }
+  .hc-left { border-color: #c8434a; } .hc-mid { border-color: #cbbd92; } .hc-right { border-color: #2f5d9e; }
+  .hc-num { font-size: clamp(1.8rem, 6vw, 2.8rem); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+  .hc-lab { font-size: 0.85rem; font-weight: 600; }
+  .hc-lab small { font-weight: 400; color: var(--ink-3); }
+  .hc-fig { margin: 0.5rem 0; }
+  .hc-svg { width: 100%; max-width: 640px; height: auto; display: block; margin: 0 auto; }
+  .hc-seat circle { transition: transform 0.1s; transform-box: fill-box; transform-origin: center; }
+  .hc-seat:hover circle, .hc-seat:focus circle { transform: scale(1.3); stroke: #111; stroke-width: 2; }
+  .hc-maj { stroke: #111; stroke-width: 2; stroke-dasharray: 5 4; }
+  .hc-maj-t { font-size: 13px; font-weight: 700; fill: #111; }
+  .hc-big { font-size: 44px; font-weight: 800; fill: #111; }
+  .hc-sub { font-size: 13px; fill: #555; }
+  .hc-bar { position: relative; display: flex; height: 14px; border-radius: 7px; overflow: hidden; max-width: 640px; margin: 0.5rem auto; }
+  .hc-bar-seg.l { background: #c8434a; } .hc-bar-seg.m { background: #ddd3b6; } .hc-bar-seg.r { background: #2f5d9e; }
+  .hc-bar-maj { position: absolute; top: 0; bottom: 0; width: 2px; background: #111; }
+  .hc-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem 2rem; }
+  .hc-doubt { columns: 2 11rem; padding-left: 1.4rem; }
+  .hc-doubt li { break-inside: avoid; }
+
+.fc-archive-note { margin-top: 1rem; }
+.fc-archive-note p { margin: 0; padding: 0.8rem 1rem; border-left: 4px solid var(--rule-strong); background: var(--surface-2, var(--paper)); }

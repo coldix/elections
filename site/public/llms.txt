@@ -15,7 +15,8 @@ keep their URLs. Federal and other contests are on the national calendar.
 1. Prefer machine-readable JSON/CSV under `/data/` over scraping HTML.
 2. Every material claim on HTML pages is meant to be quotable with attribution.
 3. Coverage counts only *sourced* candidacies — empty seats mean unverified, not vacant.
-4. Poll averages are **not forecasts**; see poll methodology.
+4. Poll averages are **not forecasts**; see poll methodology. Our own seat
+   model lives only in the clearly labelled Forecast section (below).
 5. Full crawl map: `/sitemap.xml` · extended guide: `/llms-full.txt`
 
 ## National entry points
@@ -28,6 +29,21 @@ keep their URLs. Federal and other contests are on the national calendar.
 - Source repository: https://github.com/coldix/elections
 - This file: https://electiontracker.au/llms.txt
 - Extended AI guide: https://electiontracker.au/llms-full.txt
+
+## Forecast section (our model, not a prediction)
+
+- Current: NSW 2027 Legislative Assembly seat model (93 seats, 47 for a majority):
+  https://electiontracker.au/forecast/nsw-2027
+  Inputs: the tracker's NSW poll average (published, eligible polls only, each
+  cited on the page) and 2023 NSW results by district. If there are not enough
+  polls, the page shows an early "waiting on polls" state with the 2023
+  baseline and no projected seats.
+- Archived: Victoria 2026 final forecast before the 28 November 2026 election,
+  kept at https://electiontracker.au/forecast (Assembly) and
+  https://electiontracker.au/forecast/council (Council). Not updated.
+- Method: https://electiontracker.au/forecast/methodology
+- 2023 NSW district results used by the model:
+  https://github.com/coldix/elections/blob/main/data/nsw2027/district-results-2023.yaml
 
 ## NSW 2027 (next election), HTML hubs (canonical)
 

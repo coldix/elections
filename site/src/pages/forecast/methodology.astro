@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import "../../styles/forecast.css";
 import { FLOW_SCENARIOS, IN_DOUBT_PP, LEANING_PP, ONP_BASELINE_PP, buildMultiPartyForecast, loadVicInputs } from "../../../../scripts/lib/forecast.mjs";
 import { loadPolls, computePollAverage } from "../../../../scripts/lib/polls.mjs";
 const average = computePollAverage(loadPolls("vic2026"));
@@ -9,7 +10,7 @@ const pc = (x) => `${Math.round(x * 100)}%`;
 ---
 
 <Base
-  title="Forecast methodology — how our seat model works"
+  title="Forecast methodology: how our seat model works"
   description="How the Forecast section's seat model works: uniform swing from the latest poll average, three preference-flow scenarios, and firm, leaning and in-doubt ratings."
   breadcrumbs={[
     { name: "Forecast", href: "/forecast" },
@@ -24,6 +25,13 @@ const pc = (x) => `${Math.round(x * 100)}%`;
     <p class="eyebrow">Forecast section · methodology</p>
     <h1>How the seat model works</h1>
     <p class="lede">A deliberately simple model, so anyone can check it. Its code is public in the repository (<code>scripts/lib/forecast.mjs</code>).</p>
+    <aside class="fc-archive-note" role="note">
+      <p><strong>Which election?</strong> The figures on this page are from the Victorian model, now archived as the
+      final forecast before the 28 November 2026 election. The <a href="/forecast/nsw-2027">NSW 2027 seat model</a> uses
+      the same method, starting from the 2023 NSW result by district and the tracker's NSW poll average. One difference:
+      in NSW, a seat where an independent and Labor were the final two in 2023 (Kiama, Lake Macquarie, Sydney) starts from
+      that final count and moves by the statewide Labor swing, just as an independent v Coalition seat moves by the Coalition swing.</p>
+    </aside>
 
     <h2>1. Start from the poll average</h2>
     <p>The model takes the site's existing Victorian primary-vote average (see the <a href="/methodology">poll methodology</a>). It does not use any poll the average excludes.</p>

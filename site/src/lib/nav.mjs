@@ -138,12 +138,21 @@ export function navFor(pathname) {
   const scope = electionScope(path);
   const election = scope ? ELECTIONS[scope] : null;
 
+  // "States" opens a list of the state elections the site covers. NSW 2027 is
+  // next; Victoria 2026 has been held and is archived at its usual addresses.
+  // States not covered yet are left out; the calendar link covers them.
+  const states = [
+    { href: NSW2027, label: "NSW 2027", note: "Next election, 13 March 2027", tag: "Next", current: scope === "nsw" },
+    { href: VIC2026, label: "Victoria 2026", note: "Held 28 November 2026, archived", tag: "Archived", current: scope === "vic" },
+    { href: "/elections", label: "All state and territory elections", note: "Election calendar", current: false },
+  ];
+
   const global = [
-    { href: VIC2026, label: "Victoria", current: scope === "vic" },
+    { kind: "states", href: NSW2027, label: "States", current: scope === "vic" || scope === "nsw" },
     { href: FEDERAL_49, label: "Federal", current: scope === "federal" },
     { href: "/poll-tracker", label: "Poll tracker", current: path === "/poll-tracker" || path.startsWith("/poll-tracker/") },
     { href: "/elections", label: "Elections", current: path === "/elections" },
-    { href: "/forecast", label: "Forecast", current: path === "/forecast" || path.startsWith("/forecast/") },
+    { href: "/forecast/nsw-2027", label: "Forecast", current: path === "/forecast" || path.startsWith("/forecast/") },
     { href: "/latest", label: "What's new", current: path === "/latest" },
   ];
 
@@ -165,9 +174,9 @@ export function navFor(pathname) {
   ];
 
   const trackers = [
-    { href: VIC2026, label: "Victoria 2026" },
-    { href: FEDERAL_49, label: "Federal" },
     { href: NSW2027, label: "NSW 2027" },
+    { href: VIC2026, label: "Victoria 2026 (archived)" },
+    { href: FEDERAL_49, label: "Federal" },
     { href: "/elections", label: "All elections" },
     { href: "/latest", label: "What's new" },
   ];
@@ -204,6 +213,7 @@ export function navFor(pathname) {
     scope,
     election,
     global,
+    states,
     sections,
     more,
     footer: { trackers, thisElection, evidence, about, legal },

@@ -69,6 +69,7 @@ rules remain in the methodology documents above.
 - [greens-policy-audit-2026-08-02.md](greens-policy-audit-2026-08-02.md)
 - [changelog-liberal-nationals-firearms.md](changelog-liberal-nationals-firearms.md)
 - [missions/2026-12-09-nsw-2027-home-countdown.md](missions/2026-12-09-nsw-2027-home-countdown.md): home page moves to NSW 2027 with a countdown
+- [missions/2026-12-09-states-menu-nsw-forecast.md](missions/2026-12-09-states-menu-nsw-forecast.md): States menu and NSW 2027 seat model
 
 Additional lead notes are linked from the relevant working document. If a note
 is no longer useful, delete it rather than leaving an unlinked file.

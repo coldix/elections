@@ -34,7 +34,8 @@ test("federal pages are not given Victorian Assembly or Vic /polls shorts", () =
 test("Victorian Assembly marks Seats, not Policies", () => {
   const nav = navFor("/elections/vic/2026/assembly");
   assert.equal(electionScope("/elections/vic/2026/assembly"), "vic");
-  assert.equal(nav.global.find((g) => g.label === "Victoria").current, true);
+  assert.equal(nav.global.find((g) => g.label === "States").current, true);
+  assert.equal(nav.states.find((g) => g.label === "Victoria 2026").current, true);
   assert.equal(nav.global.find((g) => g.label === "Federal").current, false);
   assert.equal(nav.sections.find((s) => s.label === "Seats").current, true);
   assert.equal(nav.sections.filter((s) => s.current).length, 1);
