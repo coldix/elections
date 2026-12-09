@@ -1,37 +1,48 @@
 ---
 /**
- * Live countdown to election-day polls open (indicative 8:00 AEDT/AEST Melbourne).
- * Days/hours/minutes/seconds rendered at BUILD for no-JS; inline script ticks every second.
- * Label is careful: VEC is authoritative for poll hours and early voting.
+ * Live countdown to election-day polls open.
+ * Version 2.0.0, 09/12/2026 11:40 AEDT (Melbourne)
+ *
+ * Poll times are wall-clock times in the election's own zone. The offset is
+ * worked out from the IANA zone for that date (see lib/countdown.mjs), so the
+ * daylight saving change is handled. The browser compares absolute instants.
+ *
+ * Without JavaScript the card shows the date and poll hours as text and no
+ * numbers (a static build cannot know the time a visitor reads it).
+ * With JavaScript: days, hours, minutes and seconds until polls open, then
+ * "Polls open now", then "Polls closed, counting under way". Never negative.
  */
 import { daysUntil } from "../../../scripts/lib/data.mjs";
 import { formatDateLong } from "../lib/site.mjs";
+import { pollTimes, countdownState, PHASE_TEXT, clockLabel } from "../lib/countdown.mjs";
 
-const { election, keyDates = [] } = Astro.props;
+const {
+  election,
+  keyDates = [],
+  timeZone = "Australia/Sydney",
+  opens = "08:00",
+  closes = "18:00",
+  placeLabel = "Sydney and Melbourne time",
+  authority = {
+    name: "NSW Electoral Commission",
+    short: "NSWEC",
+    url: "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+  },
+} = Astro.props;
+
 const iso = election.election_day;
-// Typical Victorian election-day poll opening (AEDT in late November); confirm with VEC nearer the day.
-// Fixed +11 is correct for 2026-11-28 Melbourne; do not use bare local parse (CI is UTC).
-const targetIso = `${iso}T08:00:00+11:00`;
-const targetMs = new Date(targetIso).getTime();
+const times = pollTimes(iso, { opens, closes, timeZone });
+const dateLong = formatDateLong(iso);
+const openText = `${clockLabel(opens)} ${times.openZone}`;
+const closeText = `${clockLabel(closes)} ${times.closeZone}`;
 
-function partsFromMs(ms) {
-  const total = Math.max(0, Math.floor(ms / 1000));
-  const d = Math.floor(total / 86400);
-  const h = Math.floor((total % 86400) / 3600);
-  const m = Math.floor((total % 3600) / 60);
-  const s = total % 60;
-  const pad = (n, w = 2) => String(n).padStart(w, "0");
-  return {
-    d: pad(d, 3),
-    h: pad(h),
-    m: pad(m),
-    s: pad(s),
-    totalDays: Math.ceil(ms / 86400000),
-  };
-}
-
-const initial = partsFromMs(targetMs - Date.now());
-const daysLabel = daysUntil(iso);
+// Phase at build time only decides the wording of the no-JavaScript text.
+const built = countdownState(Date.now(), times.openMs, times.closeMs);
+const staticText = {
+  before: `Polls open ${openText} on ${dateLong} and close at ${closeText}.`,
+  open: `Polls opened ${openText} on ${dateLong} and close at ${closeText}.`,
+  closed: `Polls closed ${closeText} on ${dateLong}.`,
+}[built.phase];
 ---
 
 <div class="countdown card">
@@ -42,49 +53,50 @@ const daysLabel = daysUntil(iso);
         is a duplicate for screen readers and search engines. */}
     <p class="cd-title">{election.name}</p>
     <p class="cd-date">
-      <time datetime={iso}>{formatDateLong(iso)}</time>
+      <time datetime={iso}>{dateLong}</time>
       <span class="cd-date-sub"> · election day</span>
     </p>
     <p class="muted cd-note">
-      Clock to <strong>polls open</strong> (indicative 8:00 Melbourne time). Early voting and
-      exact hours: always check the
-      <a href="https://www.vec.vic.gov.au/voting/2026-state-election" rel="noopener">VEC</a>.
+      The clock counts down to <strong>polls opening at {openText}</strong> ({placeLabel}).
+      Polls close at {closeText}. For early voting and voting centres, check the
+      <a href={authority.url} rel="noopener">{authority.short ?? authority.name}</a>.
     </p>
   </div>
 
   <div
     class="cd-clock"
     role="timer"
-    aria-live="polite"
-    aria-atomic="true"
     data-countdown-clock
-    data-target={targetIso}
+    data-open={times.openIso}
+    data-close={times.closeIso}
+    data-phase={built.phase}
   >
-    <p class="cd-clock-label" id="cd-clock-label">Until polls open</p>
-    <div class="cd-grid mono" aria-labelledby="cd-clock-label">
+    <p class="cd-clock-label" data-cd-label>
+      {/* Without JavaScript there are no numbers, so the label names the day. */}
+      {built.phase === "before" ? "Polling day" : "Election day"}
+    </p>
+    <div class="cd-grid mono" data-cd-grid hidden>
       <div class="cd-cell">
-        <span class="cd-part" data-cd="d">{initial.d}</span>
+        <span class="cd-part" data-cd="d">000</span>
         <span class="cd-unit">days</span>
       </div>
       <span class="cd-sep" aria-hidden="true">:</span>
       <div class="cd-cell">
-        <span class="cd-part" data-cd="h">{initial.h}</span>
+        <span class="cd-part" data-cd="h">00</span>
         <span class="cd-unit">hrs</span>
       </div>
       <span class="cd-sep" aria-hidden="true">:</span>
       <div class="cd-cell">
-        <span class="cd-part" data-cd="m">{initial.m}</span>
+        <span class="cd-part" data-cd="m">00</span>
         <span class="cd-unit">min</span>
       </div>
       <span class="cd-sep" aria-hidden="true">:</span>
       <div class="cd-cell">
-        <span class="cd-part" data-cd="s">{initial.s}</span>
+        <span class="cd-part" data-cd="s">00</span>
         <span class="cd-unit">sec</span>
       </div>
     </div>
-    <p class="visually-hidden" data-cd-spoken>
-      {daysLabel} days until election day
-    </p>
+    <p class="cd-status" data-cd-status aria-live="polite">{staticText}</p>
   </div>
 
   {
@@ -104,58 +116,50 @@ const daysLabel = daysUntil(iso);
   }
 </div>
 
-<script is:inline>
-  (function () {
-    var root = document.querySelector("[data-countdown-clock]");
-    if (!root) return;
-    var target = new Date(root.getAttribute("data-target")).getTime();
-    if (!isFinite(target)) return;
+<script>
+  import { countdownState, PHASE_TEXT } from "../lib/countdown.mjs";
 
-    function pad(n, w) {
-      w = w || 2;
-      var s = String(Math.max(0, n | 0));
-      while (s.length < w) s = "0" + s;
-      return s;
-    }
+  const pad = (n: number, w = 2) => String(Math.max(0, n)).padStart(w, "0");
 
-    function tick() {
-      var ms = target - Date.now();
-      if (ms < 0) ms = 0;
-      var total = Math.floor(ms / 1000);
-      var d = Math.floor(total / 86400);
-      var h = Math.floor((total % 86400) / 3600);
-      var m = Math.floor((total % 3600) / 60);
-      var s = total % 60;
-      var set = function (key, val) {
-        var el = root.querySelector('[data-cd="' + key + '"]');
-        if (el) el.textContent = val;
-      };
-      set("d", pad(d, 3));
-      set("h", pad(h, 2));
-      set("m", pad(m, 2));
-      set("s", pad(s, 2));
-      var spoken = root.querySelector("[data-cd-spoken]");
-      if (spoken) {
-        spoken.textContent =
-          d +
-          " days, " +
-          h +
-          " hours, " +
-          m +
-          " minutes, " +
-          s +
-          " seconds until polls open";
+  for (const root of document.querySelectorAll<HTMLElement>("[data-countdown-clock]")) {
+    const openMs = Date.parse(root.dataset.open ?? "");
+    const closeMs = Date.parse(root.dataset.close ?? "");
+    if (!isFinite(openMs) || !isFinite(closeMs)) continue;
+
+    const grid = root.querySelector<HTMLElement>("[data-cd-grid]");
+    const label = root.querySelector<HTMLElement>("[data-cd-label]");
+    const status = root.querySelector<HTMLElement>("[data-cd-status]");
+    const set = (key: string, val: string) => {
+      const el = root.querySelector(`[data-cd="${key}"]`);
+      if (el) el.textContent = val;
+    };
+    let lastPhase = "";
+    let timer = 0;
+
+    const tick = () => {
+      const s = countdownState(Date.now(), openMs, closeMs);
+      if (s.phase === "before") {
+        set("d", pad(s.days, 3));
+        set("h", pad(s.hours));
+        set("m", pad(s.minutes));
+        set("s", pad(s.seconds));
       }
-      if (ms === 0 && root.getAttribute("data-done") !== "1") {
-        root.setAttribute("data-done", "1");
-        var lab = root.querySelector(".cd-clock-label");
-        if (lab) lab.textContent = "Election day";
+      if (s.phase !== lastPhase) {
+        lastPhase = s.phase;
+        root.dataset.phase = s.phase;
+        if (grid) grid.hidden = s.phase !== "before";
+        if (label) label.textContent = s.phase === "before" ? PHASE_TEXT.before : "Election day";
+        // Status text: keep the written date under the numbers before polling
+        // day; on the day it becomes the message itself.
+        if (status && s.phase !== "before") status.textContent = PHASE_TEXT[s.phase];
+        root.classList.toggle("cd-on-the-day", s.phase !== "before");
+        if (s.phase === "closed") window.clearInterval(timer);
       }
-    }
+    };
 
     tick();
-    setInterval(tick, 1000);
-  })();
+    timer = window.setInterval(tick, 1000);
+  }
 </script>
 
 <style>
@@ -247,6 +251,24 @@ const daysLabel = daysUntil(iso);
     opacity: 0.55;
     line-height: 1;
   }
+  .cd-grid[hidden] {
+    display: none;
+  }
+  .cd-status {
+    margin: 0.6rem 0 0;
+    max-width: 22rem;
+    margin-left: auto;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    color: var(--ink-2);
+  }
+  .cd-on-the-day .cd-status {
+    margin-top: 0;
+    font-size: clamp(1.25rem, 1rem + 1.2vw, 1.7rem);
+    font-weight: 680;
+    line-height: 1.2;
+    color: var(--accent-ink);
+  }
   .cd-dates {
     grid-column: 1 / -1;
     list-style: none;
@@ -290,6 +312,9 @@ const daysLabel = daysUntil(iso);
     }
     .cd-grid {
       justify-content: flex-start;
+    }
+    .cd-status {
+      margin-left: 0;
     }
   }
 </style>

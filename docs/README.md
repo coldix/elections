@@ -11,11 +11,11 @@ broken.
 
 | Area | Live URLs | Rules / operations |
 |---|---|---|
-| National home | `/` | [scope.md](scope.md) |
+| National home (NSW 2027 countdown) | `/` | [scope.md](scope.md), [missions/2026-12-09-nsw-2027-home-countdown.md](missions/2026-12-09-nsw-2027-home-countdown.md) |
 | What's new | `/latest` | [changelog.md](changelog.md), [poll-methodology.md](poll-methodology.md) |
 | Upcoming elections | `/elections` | [methodology.md](methodology.md) |
 | Site menu and sitemap | header, footer, public tree | [nav-tree.md](nav-tree.md) |
-| Victoria 2026 (full) | `/elections/vic/2026` | [methodology.md](methodology.md) |
+| Victoria 2026 (archived, URLs unchanged) | `/elections/vic/2026` | [methodology.md](methodology.md) |
 | Assembly and districts | `/elections/vic/2026/assembly`, `/elections/vic/2026/districts/*` | [methodology.md](methodology.md), ADR-17 |
 | Council and regions | `/elections/vic/2026/council`, `/elections/vic/2026/regions/*` | [methodology.md](methodology.md) |
 | Parties and policies | `/elections/vic/2026/parties/*`, `/elections/vic/2026/policies/*` | [policy-methodology.md](policy-methodology.md) |
@@ -68,6 +68,7 @@ rules remain in the methodology documents above.
 - [labor-policy-audit-2026-08-02.md](labor-policy-audit-2026-08-02.md)
 - [greens-policy-audit-2026-08-02.md](greens-policy-audit-2026-08-02.md)
 - [changelog-liberal-nationals-firearms.md](changelog-liberal-nationals-firearms.md)
+- [missions/2026-12-09-nsw-2027-home-countdown.md](missions/2026-12-09-nsw-2027-home-countdown.md): home page moves to NSW 2027 with a countdown
 
 Additional lead notes are linked from the relevant working document. If a note
 is no longer useful, delete it rather than leaving an unlinked file.

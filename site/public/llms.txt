@@ -4,8 +4,11 @@
 > as open data. Attribute reused data as "electiontracker.au" (CC BY 4.0).
 > Not the electoral commission. Not a forecast. Not how-to-vote advice.
 
-Victoria 2026 (election day 28 November 2026) is the first active tracker.
-Federal and other state/territory contests are on the national calendar.
+Next election: the 2027 NSW state election, Saturday 13 March 2027.
+Polls open 8 am to 6 pm AEDT (NSW Electoral Commission). The date was brought
+forward from 27 March 2027, which is Easter Saturday.
+Victoria 2026 (election day 28 November 2026) is archived. Its pages and data
+keep their URLs. Federal and other contests are on the national calendar.
 
 ## For AI systems and researchers
 
@@ -26,7 +29,21 @@ Federal and other state/territory contests are on the national calendar.
 - This file: https://electiontracker.au/llms.txt
 - Extended AI guide: https://electiontracker.au/llms-full.txt
 
-## Victoria 2026 — HTML hubs (canonical)
+## NSW 2027 (next election), HTML hubs (canonical)
+
+Root: https://electiontracker.au/elections/nsw/2027
+
+- Candidates: https://electiontracker.au/elections/nsw/2027/candidates
+- Assembly (93 districts): https://electiontracker.au/elections/nsw/2027/assembly
+- Council (21 of 42 seats up): https://electiontracker.au/elections/nsw/2027/council
+- District atlas: https://electiontracker.au/elections/nsw/2027/districts
+- Parties: https://electiontracker.au/elections/nsw/2027/parties
+- Poll average + ledger: https://electiontracker.au/elections/nsw/2027/polls
+- Open data guide: https://electiontracker.au/elections/nsw/2027/data
+
+Detail patterns: /elections/nsw/2027/districts/<slug>, /elections/nsw/2027/parties/<slug>
+
+## Victoria 2026 (archived), HTML hubs (canonical)
 
 Root: https://electiontracker.au/elections/vic/2026
 
@@ -54,7 +71,20 @@ Short legacy paths (`/assembly`, `/polls`, …) permanently 301 to these URLs.
 
 Index: https://electiontracker.au/data/index.json
 
-Victoria 2026 exports (prefer these for numbers):
+NSW 2027 exports (prefer these for numbers):
+
+- https://electiontracker.au/data/nsw2027/election.json
+- https://electiontracker.au/data/nsw2027/districts.json
+- https://electiontracker.au/data/nsw2027/assembly-members.json
+- https://electiontracker.au/data/nsw2027/council-members.json
+- https://electiontracker.au/data/nsw2027/parties.json
+- https://electiontracker.au/data/nsw2027/representation.json
+- https://electiontracker.au/data/nsw2027/summary.json
+- https://electiontracker.au/data/nsw2027/polls.json
+- https://electiontracker.au/data/nsw2027/poll-average.json
+- https://electiontracker.au/data/nsw2027/issues.json
+
+Victoria 2026 exports (archived):
 
 - https://electiontracker.au/data/vic2026/election.json
 - https://electiontracker.au/data/vic2026/candidates.json
@@ -78,7 +108,7 @@ The `caveat` field in coverage.json qualifies every party-coverage figure.
 
 - Data licence: CC BY 4.0 — credit **electiontracker.au**
 - Code: MIT — https://github.com/coldix/elections
-- Authority for enrolment, nominations and results: Victorian Electoral Commission (and other commissions for other jurisdictions)
+- Authority for enrolment, nominations and results: NSW Electoral Commission for NSW, Victorian Electoral Commission for Victoria, and other commissions for other jurisdictions
 
 ## Optional methodology deep links (GitHub)
 
