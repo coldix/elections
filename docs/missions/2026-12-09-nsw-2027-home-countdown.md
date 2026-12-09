@@ -1,6 +1,6 @@
 # Mission: home page leads with NSW 2027, with a live countdown
 
-Version 1.1.0, 09/12/2026 11:15 AEDT (Melbourne)
+Version 1.2.0, 09/12/2026 11:24 AEDT (Melbourne)
 
 - Repo: coldix/elections
 - Branch: `nsw-2027-home-countdown` (from main at fa7f3eb)
@@ -53,7 +53,23 @@ Source: https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-el
 
 - The site-wide `<title>` suffix (" — Australian Election Tracker") in the
   Base layout uses an em dash. It touches every page, so it is not changed here.
-- The issues survey card on the home page still asks "What should decide
-  Victoria 2026?". It is a shared component; swap it when a NSW survey exists.
-- The Victoria 2026 page uses the same countdown component, so it now reads
-  "Polls closed, counting under way" instead of the old "Election day" with zeros.
+
+## Pre-merge fixes (Number One, 09/12/2026)
+
+Colin asked Number One to fix the two review points and merge.
+
+- **Victoria 2026 concluded state.** The countdown component and logic now take a
+  `concluded` option. The archived Victoria 2026 page sets it, so the card shows
+  "Election held Saturday 28 November 2026" (the date comes from
+  `data/vic2026/election.yaml`) with a link to the VEC 2026 state election results
+  (https://www.vec.vic.gov.au/results/2026-results). This site has no Victoria 2026
+  results page of its own. The concluded card has no clock numbers and no browser
+  timer, so it reads the same with or without JavaScript. The NSW countdown on the
+  home page is unchanged. Two tests cover the concluded state.
+- **Home page survey cards.** An NSW 2027 State Election Survey now exists at
+  https://survey.oze.au/s/nsw-2027, so the home page issues card now asks
+  "What matters most to you ahead of the NSW 2027 election?" and links to it.
+  The Victorian monthly poll and the Victoria 2026 issues survey closed on
+  28 November 2026, so the home page monthly card is now labelled as the poll
+  archive. `SurveyInvite` is only used on the home page. The survey cards on the
+  Victoria and federal pages are unchanged.

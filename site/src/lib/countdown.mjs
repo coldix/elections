@@ -2,7 +2,8 @@
  * Election-day countdown logic, shared by the Countdown component (build time
  * and browser) and the tests.
  *
- * Version 1.0.0, 09/12/2026 11:20 AEDT (Melbourne)
+ * Version 1.1.0, 09/12/2026 11:20 AEDT (Melbourne). Adds the "concluded" state
+ * for an archived election whose result is settled.
  *
  * Poll times are wall-clock times in the election's own time zone. The UTC
  * offset for that date is worked out from the IANA zone (not hard-coded), so a
@@ -76,8 +77,12 @@ export const PHASE_TEXT = {
 /**
  * Where the clock stands at `nowMs`. Never returns negative parts: once polls
  * open the parts are all zero and `phase` carries the message.
+ *
+ * `concluded: true` is for an archived election whose count is finished: the
+ * phase is always "concluded", whatever the clock says.
  */
-export function countdownState(nowMs, openMs, closeMs) {
+export function countdownState(nowMs, openMs, closeMs, { concluded = false } = {}) {
+  if (concluded) return { phase: "concluded", days: 0, hours: 0, minutes: 0, seconds: 0 };
   if (nowMs >= closeMs) return { phase: "closed", days: 0, hours: 0, minutes: 0, seconds: 0 };
   if (nowMs >= openMs) return { phase: "open", days: 0, hours: 0, minutes: 0, seconds: 0 };
   const total = Math.floor((openMs - nowMs) / 1000);
@@ -88,6 +93,11 @@ export function countdownState(nowMs, openMs, closeMs) {
     minutes: Math.floor((total % 3600) / 60),
     seconds: total % 60,
   };
+}
+
+/** "Election held Saturday 28 November 2026" for a concluded election. */
+export function concludedHeadline(dateLong) {
+  return `Election held ${dateLong}`;
 }
 
 /** "8 am", "6 pm", "8:30 am" from "08:00" style input. */

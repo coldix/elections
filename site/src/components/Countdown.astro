@@ -11,10 +11,16 @@
  * numbers (a static build cannot know the time a visitor reads it).
  * With JavaScript: days, hours, minutes and seconds until polls open, then
  * "Polls open now", then "Polls closed, counting under way". Never negative.
+ *
+ * concluded: true is for an archived election whose result is settled (the
+ * Victoria 2026 page). The card then shows "Election held <date>" with an
+ * optional link to the official results, the same with or without JavaScript,
+ * and the browser clock leaves it alone (no data-countdown-clock attribute).
+ * Version 2.1.0, 09/12/2026 11:25 AEDT (Melbourne)
  */
 import { daysUntil } from "../../../scripts/lib/data.mjs";
 import { formatDateLong } from "../lib/site.mjs";
-import { pollTimes, countdownState, PHASE_TEXT, clockLabel } from "../lib/countdown.mjs";
+import { pollTimes, countdownState, clockLabel, concludedHeadline } from "../lib/countdown.mjs";
 
 const {
   election,
@@ -28,6 +34,8 @@ const {
     short: "NSWEC",
     url: "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
   },
+  concluded = false,
+  resultsLink = null,
 } = Astro.props;
 
 const iso = election.election_day;
@@ -37,17 +45,18 @@ const openText = `${clockLabel(opens)} ${times.openZone}`;
 const closeText = `${clockLabel(closes)} ${times.closeZone}`;
 
 // Phase at build time only decides the wording of the no-JavaScript text.
-const built = countdownState(Date.now(), times.openMs, times.closeMs);
+const built = countdownState(Date.now(), times.openMs, times.closeMs, { concluded });
 const staticText = {
   before: `Polls open ${openText} on ${dateLong} and close at ${closeText}.`,
   open: `Polls opened ${openText} on ${dateLong} and close at ${closeText}.`,
+  concluded: concludedHeadline(dateLong),
   closed: `Polls closed ${closeText} on ${dateLong}.`,
 }[built.phase];
 ---
 
 <div class="countdown card">
   <div class="cd-main">
-    <p class="eyebrow">Countdown</p>
+    <p class="eyebrow">{concluded ? "Archived election" : "Countdown"}</p>
     {/* Deliberately not a heading: this card sits inside a section already
         titled with the election name, and a second h2 carrying identical text
         is a duplicate for screen readers and search engines. */}
@@ -57,24 +66,38 @@ const staticText = {
       <span class="cd-date-sub"> · election day</span>
     </p>
     <p class="muted cd-note">
+      {concluded ? (
+        <Fragment>
+          The count is finished. Official results are published by the
+          <a href={resultsLink ? resultsLink.url : authority.url} rel="noopener">{authority.name}</a>.
+        </Fragment>
+      ) : (
+      <Fragment>
       The clock counts down to <strong>polls opening at {openText}</strong> ({placeLabel}).
       Polls close at {closeText}. For early voting and voting centres, check the
       <a href={authority.url} rel="noopener">{authority.short ?? authority.name}</a>.
+      </Fragment>
+      )}
     </p>
   </div>
 
   <div
-    class="cd-clock"
-    role="timer"
-    data-countdown-clock
-    data-open={times.openIso}
-    data-close={times.closeIso}
+    class:list={["cd-clock", concluded && "cd-concluded cd-on-the-day"]}
+    role={concluded ? undefined : "timer"}
+    data-countdown-clock={concluded ? undefined : true}
+    data-open={concluded ? undefined : times.openIso}
+    data-close={concluded ? undefined : times.closeIso}
     data-phase={built.phase}
   >
-    <p class="cd-clock-label" data-cd-label>
-      {/* Without JavaScript there are no numbers, so the label names the day. */}
-      {built.phase === "before" ? "Polling day" : "Election day"}
-    </p>
+    {
+      !concluded && (
+        <p class="cd-clock-label" data-cd-label>
+          {/* Without JavaScript there are no numbers, so the label names the day. */}
+          {built.phase === "before" ? "Polling day" : "Election day"}
+        </p>
+      )
+    }
+    {!concluded && (
     <div class="cd-grid mono" data-cd-grid hidden>
       <div class="cd-cell">
         <span class="cd-part" data-cd="d">000</span>
@@ -96,7 +119,15 @@ const staticText = {
         <span class="cd-unit">sec</span>
       </div>
     </div>
-    <p class="cd-status" data-cd-status aria-live="polite">{staticText}</p>
+    )}
+    <p class="cd-status" data-cd-status aria-live={concluded ? undefined : "polite"}>{staticText}</p>
+    {
+      concluded && resultsLink && (
+        <p class="cd-results">
+          <a href={resultsLink.url} rel="noopener">{resultsLink.label}</a>
+        </p>
+      )
+    }
   </div>
 
   {
@@ -268,6 +299,11 @@ const staticText = {
     font-weight: 680;
     line-height: 1.2;
     color: var(--accent-ink);
+  }
+  .cd-results {
+    margin: 0.6rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 600;
   }
   .cd-dates {
     grid-column: 1 / -1;

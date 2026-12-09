@@ -49,6 +49,12 @@ export const OZE_ISSUES_SURVEY = {
   home: "https://survey.oze.au",
 };
 
+/** Open oze NSW 2027 State Election Survey (8 short steps, about 3 minutes). */
+export const OZE_NSW_2027_SURVEY = {
+  url: "https://survey.oze.au/s/nsw-2027",
+  home: "https://survey.oze.au",
+};
+
 /** Canonical path prefix for the active Vic 2026 tracker (HTML pages). */
 export const VIC2026 = "/elections/vic/2026";
 

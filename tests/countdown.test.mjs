@@ -8,6 +8,7 @@ import {
   countdownState,
   PHASE_TEXT,
   clockLabel,
+  concludedHeadline,
 } from "../site/src/lib/countdown.mjs";
 import { loadStateFoundationElection } from "../scripts/lib/state-foundation.mjs";
 
@@ -85,4 +86,25 @@ test("clock labels read naturally", () => {
   assert.equal(clockLabel("18:00"), "6 pm");
   assert.equal(clockLabel("12:00"), "12 pm");
   assert.equal(clockLabel("08:30"), "8:30 am");
+});
+
+const VIC = pollTimes("2026-11-28", { timeZone: "Australia/Melbourne" });
+
+test("a concluded election is always concluded, whatever the clock says", () => {
+  for (const now of [VIC.openMs - 86400000, VIC.openMs + 3600000, VIC.closeMs + 86400000 * 30]) {
+    const s = countdownState(now, VIC.openMs, VIC.closeMs, { concluded: true });
+    assert.deepEqual({ ...s }, { phase: "concluded", days: 0, hours: 0, minutes: 0, seconds: 0 });
+  }
+  // Without the option, the same past election is only "closed".
+  assert.equal(countdownState(VIC.closeMs + 1000, VIC.openMs, VIC.closeMs).phase, "closed");
+});
+
+test("the concluded headline names the election day from the Victoria data", async () => {
+  const { loadElection } = await import("../scripts/lib/data.mjs");
+  const { formatDateLong } = await import("../site/src/lib/site.mjs");
+  const { election } = loadElection("vic2026");
+  assert.equal(election.election_day, "2026-11-28");
+  const headline = concludedHeadline(formatDateLong(election.election_day));
+  assert.equal(headline, "Election held Saturday 28 November 2026");
+  assert.ok(!headline.includes("\u2014"));
 });
