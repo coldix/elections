@@ -1,6 +1,6 @@
 # Australian Election Tracker
 
-> **Updated** 2026-11-17  
+> **Updated** 2026-12-09  
 > Live at [electiontracker.au](https://electiontracker.au) · `main` deploys automatically
 
 **[electiontracker.au](https://electiontracker.au)** is an open, sourced and
@@ -304,10 +304,22 @@ new commits; history is not rewritten.
 The national shell, upcoming-election calendar, future-election foundation
 pages and the full Victoria 2026 tracker are live. Header and footer are
 election-scoped (Victoria / Federal / Elections / What’s new, plus a section
-bar inside each tracker). The poll tracker and the labelled Forecast section
-went live on 28 Oct 2026. PR #62 (a Support page with optional Stripe Payment
-Link buttons) is open and waiting for Colin.
-GitHub issue #32 (extra Berwick details for Rana Khan) remains open.
+bar inside each tracker; since 9 Dec 2026 the top menu has a States menu, see below). The poll tracker and the labelled Forecast section
+went live on 28 Oct 2026.
+
+Since 9 Dec 2026 the site looks ahead to NSW 2027 (polls open 8 am AEDT on
+Saturday 13 March 2027). The home page leads with NSW 2027 and a live
+countdown, with Victoria 2026 in its own archived block
+([PR #94](https://github.com/coldix/elections/pull/94)). The survey links
+point to the open NSW 2027 survey, and the closed Victorian surveys share one
+archive card ([PR #95](https://github.com/coldix/elections/pull/95)). The top
+menu has a States menu with NSW 2027 first and Victoria 2026 marked archived,
+and a NSW 2027 seat model is live at `/forecast/nsw-2027`, built from the
+tracker's NSW poll average and the 2023 NSW result for all 93 districts. The
+Victorian forecast pages keep their URLs and are marked archived
+([PR #96](https://github.com/coldix/elections/pull/96)). Mission notes:
+[docs/missions/2026-12-09-nsw-2027-home-countdown.md](docs/missions/2026-12-09-nsw-2027-home-countdown.md)
+and [docs/missions/2026-12-09-states-menu-nsw-forecast.md](docs/missions/2026-12-09-states-menu-nsw-forecast.md).
 
 At this checkpoint the Victorian ledger holds **334** candidacies and **18**
 statewide polls, and federal-49 holds **19** primary-vote polls. Every
