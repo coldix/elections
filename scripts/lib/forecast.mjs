@@ -165,6 +165,20 @@ export function buildForecast(average, results, districts, flows = FLOW_SCENARIO
 }
 
 /** Load the Vic inputs from the repo data dir (works from scripts and the Astro build). */
+/** NSW 2027 inputs: 2023 district results and the 93 districts. */
+export async function loadNswInputs() {
+  const { readFileSync, existsSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  const { parse } = await import("yaml");
+  const roots = [join(process.cwd(), "data"), join(process.cwd(), "..", "data")];
+  const root = roots.find((r) => existsSync(join(r, "nsw2027", "district-results-2023.yaml")));
+  if (!root) throw new Error("data/nsw2027/district-results-2023.yaml not found");
+  return {
+    results: parse(readFileSync(join(root, "nsw2027", "district-results-2023.yaml"), "utf8")),
+    districts: parse(readFileSync(join(root, "nsw2027", "districts.yaml"), "utf8")).districts,
+  };
+}
+
 export async function loadVicInputs() {
   const { readFileSync, existsSync } = await import("node:fs");
   const { join } = await import("node:path");
@@ -263,8 +277,17 @@ export function twoCandidate(prim, a, b, weights) {
   return r1((va / (va + vb)) * 100);
 }
 
-export function buildMultiPartyForecast(rawAverage, results, districts, params = {}) {
+/**
+ * Per-election settings that are not assumptions: the baseline year for notes,
+ * and whether an independent's final count against Labor (not only against the
+ * Coalition) is carried forward. Victoria 2026 keeps the original behaviour.
+ */
+export const VIC_MODEL = Object.freeze({ year: 2022, independentVsLabor: false });
+export const NSW_MODEL = Object.freeze({ year: 2023, independentVsLabor: true });
+
+export function buildMultiPartyForecast(rawAverage, results, districts, params = {}, model = VIC_MODEL) {
   const p = { ...DEFAULT_PARAMS, ...params };
+  const Y = model.year;
   const onpBaseline = p.onpBaseline;
   const average = adjustAverage(rawAverage, p.onpShift);
   const twoParty = buildForecast(average, results, districts, scenariosFor(p));
@@ -284,19 +307,25 @@ export function buildMultiPartyForecast(rawAverage, results, districts, params =
       const tcp = d.two_candidate_preferred;
       const w = tcp?.winner, r = tcp?.runner_up;
       const coal = [w, r].find((x) => x && COALITION.has(x.party));
+      const lab = model.independentVsLabor ? [w, r].find((x) => x && x.party === "labor") : null;
+      const major = coal ?? lab;
       const ind = [w, r].find((x) => x && x.party === "independent");
-      if (coal && ind) {
-        const swing = average.lnp - base.lnp;
-        const share = Math.min(100, Math.max(0, coal.pct + swing));
-        const leader = share >= 50 ? "lnp" : "others";
+      if (major && ind) {
+        const key = coal ? "lnp" : "alp";
+        const swing = average[key] - base[key];
+        const share = Math.min(100, Math.max(0, major.pct + swing));
+        const leader = share >= 50 ? key : "others";
         const margin = r1(Math.abs(share - 50));
         const byScenario = Object.fromEntries(twoParty.scenarios.map((sc) => [sc.id, { leader, margin }]));
-        const supp = hasLabor ? "" : " The 2022 count was a supplementary election with no Labor candidate, so the usual method cannot run.";
-        const note = `Lower confidence. Starts from the 2022 final count (${PARTY_WORD[coal.party]} ${r1(coal.pct)}% v Independent ${r1(ind.pct)}%) and moves it by the statewide Coalition swing (${swing >= 0 ? "+" : ""}${r1(swing)} pts). It assumes a similar independent runs again and ignores any One Nation or Labor change here.${supp}`;
-        return { slug: d.slug, name, winner2022, onp_baseline: p2022.onp_baseline, status: "modelled", lower_confidence: true, note, method: "2022 final two + Coalition swing", primaries: prim, finalists: ["lnp", "others"], leader, margin_central: margin, rating: classify(margin), by_scenario: byScenario };
+        const supp = hasLabor ? "" : ` The ${Y} count was a supplementary election with no Labor candidate, so the usual method cannot run.`;
+        const word = coal ? PARTY_WORD[coal.party] : "Labor";
+        const side = coal ? "Coalition" : "Labor";
+        const other = coal ? "One Nation or Labor" : "One Nation or Coalition";
+        const note = `Lower confidence. Starts from the ${Y} final count (${word} ${r1(major.pct)}% v Independent ${r1(ind.pct)}%) and moves it by the statewide ${side} swing (${swing >= 0 ? "+" : ""}${r1(swing)} pts). It assumes a similar independent runs again and ignores any ${other} change here.${supp}`;
+        return { slug: d.slug, name, winner2022, onp_baseline: p2022.onp_baseline, status: "modelled", lower_confidence: true, note, method: `${Y} final two + ${side} swing`, primaries: prim, finalists: [key, "others"], leader, margin_central: margin, rating: classify(margin), by_scenario: byScenario };
       }
       if (!hasLabor) {
-        return { slug: d.slug, name, winner2022, status: "not-modelled", reason: "No Labor candidate in the 2022 count (supplementary election), so there is no baseline to swing" };
+        return { slug: d.slug, name, winner2022, status: "not-modelled", reason: `No Labor candidate in the ${Y} count (supplementary election), so there is no baseline to swing` };
       }
     }
     const parties = othersTop ? order.filter((k) => k !== "others") : order;
@@ -372,4 +401,41 @@ export function buildMultiPartyForecast(rawAverage, results, districts, params =
     total: seats.length,
     twoParty,
   };
+}
+
+/**
+ * NSW only: choose the One Nation starting share for districts where it did
+ * not stand in 2023 so that the model's implied statewide One Nation vote
+ * matches the One Nation poll average the model uses. Victoria keeps its
+ * editor-set 5% (DEFAULT_PARAMS.onpBaseline).
+ *
+ * The implied figure rises steadily with the starting share, so a bisection
+ * finds the match. Result is rounded to 0.1 points. If no starting share in
+ * [0, maxBaseline] reaches the poll average, the closest end is returned.
+ */
+export function calibrateOnpBaseline(rawAverage, results, districts, model = NSW_MODEL, { maxBaseline = 12 } = {}) {
+  const formal = new Map(results.districts.map((d) => [d.slug, d.formal ?? 1]));
+  const run = (b) => buildMultiPartyForecast(rawAverage, results, districts, { onpBaseline: b }, model);
+  // Unrounded implied statewide figure (the reported one is rounded to 0.1).
+  const implied = (b) => {
+    let w = 0, o = 0;
+    for (const s of run(b).seats) {
+      if (!s.primaries) continue;
+      const f = formal.get(s.slug) ?? 1;
+      w += f;
+      o += f * s.primaries.onp;
+    }
+    return w ? o / w : null;
+  };
+  const target = run(0).onp_poll_average;
+  if (target == null) return 0;
+  let lo = 0, hi = maxBaseline;
+  if (implied(lo) >= target) return 0;
+  if (implied(hi) <= target) return maxBaseline;
+  for (let i = 0; i < 40; i++) {
+    const mid = (lo + hi) / 2;
+    if (implied(mid) < target) lo = mid;
+    else hi = mid;
+  }
+  return Math.round(((lo + hi) / 2) * 10) / 10;
 }

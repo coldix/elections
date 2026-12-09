@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import "../../styles/forecast.css";
 import { formatDate } from "../../lib/site.mjs";
 import { loadPolls, computePollAverage } from "../../../../scripts/lib/polls.mjs";
 import { baselineFromResults, loadVicInputs } from "../../../../scripts/lib/forecast.mjs";
@@ -32,8 +33,8 @@ const clientData = fc ? {
 ---
 
 <Base
-  title="Council forecast: our model, not a prediction"
-  description="This site's own seat model for the Victorian Legislative Council: 2022 upper house vote by region, moved by the statewide poll swing, counted with a one-sixth quota under three preference assumptions."
+  title="Victoria 2026 Council final forecast (archived): our model, not a prediction"
+  description="Archived final forecast before the 28 November 2026 election. This site's own seat model for the Victorian Legislative Council: 2022 upper house vote by region, moved by the statewide poll swing, counted with a one-sixth quota under three preference assumptions."
   breadcrumbs={[{ name: "Forecast", href: "/forecast" }, { name: "Council", href: "/forecast/council" }]}
   ogImagePath="/images/og-forecast-council.jpg"
   ogImageAlt="Victorian Legislative Council seat model with exhaust and same-side preference sliders. electiontracker.au/forecast/council"
@@ -43,8 +44,14 @@ const clientData = fc ? {
       <strong>Forecast: our model, not a prediction of the result</strong>
       <span>Everything on this page is our own calculation. It is not sourced data. <a href="#method">How the model works</a></span>
     </div>
+    <div class="wrap fc-archive-note" role="note">
+      <p><strong>Archived: final forecast before the 28 November 2026 Victorian election.</strong>
+      This page is kept at the same address as a record of what the model showed. It is not updated. The current
+      forecast is the <a href="/forecast/nsw-2027">NSW 2027 seat model</a>. For official Victorian results, see the
+      <a href="https://www.vec.vic.gov.au" rel="noopener">Victorian Electoral Commission</a>.</p>
+    </div>
     <div class="wrap section">
-      <p class="eyebrow">Forecast section · model output · <a href="/forecast">Assembly forecast</a></p>
+      <p class="eyebrow">Forecast section · model output · <a href="/forecast">Victorian Assembly forecast (archived)</a> · <a href="/forecast/nsw-2027">NSW 2027 forecast</a></p>
       <h1>Victorian Legislative Council seat model</h1>
       <p class="lede">What the current poll average would mean for the 40 upper house seats: 8 regions, 5 members each. We take each party's 2022 upper house vote in each region, move it by the statewide swing, and count it with a one-sixth quota.</p>
       <p class="fc-updated">Last updated {updated ? formatDate(updated) : "not known"} · poll average as of {fc ? formatDate(average.as_of) : "not available"}</p>

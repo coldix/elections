@@ -1,0 +1,292 @@
+---
+/**
+ * NSW 2027 Legislative Assembly seat model (Forecast section).
+ * Version 1.0.0, 09/12/2026 15:50 AEDT (Melbourne)
+ *
+ * Inputs: the tracker's NSW poll average (published, eligible polls only) and
+ * the 2023 NSW district results. Same method as the Victorian model. If the
+ * average is not usable, the page shows a "waiting on polls" state with the
+ * 2023 baseline and no projected seats.
+ */
+import Base from "../../layouts/Base.astro";
+import { SITE, NSW2027, formatDate } from "../../lib/site.mjs";
+import { loadPolls, computePollAverage } from "../../../../scripts/lib/polls.mjs";
+import { buildMultiPartyForecast, loadNswInputs, NSW_MODEL, DEFAULT_PARAMS, PARTY_LABEL, calibrateOnpBaseline } from "../../../../scripts/lib/forecast.mjs";
+import { renderResults, slidersFor, NSW_VIEW } from "../../lib/forecast-view.mjs";
+import { forecastState, baselineRows, seats2023, pollSources, NSW_SEATS, NSW_MAJORITY } from "../../lib/nsw-forecast.mjs";
+import buildMeta from "../../generated/build-meta.json";
+import "../../styles/forecast.css";
+
+const polls = loadPolls("nsw2027");
+const average = computePollAverage(polls);
+const state = forecastState(average);
+const { results, districts } = await loadNswInputs();
+// One Nation's starting share in districts it did not contest in 2023 is set so the
+// model's implied statewide One Nation vote matches the poll average (0.3% now).
+const NSW_DEFAULTS = Object.freeze({
+  ...DEFAULT_PARAMS,
+  onpBaseline: state.mode === "model" ? calibrateOnpBaseline(average.primaries, results, districts, NSW_MODEL) : 0,
+});
+const mp = state.mode === "model" ? buildMultiPartyForecast(average.primaries, results, districts, NSW_DEFAULTS, NSW_MODEL) : null;
+const fc = mp ? mp.twoParty : null;
+// 0.1 steps so the calibrated default (0.3%) sits on a slider step and Reset returns to it.
+const SLIDERS = slidersFor(2023).map((sl) => (sl.key === "onpBaseline" ? { ...sl, step: 0.1 } : sl));
+const baseline = baselineRows(results);
+const won2023 = seats2023(results);
+const sources = pollSources(polls, average);
+const used = sources.filter((s) => s.in_average);
+const updated = buildMeta?.built_at_utc ? buildMeta.built_at_utc.slice(0, 10) : null;
+const resultSources = results.statewide.sources;
+
+const clientData = mp ? {
+  defaults: NSW_DEFAULTS,
+  average: average.primaries,
+  districts: districts.map((d) => ({ slug: d.slug, name: d.name })),
+  results: {
+    statewide: { primaries: results.statewide.primaries, two_party_preferred: results.statewide.two_party_preferred },
+    districts: results.districts.map((d) => ({
+      slug: d.slug,
+      formal: d.formal,
+      primaries: d.primaries,
+      two_candidate_preferred: d.two_candidate_preferred,
+      two_party_preferred: d.two_party_preferred ?? null,
+    })),
+  },
+} : null;
+
+const fmtPrim = (p) => `Labor ${p.alp}, Coalition ${p.lnp}, One Nation ${p.onp}, Greens ${p.grn}, others ${p.others}`;
+const description = mp
+  ? `Our seat model for the NSW state election on 13 March 2027: all 93 Legislative Assembly seats (47 for a majority), from published NSW polls and the 2023 result. Not a prediction.`
+  : `Early NSW 2027 forecast: waiting on enough published NSW polls. Shows the 2023 NSW result the seat model will start from.`;
+
+const schema = [
+  {
+    "@type": "WebPage",
+    "@id": `${SITE.url}/forecast/nsw-2027#page`,
+    name: "NSW 2027 seat model: our forecast, not a prediction",
+    description,
+    url: `${SITE.url}/forecast/nsw-2027`,
+    isPartOf: { "@id": `${SITE.url}/#website` },
+    about: { "@id": `${SITE.url}${NSW2027}#event` },
+    dateModified: updated ?? undefined,
+    isBasedOn: [
+      ...used.filter((s) => s.url).map((s) => ({ "@type": "CreativeWork", name: `${s.pollster} NSW poll, fieldwork to ${s.fieldwork_end}`, url: s.url })),
+      ...resultSources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url, publisher: s.publisher })),
+    ],
+  },
+  {
+    "@type": "Dataset",
+    name: "NSW 2027 Legislative Assembly seat model inputs",
+    description:
+      "Inputs to this site's NSW seat model: the tracker's NSW primary-vote average and 2023 NSW Legislative Assembly results by district (first preferences and final counts).",
+    license: "https://creativecommons.org/licenses/by/4.0/",
+    creator: { "@id": `${SITE.url}/#organization` },
+    url: `${SITE.url}/forecast/nsw-2027`,
+    temporalCoverage: "2023-03-25/2027-03-13",
+    spatialCoverage: "New South Wales, Australia",
+  },
+];
+---
+
+<Base
+  title="NSW 2027 forecast: our seat model, not a prediction"
+  description={description}
+  breadcrumbs={[{ name: "NSW 2027 forecast", href: "/forecast/nsw-2027" }]}
+  schema={schema}
+>
+  <div class="forecast-zone">
+    <div class="forecast-banner" role="note">
+      <strong>Forecast: our model, not a prediction of the result</strong>
+      <span>Everything on this page is our own calculation from published polls and the 2023 result.
+      It is not sourced data and it is not part of the poll ledger. <a href="/forecast/methodology">How the model works</a></span>
+    </div>
+    <div class="wrap section">
+      <p class="eyebrow">Forecast section · NSW election, Saturday 13 March 2027 · <a href="/forecast">Victoria 2026 final forecast (archived)</a></p>
+      <h1>NSW Legislative Assembly seat model</h1>
+      <p class="lede">
+        What the current NSW poll average would mean for each of the {NSW_SEATS} districts if every party's
+        vote moved by the same amount in every seat since the 2023 election. {NSW_MAJORITY} seats are needed for a majority.
+      </p>
+      <p class="fc-updated">
+        Last updated {updated ? formatDate(updated) : "not recorded"}
+        {mp && <> · poll average as of {formatDate(average.as_of)}</>}
+      </p>
+
+      {
+        state.mode === "waiting" && (
+          <section class="card fc-waiting" aria-labelledby="wait-h">
+            <h2 id="wait-h">Early forecast: waiting on polls</h2>
+            <p>
+              {state.reason} Until there are, we show the 2023 result the model will start from and no
+              projected seats. We do not fill the gap with estimates.
+            </p>
+            <table class="fc-table">
+              <caption class="small muted">2023 NSW Legislative Assembly first preferences</caption>
+              <thead><tr><th scope="col">Party</th><th scope="col">2023 vote</th></tr></thead>
+              <tbody>{baseline.map((r) => <tr><th scope="row">{r.label}</th><td>{r.pct}%</td></tr>)}</tbody>
+            </table>
+            <p class="small">
+              Two-party preferred: Labor {results.statewide.two_party_preferred.labor_pct}%, Coalition {results.statewide.two_party_preferred.coalition_pct}%.
+              Seats won in 2023: Labor {won2023.labor ?? 0}, Liberal {won2023.liberal ?? 0}, Nationals {won2023.nationals ?? 0},
+              independents {won2023.independent ?? 0}, Greens {won2023.greens ?? 0}.
+            </p>
+          </section>
+        )
+      }
+
+      {
+        mp && (
+          <>
+            <section class="card fc-inputs" aria-labelledby="inputs-h">
+              <h2 id="inputs-h">What goes in</h2>
+              <p>
+                <strong>Poll average:</strong> {fmtPrim(average.primaries)} (per cent), as of {formatDate(average.as_of)}.
+                It is the tracker's weighted average of {used.length} published NSW {used.length === 1 ? "poll" : "polls"} from
+                the last {average.window_days_used} days, listed under Sources below. See the <a href={`${NSW2027}/polls`}>NSW poll ledger</a>.
+              </p>
+              <p>
+                <strong>2023 result:</strong> Labor {results.statewide.primaries.find((x) => x.party === "labor").pct}%, Coalition {mp.baseline.lnp}%,
+                Greens {mp.baseline.grn}%, One Nation {mp.baseline.onp}%, independents and others {mp.baseline.others}% on first preferences;
+                Labor {mp.baseline.tpp_alp}% two-party preferred. Labor won {won2023.labor} of 93 seats.
+              </p>
+              <p class="small muted">
+                One Nation contested only some districts in 2023. Where it did not stand, the model starts it at {NSW_DEFAULTS.onpBaseline}%,
+                set so the model's statewide One Nation vote matches the poll average. You can change it below. Implied statewide One Nation vote in the model: {mp.onp_implied_statewide}%
+                (poll average {mp.onp_poll_average}%).
+              </p>
+            </section>
+
+            <section class="fc-assume" aria-labelledby="assume-h">
+              <h2 id="assume-h">Assumptions: try your own</h2>
+              <p class="small">The results below use our default assumptions. Move a slider to see <strong>your scenario</strong>. The counts, One Nation's closest seats and the seat map update in your browser. Nothing is saved or sent. Needs JavaScript; without it you see our defaults.</p>
+              <form id="fc-form" class="fc-sliders" hidden>
+                {SLIDERS.map((sl) => (
+                  <div class="sl">
+                    <label for={`sl-${sl.key}`}>{sl.label}</label>
+                    <input type="range" id={`sl-${sl.key}`} name={sl.key} min={sl.min} max={sl.max} step={sl.step} value={NSW_DEFAULTS[sl.key]} aria-describedby={`out-${sl.key}`} />
+                    <output id={`out-${sl.key}`} for={`sl-${sl.key}`}>{sl.fmt(NSW_DEFAULTS[sl.key])}</output>
+                    <span class="def small muted">default {sl.fmt(NSW_DEFAULTS[sl.key])}</span>
+                  </div>
+                ))}
+                <p><button type="reset" id="fc-reset">Reset to defaults</button></p>
+              </form>
+              <p id="fc-status" class="fc-status" aria-live="polite"></p>
+            </section>
+
+            <div id="fc-results" set:html={renderResults(mp, { view: NSW_VIEW })} />
+            <script type="application/json" id="fc-data" set:html={JSON.stringify(clientData)} />
+
+            <section>
+              <h2>Lower-confidence seats</h2>
+              <p class="small muted">These seats are rated with a simpler method than the rest, so treat them with more caution. Most were won by an independent in 2023. They are marked * on the seat map and ringed in the chamber.</p>
+              <ul>
+                {mp.seats.filter((s) => s.lower_confidence).map((s) => <li><strong>{s.name}</strong>: {PARTY_LABEL[s.leader]} ahead by {s.margin_central} pts ({s.rating === "doubt" ? "in doubt" : s.rating}). {s.note}</li>)}
+              </ul>
+              <p class="small muted">
+                The model starts from the 2023 general election. It does not reflect by-elections since then (Epping,
+                Pittwater and Hornsby in 2024, Kiama in 2025) or MPs who have changed party.
+              </p>
+            </section>
+
+            {mp.not_modelled > 0 && (
+              <section>
+                <h2>Seats the model does not rate</h2>
+                <ul>{mp.seats.filter((s) => s.status !== "modelled").map((s) => <li><strong>{s.name}</strong>: {s.reason}.</li>)}</ul>
+              </section>
+            )}
+
+            <section>
+              <h2>Labor v Coalition layer</h2>
+              <p class="small muted">The simpler two-party model, kept for comparison: uniform swing on each district's 2023 Labor v Coalition count. It assumes every seat ends Labor v Coalition.</p>
+              <table class="fc-table">
+                <thead><tr><th scope="col"></th><th scope="col">Firm</th><th scope="col">Leaning</th><th scope="col">In doubt</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Labor ahead</th><td>{fc.summary.labor.firm}</td><td>{fc.summary.labor.leaning}</td><td>{fc.summary.labor.doubt}</td></tr>
+                  <tr><th scope="row">Coalition ahead</th><td>{fc.summary.coalition.firm}</td><td>{fc.summary.coalition.leaning}</td><td>{fc.summary.coalition.doubt}</td></tr>
+                </tbody>
+              </table>
+              <p class="small muted">Range across scenarios: Labor ahead in {fc.range.labor_ahead[0]} to {fc.range.labor_ahead[1]}, Coalition ahead in {fc.range.coalition_ahead[0]} to {fc.range.coalition_ahead[1]}. {fc.not_modelled} seats have no 2023 Labor v Coalition count.</p>
+            </section>
+          </>
+        )
+      }
+
+      <section aria-labelledby="src-h">
+        <h2 id="src-h">Sources</h2>
+        <h3>NSW polls</h3>
+        <p class="small muted">Every statewide NSW voting-intention poll in the tracker's ledger. Only polls marked "used" feed the average above. Figures are first preferences in per cent.</p>
+        <div class="table-scroll">
+          <table class="fc-table fc-sources">
+            <thead><tr><th scope="col">Poll</th><th scope="col">Fieldwork</th><th scope="col">Sample</th><th scope="col">Lab</th><th scope="col">Coal</th><th scope="col">ON</th><th scope="col">Grn</th><th scope="col">Oth</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              {sources.map((s) => (
+                <tr class={s.in_average ? "used" : undefined}>
+                  <th scope="row">{s.url ? <a href={s.url} rel="noopener">{s.pollster}</a> : s.pollster}<span class="small muted"> for {s.commissioner}</span></th>
+                  <td>{formatDate(s.fieldwork_start)} to {formatDate(s.fieldwork_end)}</td>
+                  <td>{s.sample_size?.toLocaleString("en-AU") ?? "n/a"}</td>
+                  <td>{s.primaries.alp}</td><td>{s.primaries.lnp}</td><td>{s.primaries.onp}</td><td>{s.primaries.grn}</td><td>{s.primaries.others}</td>
+                  <td class="small">{s.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <h3>2023 NSW election result</h3>
+        <ul class="small">
+          {resultSources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a>, {s.publisher}, accessed {formatDate(String(s.accessed))}.</li>)}
+          <li>District figures are checked against the NSW Electoral Commission totals: formal votes sum to 4,701,930, and the 2023 winners give Labor 45, Liberal 25, Nationals 11, independents 9 and Greens 3.</li>
+          <li>Machine-readable copy: <code>data/nsw2027/district-results-2023.yaml</code> in the <a href={SITE.repo}>public repository</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Other contests</h2>
+        <p>
+          The <a href="/forecast">Victoria 2026 seat model</a> and <a href="/forecast/council">Council model</a> are archived as the
+          final forecast before the 28 November 2026 election. Queensland, South Australia, Western Australia, Tasmania and federal: not modelled.
+        </p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { buildMultiPartyForecast, NSW_MODEL } from "../../../../scripts/lib/forecast.mjs";
+  import { renderResults, NSW_VIEW } from "../../lib/forecast-view.mjs";
+  const dataEl = document.getElementById("fc-data");
+  const form = document.getElementById("fc-form") as HTMLFormElement | null;
+  const out = document.getElementById("fc-results");
+  const status = document.getElementById("fc-status");
+  if (dataEl && form && out) {
+    const data = JSON.parse(dataEl.textContent || "{}");
+    form.hidden = false;
+    const read = () => Object.fromEntries([...form.querySelectorAll("input[type=range]")].map((i) => [(i as HTMLInputElement).name, Number((i as HTMLInputElement).value)]));
+    const defaults = data.defaults;
+    const isDefault = (p) => Object.keys(defaults).every((k) => Math.abs(p[k] - defaults[k]) < 1e-9);
+    const run = () => {
+      const p = read();
+      for (const i of form.querySelectorAll("input[type=range]")) {
+        const inp = i as HTMLInputElement;
+        const o = document.getElementById(`out-${inp.name}`);
+        const v = Number(inp.value);
+        if (o) o.textContent = inp.name === "onpShift" ? `${v > 0 ? "+" : ""}${v} pts` : inp.name === "onpBaseline" ? `${v}%` : `${Math.round(v * 100)}%`;
+      }
+      const mp = buildMultiPartyForecast(data.average, data.results, data.districts, p, NSW_MODEL);
+      const def = isDefault(p);
+      out.innerHTML = renderResults(mp, { label: def ? "Our default assumptions" : "Your scenario: your assumptions, not ours", view: NSW_VIEW });
+      out.classList.toggle("yours", !def);
+      if (status) status.textContent = def ? "" : "Showing your scenario. Use Reset to return to our defaults.";
+    };
+    form.addEventListener("input", run);
+    form.addEventListener("reset", () => setTimeout(run, 0));
+  }
+</script>
+
+<style>
+  .fc-inputs, .fc-waiting { margin: 1.5rem 0; }
+  .fc-inputs p { margin: 0.5rem 0; }
+  .table-scroll { overflow-x: auto; }
+  .fc-sources td, .fc-sources th { white-space: nowrap; }
+  .fc-sources td:last-child { white-space: normal; min-width: 14rem; }
+  .fc-sources tr.used th, .fc-sources tr.used td { font-weight: 600; }
+</style>

@@ -14,7 +14,9 @@ long quotations and machine reuse are welcome when credit is given.
 ## What this site is not
 
 - Not the NSW Electoral Commission (NSWEC), the Victorian Electoral Commission (VEC) or any electoral commission
-- Not a forecasting or seat-projection product
+- Not a forecasting product: the ledger, poll averages and candidate data are
+  not forecasts. Our own seat model is kept apart in the labelled Forecast
+  section (see below) and is not a prediction of the result
 - Not how-to-vote advice or preference recommendations
 - Not a ranking or endorsement of candidates or parties
 - Not a dump of private tips or unsourced allegations
@@ -50,6 +52,8 @@ long quotations and machine reuse are welcome when credit is given.
 | Path | Purpose |
 |---|---|
 | / | National entry, NSW 2027 countdown, link to archived Victoria 2026 |
+| /forecast/nsw-2027 | NSW 2027 seat model (our model, not a prediction) |
+| /forecast | Victoria 2026 final forecast (archived) |
 | /elections/nsw/2027 | NSW 2027 overview (next election) |
 | /elections/nsw/2027/candidates | NSW sourced candidates |
 | /elections/nsw/2027/districts | NSW district atlas (93) |
@@ -101,6 +105,26 @@ nobody is standing. After formal nominations, commissions are definitive.
 - Output: primaries + uncertainty bands — **not** 2PP forecasts or seat models
 - Full rules: docs/poll-methodology.md in the repository
 - Exports: polls.json, poll-average.json, polls.csv
+
+## Forecast section (our model, kept apart from the ledger)
+
+- Current: NSW 2027 Legislative Assembly seat model at /forecast/nsw-2027.
+  93 districts, 47 seats for a majority, election Saturday 13 March 2027.
+- Inputs: the tracker's NSW primary-vote poll average (published media or
+  self-commissioned polls; advocacy polls excluded), and the 2023 NSW result
+  by district (first preferences and final counts), transcribed from the
+  NSWEC-cited results and checked against NSWEC totals (formal votes
+  4,701,930; 2023 seats Labor 45, Liberal 25, Nationals 11, independents 9,
+  Greens 3). File: data/nsw2027/district-results-2023.yaml.
+- Method: each party's 2023 district vote moves by its statewide change, then
+  assumed preference flows under three scenarios decide the final two. Seats
+  an independent won in 2023 start from that final count. By-elections since
+  2023 are not reflected.
+- No-data state: if the poll average is not usable, the page says "Early
+  forecast: waiting on polls", shows the 2023 baseline and projects no seats.
+- Archived: Victoria 2026 final forecast before the 28 November 2026
+  election, at /forecast and /forecast/council. Same URLs as before, not updated.
+- Method page: /forecast/methodology
 
 ## Policy matrix
 
