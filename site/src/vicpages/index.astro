@@ -128,7 +128,22 @@ const schema = {
   </section>
 
   <div class="wrap home-body">
-    <Countdown election={data.election} keyDates={data.election.dates} />
+    <Countdown
+      election={data.election}
+      keyDates={data.election.dates}
+      timeZone="Australia/Melbourne"
+      placeLabel="Melbourne time"
+      authority={{
+        name: "Victorian Electoral Commission",
+        short: "VEC",
+        url: "https://www.vec.vic.gov.au/voting/2026-state-election",
+      }}
+      concluded
+      resultsLink={{
+        label: "VEC 2026 state election results",
+        url: "https://www.vec.vic.gov.au/results/2026-results",
+      }}
+    />
 
     <PollAverageBoard
       average={pollAverage}

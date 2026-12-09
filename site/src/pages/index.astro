@@ -1,39 +1,66 @@
 ---
+/**
+ * Home page. Leads with the next election (NSW 2027) and its countdown.
+ * Victoria 2026 is archived: linked from here, all its URLs unchanged.
+ * Version 2.0.0, 09/12/2026 11:50 AEDT (Melbourne)
+ */
 import Base from "../layouts/Base.astro";
 import Countdown from "../components/Countdown.astro";
 import StatGrid from "../components/StatGrid.astro";
 import PollAverageBoard from "../components/PollAverageBoard.astro";
 import SurveyInvite from "../components/SurveyInvite.astro";
 import AdRow from "../components/AdRow.astro";
-import { SITE, VIC2026, FEDERAL_49, formatDate } from "../lib/site.mjs";
+import { SITE, VIC2026, NSW2027, FEDERAL_49, formatDate } from "../lib/site.mjs";
 import { loadElection, summaryFor } from "../../../scripts/lib/data.mjs";
+import {
+  loadStateFoundationElection,
+  stateFoundationSummaryFor,
+} from "../../../scripts/lib/state-foundation.mjs";
 import { loadPolls, computePollAverage } from "../../../scripts/lib/polls.mjs";
 import { ELECTION_DATE_STATUS, loadElectionCalendar } from "../lib/electionCalendar.mjs";
 
-const data = loadElection("vic2026");
-const summary = summaryFor(data);
-const vicPollAverage = computePollAverage(loadPolls("vic2026"));
+const nsw = loadStateFoundationElection("nsw2027");
+const nswSummary = stateFoundationSummaryFor(nsw);
+const nswElection = nsw.election;
+const vic = loadElection("vic2026");
+const vicSummary = summaryFor(vic);
+
+const nswPollAverage = computePollAverage(loadPolls("nsw2027"));
 const federalPollAverage = computePollAverage(loadPolls("federal-49"));
 const calendar = loadElectionCalendar();
 const victoria = calendar.elections.find((entry) => entry.jurisdiction === "vic");
-const nextElections = calendar.elections.filter((entry) => entry.jurisdiction !== "vic").slice(0, 4);
+// NSW leads the page and Victoria has its own archive block, so the calendar
+// teaser shows what comes after them.
+const nextElections = calendar.elections
+  .filter((entry) => entry.jurisdiction !== "vic" && entry.jurisdiction !== "nsw")
+  .slice(0, 4);
 
-const vicStats = [
-  { value: summary.live_candidates, label: "Live candidacies", note: "Individually sourced" },
-  { value: summary.districts, label: "Assembly districts" },
-  { value: summary.regions, label: "Council regions" },
-  { value: summary.sources, label: "Sources cited" },
+const nswStats = [
+  { value: nswSummary.live_candidates, label: "Live candidacies", note: "Individually sourced" },
+  { value: nswSummary.districts, label: "Assembly districts" },
+  { value: nswSummary.council_up, label: "Council seats up", note: `Of ${nswElection.council_seats}` },
+  { value: nswSummary.retirements, label: "MPs retiring", note: "Announced and sourced" },
 ];
 
-/** Primary ways into the active tracker. */
-const vicEntry = [
-  { href: `${VIC2026}/assembly`, title: "Candidates by seat", body: "All 88 Assembly districts with sourced statuses." },
-  { href: `${VIC2026}/polls`, title: "Poll average", body: "Public statewide primaries and a transparent weighted average." },
-  { href: `${VIC2026}/parties`, title: "Parties and policies", body: "Registered parties and sourced positions, compared side by side." },
-  { href: `${VIC2026}/data`, title: "Open data", body: "JSON and CSV under /data/vic2026/ — CC BY 4.0." },
+/** Primary ways into the NSW tracker. */
+const nswEntry = [
+  { href: `${NSW2027}/candidates`, title: "Candidates", body: "Sourced candidacies for the Assembly and Legislative Council." },
+  { href: `${NSW2027}/districts`, title: "Seats", body: "All 93 Assembly districts and who holds them now." },
+  { href: `${NSW2027}/polls`, title: "Poll average", body: "Public statewide primaries and a transparent weighted average." },
+  { href: `${NSW2027}/parties`, title: "Parties", body: "Registered parties, sitting members and sourced candidates." },
 ];
 
-/** How to check the work — evidence, provenance and corrections in one place. */
+/** Victoria 2026, kept online at its original addresses. */
+const vicArchive = [
+  { href: VIC2026, title: "Victoria 2026 overview" },
+  { href: `${VIC2026}/assembly`, title: "Candidates by seat" },
+  { href: `${VIC2026}/council`, title: "Council candidates" },
+  { href: `${VIC2026}/polls`, title: "Poll average" },
+  { href: `${VIC2026}/parties`, title: "Parties and policies" },
+  { href: `${VIC2026}/data`, title: "Open data" },
+];
+
+/** How to check the work: evidence, provenance and corrections in one place. */
 const checkTheWork = [
   { href: "/methodology", title: "Methodology", body: "One set of evidence and neutrality rules for every contest." },
   { href: SITE.issues, title: "Submit a correction", body: "Provide a public source and a date. Corrections are recorded, not quietly edited." },
@@ -49,9 +76,29 @@ const schema = [
     isPartOf: { "@id": `${SITE.url}/#website` },
     about: [
       { "@type": "Thing", name: "Elections in Australia" },
+      { "@id": `${SITE.url}${NSW2027}#event` },
       { "@type": "Thing", name: "2026 Victorian state election" },
     ],
     mainEntity: { "@id": `${SITE.url}/#organization` },
+  },
+  {
+    "@type": "Event",
+    "@id": `${SITE.url}${NSW2027}#event`,
+    name: nswElection.name,
+    description:
+      "General election for the 59th Parliament of New South Wales: all 93 Legislative " +
+      "Assembly seats and 21 of the 42 Legislative Council seats. Polls open 8 am to 6 pm AEDT.",
+    startDate: "2027-03-13T08:00:00+11:00",
+    endDate: "2027-03-13T18:00:00+11:00",
+    eventStatus: "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    location: { "@type": "AdministrativeArea", name: "New South Wales, Australia" },
+    organizer: {
+      "@type": "GovernmentOrganization",
+      name: "NSW Electoral Commission",
+      url: "https://elections.nsw.gov.au",
+    },
+    url: `${SITE.url}${NSW2027}`,
   },
   {
     "@type": "FAQPage",
@@ -64,17 +111,29 @@ const schema = [
           text:
             "An independent, public-interest ledger of Australian election information: " +
             "sourced candidates, parties, policies, statewide poll averages and open JSON/CSV. " +
-            "It is not the electoral commission and does not publish forecasts or how-to-vote cards.",
+            "It is not the electoral commission and does not publish how-to-vote cards.",
         },
       },
       {
         "@type": "Question",
-        name: "When is the 2026 Victorian state election?",
+        name: "When is the next NSW state election?",
         acceptedAnswer: {
           "@type": "Answer",
           text:
-            "The Victorian state election is scheduled for Saturday 28 November 2026. " +
-            "Formal nominations and key dates are set by the Victorian Electoral Commission (VEC).",
+            "The 2027 NSW state election is on Saturday 13 March 2027. Polls are open from " +
+            "8 am to 6 pm AEDT. The date was brought forward from 27 March, which is Easter " +
+            "Saturday. The NSW Electoral Commission (NSWEC) sets key dates and runs the election.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Is the 2026 Victorian election tracker still online?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text:
+            "Yes. Victoria voted on Saturday 28 November 2026. The Victorian ledger is archived at " +
+            "https://electiontracker.au/elections/vic/2026 and every page keeps its address. " +
+            "The Victorian Electoral Commission (VEC) is authoritative for results.",
         },
       },
       {
@@ -83,8 +142,8 @@ const schema = [
         acceptedAnswer: {
           "@type": "Answer",
           text:
-            "Machine-readable exports live under https://electiontracker.au/data/vic2026/ " +
-            "(candidates, districts, polls, policies, coverage). Data is licensed CC BY 4.0; " +
+            "Machine-readable exports live under https://electiontracker.au/data/nsw2027/ and " +
+            "https://electiontracker.au/data/vic2026/. Data is licensed CC BY 4.0; " +
             "attribute as electiontracker.au.",
         },
       },
@@ -96,7 +155,7 @@ const schema = [
           text:
             "No. Coverage counts only candidacies with an individually sourced public record. " +
             "An empty seat means none has been verified yet, not that nobody is standing. " +
-            "The VEC remains authoritative after formal nominations.",
+            "The electoral commission is authoritative after formal nominations.",
         },
       },
     ],
@@ -105,8 +164,8 @@ const schema = [
 ---
 
 <Base
-  title="Australian election candidates, polls and open data"
-  description="Independent Australian election tracker: sourced candidates, parties, policies and poll averages. Active ledger for the Victorian state election 28 November 2026. Open JSON/CSV — not a forecast."
+  title="NSW election 13 March 2027: countdown, candidates and polls"
+  description="Countdown to the NSW state election on Saturday 13 March 2027 (polls open 8 am AEDT). Independent, sourced candidates, parties and poll averages, with open data. Victoria 2026 archived."
   schema={schema}
 >
   <section class="hero national-hero">
@@ -117,20 +176,20 @@ const schema = [
           <h1>Australian elections, one evidence trail.</h1>
           <p class="lede">
             Track <strong>who is standing</strong>, with a dated public source behind every
-            material claim — plus parties, policy comparisons and a transparent statewide
+            material claim, plus parties, policy comparisons and a transparent statewide
             <strong>poll average</strong>.
           </p>
         </div>
         <a class="btn hero-latest" href="/latest">What's new</a>
       </div>
       <p class="btn-row hero-actions">
-        <a class="btn" href={VIC2026}>Open the Victoria 2026 tracker</a>
+        <a class="btn" href={NSW2027}>Open the NSW 2027 tracker</a>
         <a class="btn btn-ghost" href="/elections">Upcoming elections</a>
       </p>
       <p class="hero-facts">
-        <span><strong>{summary.live_candidates}</strong> sourced candidacies</span>
-        <span><strong>{summary.sources}</strong> cited sources</span>
-        <span>Victoria votes <strong>{victoria?.date_label ?? "28 November 2026"}</strong></span>
+        <span>NSW votes <strong>{nswElection.date_label}</strong></span>
+        <span><strong>{nswSummary.live_candidates}</strong> sourced NSW candidacies</span>
+        <span><strong>{nswSummary.districts}</strong> Assembly districts</span>
       </p>
     </div>
   </section>
@@ -138,21 +197,27 @@ const schema = [
   <div class="wrap national-body">
     <section class="section" aria-labelledby="current-h">
       <div class="section-head">
-        <p class="eyebrow">Current active tracker</p>
-        <h2 id="current-h">2026 Victorian state election</h2>
+        <p class="eyebrow">Next election</p>
+        <h2 id="current-h">{nswElection.name}</h2>
         <p>
-          Individually sourced candidacies across all 88 Assembly districts and eight
-          Legislative Council regions, plus parties, policies, polling and open data.
+          New South Wales elects all 93 Legislative Assembly members and 21 of the 42
+          Legislative Council members. We track sourced candidates, retirements, parties
+          and polling as the campaign builds.
         </p>
       </div>
 
-      <Countdown election={data.election} keyDates={data.election.dates} />
+      <Countdown
+        election={nswElection}
+        keyDates={nswElection.dates}
+        timeZone="Australia/Sydney"
+        placeLabel="Sydney and Melbourne time"
+      />
 
-      <StatGrid stats={vicStats} />
+      <StatGrid stats={nswStats} />
 
       <div class="card-grid entry-grid">
         {
-          vicEntry.map((item) => (
+          nswEntry.map((item) => (
             <a class="card link-card" href={item.href}>
               <h3>{item.title}</h3>
               <p>{item.body}</p>
@@ -163,8 +228,9 @@ const schema = [
 
       <p class="section-aside">
         Coverage is progressive: an empty seat means no candidacy has been verified yet, not
-        that nobody is standing. Last Victorian source verification&nbsp;
-        {formatDate(summary.latest_verified)}.
+        that nobody is standing. Candidates are confirmed by the NSW Electoral Commission
+        after nominations close on 24 February 2027. Open data for NSW is in the
+        <a href={`${NSW2027}/data`}>NSW data guide</a> (CC BY 4.0).
       </p>
     </section>
 
@@ -173,16 +239,16 @@ const schema = [
         <p class="eyebrow">Two ledgers, two dates</p>
         <h2 id="polls-h">Poll averages</h2>
         <p>
-          Victorian Assembly and federal House are separate averages. The as-of date is the
-          latest fieldwork in each window — they are not interchangeable.
+          NSW Assembly and federal House are separate averages. The as-of date is the latest
+          fieldwork in each window, so they are not interchangeable.
         </p>
       </div>
       <div class="poll-pair">
         <PollAverageBoard
-          average={vicPollAverage}
-          jurisdiction="vic"
+          average={nswPollAverage}
+          jurisdiction="nsw"
           variant="teaser"
-          href={`${VIC2026}/polls`}
+          href={`${NSW2027}/polls`}
         />
         <PollAverageBoard
           average={federalPollAverage}
@@ -193,10 +259,33 @@ const schema = [
       </div>
     </section>
 
+    <section class="section" aria-labelledby="archive-h">
+      <div class="section-head">
+        <p class="eyebrow">Archived election</p>
+        <h2 id="archive-h">2026 Victorian state election</h2>
+        <p>
+          Victoria voted on {victoria?.date_label ?? "28 November 2026"}. The full ledger stays
+          online at the same addresses: {vicSummary.live_candidates} sourced candidacies across
+          88 districts and eight regions, with {vicSummary.sources} cited sources. Last
+          source check {formatDate(vicSummary.latest_verified)}. For official results, see the
+          <a href="https://www.vec.vic.gov.au" rel="noopener">Victorian Electoral Commission</a>.
+        </p>
+      </div>
+      <ul class="archive-links">
+        {
+          vicArchive.map((item) => (
+            <li>
+              <a href={item.href}>{item.title}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
     <section class="section" aria-labelledby="next-h">
       <div class="section-head">
         <p class="eyebrow">National calendar</p>
-        <h2 id="next-h">What comes next</h2>
+        <h2 id="next-h">After NSW</h2>
       </div>
       <div class="card-grid">
         {
@@ -321,7 +410,7 @@ const schema = [
   .section {
     padding-block: clamp(2.25rem, 4.5vw, 3.5rem);
   }
-  /* Countdown, stats and entry cards form one Victoria block: even spacing
+  /* Countdown, stats and entry cards form one NSW block: even spacing
      between them, so the section reads as a unit rather than three panels. */
   .national-body :global(.countdown) {
     margin-bottom: 1.1rem;
@@ -338,6 +427,17 @@ const schema = [
     .poll-pair {
       grid-template-columns: 1fr 1fr;
     }
+  }
+  .archive-links {
+    list-style: none;
+    margin: 1.1rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+  }
+  .archive-links a {
+    font-weight: 600;
   }
   .upcoming-date {
     margin: 0;

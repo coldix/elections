@@ -19,7 +19,8 @@ export const SITE = {
   descriptionLong:
     "Independent Australian election tracker: sourced candidates, parties, policies, " +
     "poll averages and open JSON/CSV for federal, state and territory contests. " +
-    "Victoria 2026 is the first active ledger. Not the electoral commission. Forecasts appear only in the labelled Forecast section.",
+    "The next election is the NSW state election on Saturday 13 March 2027. Victoria 2026 is archived. " +
+    "Not the electoral commission. Forecasts appear only in the labelled Forecast section.",
   repo: "https://github.com/coldix/elections",
   issues: "https://github.com/coldix/elections/issues/new",
   email: "elections@electiontracker.au",
@@ -45,6 +46,12 @@ export const OZE_MONTHLY_POLL = {
 /** Open oze Vic issues survey — public opinion, not a matrix ranking. */
 export const OZE_ISSUES_SURVEY = {
   url: "https://survey.oze.au/s/vic-issues",
+  home: "https://survey.oze.au",
+};
+
+/** Open oze NSW 2027 State Election Survey (8 short steps, about 3 minutes). */
+export const OZE_NSW_2027_SURVEY = {
+  url: "https://survey.oze.au/s/nsw-2027",
   home: "https://survey.oze.au",
 };
 

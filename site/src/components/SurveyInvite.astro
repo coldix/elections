@@ -2,6 +2,10 @@
 /**
  * Homepage survey invitation.
  *
+ * The issues card is the NSW 2027 State Election Survey. The Victorian
+ * monthly poll and Victoria 2026 issues survey closed on 28 November 2026.
+ * Version 1.1.0, 09/12/2026 11:30 AEDT (Melbourne)
+ *
  * There are two genuinely different open surveys, and the homepage previously
  * linked the monthly one three times (hero block, section, header). This
  * presents both once, side by side, so the choice is legible and the page is
@@ -10,23 +14,23 @@
  * Contextual pages keep their own single invitation: OzeMonthlySurvey on the
  * poll pages, OzeIssuesSurvey on the policy and matrix pages.
  */
-import { OZE_MONTHLY_POLL, OZE_ISSUES_SURVEY } from "../lib/site.mjs";
+import { OZE_MONTHLY_POLL, OZE_NSW_2027_SURVEY } from "../lib/site.mjs";
 
 const surveys = [
   {
     href: OZE_MONTHLY_POLL.url,
-    kicker: "Monthly · about 1 minute",
-    title: "How would you vote?",
-    body: "Record a Victorian and a federal voting intention. One vote per person, once a month.",
-    cta: "Take the voting survey",
+    kicker: "Closed 28 November 2026",
+    title: "Monthly voting poll archive",
+    body: "The monthly poll on Victorian and federal voting intention closed on election day. The results from August to November 2026 are still online.",
+    cta: "See the poll archive",
     primary: true,
   },
   {
-    href: OZE_ISSUES_SURVEY.url,
-    kicker: "One-off · about 4–6 minutes",
-    title: "What should decide Victoria 2026?",
-    body: "Rate 14 issues, then compare 10 sourced policies without seeing which party wrote them.",
-    cta: "Take the issues survey",
+    href: OZE_NSW_2027_SURVEY.url,
+    kicker: "Open · about 3 minutes",
+    title: "What matters most to you ahead of the NSW 2027 election?",
+    body: "Pick your top issues and answer a few short questions about the NSW state election on Saturday 13 March 2027.",
+    cta: "Take the NSW 2027 survey",
     primary: false,
   },
 ];
@@ -34,10 +38,11 @@ const surveys = [
 
 <section class="section" aria-labelledby="survey-h">
   <div class="section-head">
-    <p class="eyebrow">Open surveys</p>
+    <p class="eyebrow">Surveys</p>
     <h2 id="survey-h">Have your say</h2>
     <p>
-      Run by oze, open to anyone with the link. Neither is a scientific poll, and neither
+      Run by oze. The NSW 2027 survey is open to anyone with the link. The monthly voting poll
+      is now an archive. Neither is a scientific poll, and neither
       feeds the tracker&rsquo;s poll average.
     </p>
   </div>

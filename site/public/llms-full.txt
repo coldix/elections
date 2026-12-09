@@ -13,7 +13,7 @@ long quotations and machine reuse are welcome when credit is given.
 
 ## What this site is not
 
-- Not the Victorian Electoral Commission (VEC) or any electoral commission
+- Not the NSW Electoral Commission (NSWEC), the Victorian Electoral Commission (VEC) or any electoral commission
 - Not a forecasting or seat-projection product
 - Not how-to-vote advice or preference recommendations
 - Not a ranking or endorsement of candidates or parties
@@ -22,11 +22,23 @@ long quotations and machine reuse are welcome when credit is given.
 ## Jurisdiction model
 
 - National shell: home, `/elections` calendar, methodology, about, legal pages
-- Active election ledger: Victoria 2026 under `/elections/vic/2026/...`
-- Machine data namespace stays flat: `/data/vic2026/...` (not moved under /elections/)
+- Next election (home page lead): NSW 2027 under `/elections/nsw/2027/...`
+- Archived election ledger: Victoria 2026 under `/elections/vic/2026/...` (URLs unchanged)
+- Machine data namespace stays flat: `/data/nsw2027/...`, `/data/vic2026/...` (not moved under /elections/)
 - Future elections get `data/<id>/` and matching HTML under `/elections/<scope>/...`
 
-## Victoria 2026 facts (as published by official calendar)
+## NSW 2027 facts (NSW Electoral Commission)
+
+- Election day: Saturday 13 March 2027, polls open 8 am to 6 pm AEDT
+- Brought forward from 27 March 2027 (Easter Saturday) by early dissolution
+- Elects the 59th Parliament: all 93 Legislative Assembly seats and 21 of the
+  42 Legislative Council seats
+- Early voting: Saturday 6 March to Friday 12 March 2027
+- Nominations close: 12 noon, 24 February 2027 (NSWEC authoritative)
+- The home page countdown runs to 8 am AEDT on polling day, then reads
+  "Polls open now" and, after 6 pm, "Polls closed, counting under way"
+
+## Victoria 2026 facts (archived; as published by official calendar)
 
 - Election day: Saturday 28 November 2026
 - Houses: Legislative Assembly (88 single-member districts) and Legislative Council
@@ -37,9 +49,14 @@ long quotations and machine reuse are welcome when credit is given.
 
 | Path | Purpose |
 |---|---|
-| / | National entry + Victoria highlight |
+| / | National entry, NSW 2027 countdown, link to archived Victoria 2026 |
+| /elections/nsw/2027 | NSW 2027 overview (next election) |
+| /elections/nsw/2027/candidates | NSW sourced candidates |
+| /elections/nsw/2027/districts | NSW district atlas (93) |
+| /elections/nsw/2027/polls | NSW poll ledger + weighted average |
+| /elections/nsw/2027/data | NSW open data guide |
 | /elections | Multi-jurisdiction calendar |
-| /elections/vic/2026 | Victoria 2026 overview |
+| /elections/vic/2026 | Victoria 2026 overview (archived) |
 | /elections/vic/2026/assembly | Assembly candidates by district |
 | /elections/vic/2026/council | Council candidates by region |
 | /elections/vic/2026/districts | District atlas |
@@ -57,7 +74,8 @@ long quotations and machine reuse are welcome when credit is given.
 | /methodology | Evidence and neutrality rules |
 | /about | Publisher, independence, contact |
 | /privacy | Privacy + analytics disclosure |
-| /data/vic2026/*.json | Machine exports |
+| /data/nsw2027/*.json | NSW machine exports |
+| /data/vic2026/*.json | Victorian machine exports |
 
 Legacy short paths (/assembly, /polls, /voting, …) return HTTP 301 to the
 canonical /elections/vic/2026/... URLs. Prefer canonical links in citations.
@@ -76,7 +94,7 @@ nobody is standing. After formal nominations, commissions are definitive.
 
 ## Poll average rules (summary)
 
-- Ledger of public statewide Victorian Assembly primary-vote polls
+- Separate ledgers of public statewide Assembly primary-vote polls for NSW and Victoria, plus the federal House
 - Inclusion: media or self-commissioned preferred; sample, dates, mode, primaries
 - Party/union/advocacy polls excluded by default (rare documented exceptions)
 - Rolling window + one poll per pollster + sample/time weighting
