@@ -1,5 +1,5 @@
 // Election-scoped chrome. Canonical URLs only — no Vic shorts in global nav.
-import { SITE, OZE_MONTHLY_POLL, VIC2026, FEDERAL_49, NSW2027 } from "./site.mjs";
+import { SITE, OZE_NSW_2027_SURVEY, VIC2026, FEDERAL_49, NSW2027 } from "./site.mjs";
 
 export function normalisePath(pathname) {
   return (pathname || "/").replace(/\/$/, "") || "/";
@@ -161,7 +161,7 @@ export function navFor(pathname) {
     { href: "/methodology", label: "Methodology", current: path === "/methodology" },
     { href: dataHref, label: dataLabel, current: path === dataHref },
     { href: "/about", label: "About", current: path === "/about" || path.startsWith("/about/") },
-    { href: OZE_MONTHLY_POLL.url, label: "Survey", external: true },
+    { href: OZE_NSW_2027_SURVEY.url, label: "Survey", external: true },
   ];
 
   const trackers = [

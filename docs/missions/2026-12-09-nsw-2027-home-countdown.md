@@ -73,3 +73,14 @@ Colin asked Number One to fix the two review points and merge.
   28 November 2026, so the home page monthly card is now labelled as the poll
   archive. `SurveyInvite` is only used on the home page. The survey cards on the
   Victoria and federal pages are unchanged.
+
+## Follow-up, 09/12/2026 12:50 AEDT: survey links
+
+survey.oze.au already leads with the NSW 2027 survey and archives the Victorian
+surveys, so nothing changed there. On this site:
+
+- "Have your say" now leads with the NSW 2027 survey (main button, plus a
+  results link). The closed Victorian poll and issues survey share one archive card.
+- The "Survey" link in the site menu now goes to the NSW 2027 survey instead of
+  the closed monthly poll.
+- Contextual Victorian pages keep their own links to the Victorian archives.
