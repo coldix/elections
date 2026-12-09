@@ -36,7 +36,8 @@ Version 1.0.0, 09/12/2026 15:52 AEDT (Melbourne)
 - [x] `npm test` 104 pass; `npm run build` passes (504 pages); browser check
       of menu (mouse, keyboard, Escape, no JavaScript, mobile) and both
       forecast pages.
-- [x] PR opened, not merged or deployed.
+- [x] PR #96 opened, not merged or deployed.
+- Finished: 09/12/2026 15:55 AEDT
 
 ## Notes for Colin
 
