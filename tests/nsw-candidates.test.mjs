@@ -51,6 +51,12 @@ test("retirements include the announced NSW departures and match sitting members
     "Alister Henskens": ["liberal", "wahroonga", "2026-09-11"],
     "Mark Speakman": ["liberal", "cronulla", "2026-11-19"],
   };
+  const primrose = byName.get("Peter Primrose");
+  assert.ok(primrose, "Peter Primrose retirement present");
+  assert.equal(primrose.party, "labor");
+  assert.equal(primrose.role, "MLC");
+  assert.equal(primrose.seat, "nsw");
+  assert.equal(String(primrose.announced), "2026-11-19");
   for (const [name, [party, seat, date]] of Object.entries(expected)) {
     const r = byName.get(name);
     assert.ok(r, `${name} retirement present`);
@@ -61,8 +67,18 @@ test("retirements include the announced NSW departures and match sitting members
   const liberals = data.retirements.filter((r) => r.party === "liberal");
   assert.equal(liberals.length, 8, "eight Liberal MLAs not recontesting");
   for (const r of data.retirements) {
-    const sitting = data.assemblyMembers.find((m) => m.district === r.seat);
-    assert.equal(sitting?.name, r.name, `${r.name} is the sitting member for ${r.seat}`);
+    assert.ok(["MLA", "MLC"].includes(r.role), `${r.name}: role ${r.role}`);
+    if (r.role === "MLC") {
+      // Legislative Council members sit for the state, so seat is "nsw".
+      assert.equal(r.seat, "nsw", `${r.name}: MLC retirement seat is nsw`);
+      const sitting = data.councilMembers.find((m) => m.name === r.name);
+      assert.ok(sitting, `${r.name} is a sitting MLC`);
+      assert.equal(sitting.party, r.party, `${r.name}: party matches sitting MLC`);
+      assert.equal(sitting.term_status, "up", `${r.name}: MLC term is up in 2027`);
+    } else {
+      const sitting = data.assemblyMembers.find((m) => m.district === r.seat);
+      assert.equal(sitting?.name, r.name, `${r.name} is the sitting member for ${r.seat}`);
+    }
   }
 });
 

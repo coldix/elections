@@ -144,3 +144,21 @@ retirements:
     accessed: '2026-11-20'
   note: Former opposition leader; announced in a speech on the final Legislative Assembly
     sitting day before the election (also reported by The Guardian, 19 Nov 2026).
+- name: Peter Primrose
+  party: labor
+  role: MLC
+  seat: nsw
+  announced: '2026-11-19'
+  source:
+    url: https://api.parliament.nsw.gov.au/api/hansard/search/daily/pdf/HANSARD-1820781676-106819
+    publisher: Parliament of New South Wales
+    title: Legislative Council Hansard (proof), Thursday 19 November 2026, Valedictory
+      Speeches, the Hon. Peter Primrose
+    published: '2026-11-19'
+    accessed: '2026-12-14'
+  note: >-
+    Labor MLC, term ends 2027. Gave his valedictory speech in the Legislative Council
+    on 19 November 2026. In the President's valedictory later that evening, Primrose
+    is named among "four colleagues who will be retiring at the election". Also
+    reported by the Hawkesbury Gazette, 20 November 2026 ("Hon Peter Primrose MLC
+    retires").

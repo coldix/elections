@@ -3,7 +3,7 @@ candidate:
   party: victorian-socialists
   contest: warrandyte
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Student"
   background: "I’m a Warrandyte local, a student and a socialist activist."
   history:
@@ -34,6 +34,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: '2026-12-09'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results
+        title: Warrandyte election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists WERNER, Nicole, Liberal as the elected
+        member for Warrandyte District; STANLEY, John contested and was not
+        elected.
   links:
     - url: https://www.victoriansocialists.org.au/candidates/john-stanley
       kind: party-profile

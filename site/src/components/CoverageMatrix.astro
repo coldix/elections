@@ -112,7 +112,7 @@ const defaultParty = panels[0]?.party;
               {p.by_status.announced > 0 && <> {p.by_status.announced} announced only.</>}
               {p.by_status.nominated > 0 && <> {p.by_status.nominated} formally nominated.</>}
               {p.ended_count > 0 && (
-                <> {p.ended_count} withdrawn or disendorsed.</>
+                <> {p.ended_count} withdrawn, disendorsed or defeated.</>
               )}
               {p.commitments.length > 0 && (
                 <span class="claim">
@@ -161,7 +161,7 @@ const defaultParty = panels[0]?.party;
       <li><span class="key cell-endorsed" aria-hidden="true"></span> Endorsed by party</li>
       <li><span class="key cell-announced" aria-hidden="true"></span> Announced only</li>
       <li><span class="key cell-nominated" aria-hidden="true"></span> Formally nominated</li>
-      <li><span class="key cell-withdrawn" aria-hidden="true"></span> Withdrawn / disendorsed</li>
+      <li><span class="key cell-withdrawn" aria-hidden="true"></span> Withdrawn / disendorsed / defeated</li>
       <li><span class="key cell-none" aria-hidden="true"></span> No candidate identified</li>
     </ul>
   </div>

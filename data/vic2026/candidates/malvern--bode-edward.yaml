@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: malvern
   chamber: assembly
-  status: nominated
+  status: defeated
   background: Born to an Australian father and Canadian mother; migrated to
     Melbourne as an infant.
   history:
@@ -40,6 +40,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results
+        title: Malvern election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists HAMER, Amelia, Liberal as the elected
+        member for Malvern District; BODE, Edward contested and was not
+        elected.
   links:
     - url: https://web.archive.org/web/20260916042541/https://vic.onenation.org.au/edward-bode
       kind: party-profile
