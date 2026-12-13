@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { ASSEMBLY, COUNCIL, TWO_PARTY, PRIMARY, MELTON, SOURCES, otherPrimary, coalitionPrimary } from "../site/src/lib/vic-results-2026.mjs";
+import { ASSEMBLY, COUNCIL, TWO_PARTY, PRIMARY, MELTON, SOURCES, ON_PREFS, otherPrimary, coalitionPrimary, onVsCoalitionEstimate } from "../site/src/lib/vic-results-2026.mjs";
 
 test("Assembly seats add up to 88 and the Coalition split matches", () => {
   const sum = ASSEMBLY.parties.reduce((n, p) => n + p.seats, 0) + ASSEMBLY.inDoubt;
@@ -29,4 +29,17 @@ test("first preferences stay below the formal total and sum sensibly", () => {
   const named = PRIMARY.parties.reduce((n, p) => n + p.votes, 0);
   assert.equal(named + otherPrimary().votes, PRIMARY.formal);
   assert.ok(coalitionPrimary().pct > 35 && coalitionPrimary().pct < 36);
+});
+
+test("One Nation preference estimates are labelled and sourced", () => {
+  assert.equal(ON_PREFS.onVsLabor.estimateOn + ON_PREFS.onVsLabor.estimateLabor, 100);
+  assert.ok(SOURCES.aceOneNation.url.startsWith("https://"));
+  assert.ok(SOURCES.tallyRoomPrefs.url.startsWith("https://"));
+});
+
+test("Coalition v One Nation rough estimate rounds to 71 and 29", () => {
+  const e = onVsCoalitionEstimate();
+  assert.equal(e.coalition, 71);
+  assert.equal(e.oneNation, 29);
+  assert.ok(Math.abs(e.coalitionRaw + e.oneNationRaw - 100) < 1e-9);
 });
