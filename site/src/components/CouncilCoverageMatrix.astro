@@ -182,7 +182,7 @@ function shortLabel(name) {
                   {p.by_status.endorsed > 0 && <> {p.by_status.endorsed} endorsed.</>}
                   {p.by_status.announced > 0 && <> {p.by_status.announced} announced only.</>}
                   {p.by_status.nominated > 0 && <> {p.by_status.nominated} formally nominated.</>}
-                  {p.ended_count > 0 && <> {p.ended_count} withdrawn or disendorsed.</>}
+                  {p.ended_count > 0 && <> {p.ended_count} withdrawn, disendorsed or defeated.</>}
                   {p.sitting_note && <> {p.sitting_note}</>}
                 </p>
 
@@ -238,7 +238,7 @@ function shortLabel(name) {
               <span class="key cell-nominated" aria-hidden="true" /> Formally nominated
             </li>
             <li>
-              <span class="key cell-withdrawn" aria-hidden="true" /> Withdrawn / disendorsed
+              <span class="key cell-withdrawn" aria-hidden="true" /> Withdrawn / disendorsed / defeated
             </li>
             <li>
               <span class="key cell-none" aria-hidden="true" /> No candidate identified

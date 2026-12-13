@@ -3,7 +3,7 @@ candidate:
   party: liberal
   contest: mornington
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Member of Parliament"
   background: "MLA for Mornington (Liberal); former federal MP"
   history:
@@ -39,6 +39,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: '2026-12-11'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results
+        title: Mornington election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists CREWTHER, Chris, Liberal as the
+        elected member for Mornington District. VEC declaration schedule lists
+        the Mornington declaration as completed on Friday 11 December.
   links:
     - url: https://www.chriscrewther.com.au
       kind: campaign-site

@@ -3,7 +3,7 @@ candidate:
   party: liberal
   contest: bulleen
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Member of Parliament"
   background: "MLA for Bulleen; former Liberal leader and planning minister"
   history:
@@ -39,6 +39,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results
+        title: Bulleen election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists GUY, Matthew, Liberal as the elected
+        member for Bulleen District. VEC declaration schedule lists the
+        Bulleen declaration as completed on Thursday 10 December.
   links:
     - url: https://www.parliament.vic.gov.au/members/matthew-guy/
       kind: parliament

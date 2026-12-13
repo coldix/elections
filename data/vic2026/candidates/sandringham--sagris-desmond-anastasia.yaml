@@ -3,7 +3,7 @@ candidate:
   party: labor
   contest: sandringham
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-06-21
@@ -32,6 +32,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results
+        title: Sandringham election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists ROWSWELL, Brad, Liberal as the elected
+        member for Sandringham District; SAGRIS-DESMOND, Anastasia contested
+        and was not elected.
   links:
     - url: https://www.viclabor.org.au/our-team/anastasia-sagris-desmond
       kind: party-profile

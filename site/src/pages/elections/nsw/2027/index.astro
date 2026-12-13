@@ -171,9 +171,13 @@ const schema = {
         {
           retirementsByDate.map((r) => (
             <li>
-              <a href={`${NSW2027}/districts/${r.seat}`}>{r.name}</a>
+              {r.role === "MLC" ? (
+                <a href={`${NSW2027}/council`}>{r.name}</a>
+              ) : (
+                <a href={`${NSW2027}/districts/${r.seat}`}>{r.name}</a>
+              )}
               <span class="muted">
-                {" "}({partyShort(r.party)}, {districtName.get(r.seat) ?? r.seat}) · announced{" "}
+                {" "}({partyShort(r.party)}, {r.role === "MLC" ? "Legislative Council" : (districtName.get(r.seat) ?? r.seat)}) · announced{" "}
                 {formatDate(r.announced)}
               </span>
             </li>

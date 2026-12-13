@@ -195,7 +195,7 @@ const schema = {
     {
       ended.length > 0 && (
         <>
-          <h2 class="sh">Withdrawn or disendorsed</h2>
+          <h2 class="sh">{ended.some((c) => c.status === "defeated") ? (ended.every((c) => c.status === "defeated") ? "Defeated" : "Withdrawn, disendorsed or defeated") : "Withdrawn or disendorsed"}</h2>
           <ul class="cand-list" role="list">
             {ended.map((c) => (
               <li class="card cand">

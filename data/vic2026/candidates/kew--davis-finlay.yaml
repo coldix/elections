@@ -3,7 +3,7 @@ candidate:
   party: independent
   contest: kew
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: nominated
       date: 2026-11-09
@@ -24,6 +24,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results
+        title: Kew election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists WILSON, Jess, Liberal as the elected
+        member for Kew District; DAVIS, Finlay contested and was not elected.
   links:
     - url: https://www.vec.vic.gov.au/voting/2026-state-election/find-candidates
       kind: commission

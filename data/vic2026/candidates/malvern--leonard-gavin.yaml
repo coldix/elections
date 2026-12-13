@@ -3,7 +3,7 @@ candidate:
   party: victorian-socialists
   contest: malvern
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-04-14
@@ -32,6 +32,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results
+        title: Malvern election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists HAMER, Amelia, Liberal as the elected
+        member for Malvern District; LEONARD, Gavin contested and was not
+        elected.
   links:
     - url: https://www.victoriansocialists.org.au/candidates/gavin-leonard
       kind: party-profile

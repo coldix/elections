@@ -3,7 +3,7 @@ candidate:
   party: liberal
   contest: sandringham
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Member of Parliament"
   background: "MLA for Sandringham (Liberal)"
   history:
@@ -39,6 +39,17 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: '2026-12-10'
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results
+        title: Sandringham election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: '2026-12-14'
+      note: >-
+        VEC district results page lists ROWSWELL, Brad, Liberal as the elected
+        member for Sandringham District. VEC declaration schedule lists the
+        Sandringham declaration as completed on Thursday 10 December.
   links:
     - url: https://bradrowswell.com.au/
       kind: campaign-site
