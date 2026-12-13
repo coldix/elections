@@ -1,0 +1,31 @@
+id: newspoll-2026-12-13
+pollster: "Newspoll / Pyxis"
+commissioner: the-australian
+commissioner_type: media
+fieldwork_start: 2026-12-07
+fieldwork_end: 2026-12-10
+sample_size: 1232
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Federal primary voting intention for The Australian (Newspoll / Pyxis), published 13 Dec 2026. Poll Bludger: 'conducted Monday to Thursday from a sample of 1232' (7-10 Dec 2026 per Mon-Thu and Wikipedia). Labor down two to 25, Coalition up four to 26, One Nation down one to 26, Greens up one to 15. Others 8 is the residual after ALP+LNP+GRN+ONP (sums to 100). No 2PP reported in the sources read. The Australian article was behind a paywall and not read; figures are from Poll Bludger. Supersedes newspoll-2026-11-19 in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 25
+  lnp: 26
+  onp: 26
+  grn: 15
+  others: 8
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.theaustralian.com.au/nation/politics/newspoll-anthony-albaneses-labor-hits-record-low-as-coalition-begins-major-comeback/news-story/69e925497ccdb0ac99f8d89446681fa6
+    publisher: The Australian
+    title: "Newspoll: Anthony Albanese's Labor hits record low as Coalition begins major comeback"
+    published: 2026-12-13
+    accessed: 2026-12-14
+  - url: https://www.pollbludger.net/2026/12/13/newspoll-labor-25-coalition-26-one-nation-26-open-thread/
+    publisher: The Poll Bludger
+    title: "Newspoll: Labor 25, Coalition 26, One Nation 26 (open thread)"
+    published: 2026-12-13
+    accessed: 2026-12-14

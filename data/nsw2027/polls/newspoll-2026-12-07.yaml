@@ -1,0 +1,38 @@
+id: newspoll-nsw-2026-12-07
+pollster: newspoll
+commissioner: the-australian
+commissioner_type: media
+fieldwork_start: 2026-11-30
+fieldwork_end: 2026-12-03
+sample_size: 1020
+design_effect: null
+mode: online
+population: nsw-electors
+question_notes: >-
+  NSW Legislative Assembly statewide primary VI, Newspoll for The Australian,
+  published 6-7 Dec 2026, n=1,020. Poll Bludger: 'conducted last Monday to
+  Thursday' (30 Nov-3 Dec; Wikipedia gives 30 Nov-6 Dec). Primaries: Labor 33,
+  One Nation 27, Coalition 21, Greens 12; others 7 is the residual. No 2PP
+  published. The Australian article was paywalled and not read; figures are
+  from Poll Bludger.
+primaries:
+  alp: 33
+  lnp: 21
+  onp: 27
+  grn: 12
+  others: 7
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+eligibility_exception: null
+sources:
+  - url: https://www.theaustralian.com.au/nation/politics/newspoll-one-nation-hits-record-high-in-nsw-as-chris-minns-labor-face-reelection-fight/news-story/3f1da209f35761af71f5c30a9ca6ed4e
+    publisher: The Australian
+    title: "Newspoll: One Nation hits record high in NSW as Chris Minns, Labor face re-election fight"
+    published: 2026-12-06
+    accessed: 2026-12-14
+  - url: https://www.pollbludger.net/2026/12/07/newspoll-labor-33-one-nation-27-coalition-21-in-new-south-wales/
+    publisher: The Poll Bludger
+    title: "Newspoll: Labor 33, One Nation 27, Coalition 21 in New South Wales"
+    published: 2026-12-07
+    accessed: 2026-12-14

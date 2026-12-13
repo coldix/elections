@@ -1,0 +1,31 @@
+id: resolve-2026-12-age
+pollster: "Resolve Strategic"
+commissioner: nine-newspapers
+commissioner_type: media
+fieldwork_start: 2026-12-01
+fieldwork_end: 2026-12-05
+sample_size: 2250
+design_effect: null
+mode: mixed
+population: australian-electors
+question_notes: "Federal primary voting intention for SMH/The Age (final Resolve Political Monitor for 2026), published 7 Dec 2026, n=2,250. Poll Bludger: 'conducted Tuesday to Saturday' (1-5 Dec; matches Wikipedia). Labor 25 (down 3), Coalition 26 (up 4), One Nation 26 (up 1), Greens 12 (down 1). Others 11 is the residual after ALP+LNP+GRN+ONP (Wikipedia splits 6 independent, 5 other; not verified in accessible SMH text). Supersedes resolve-2026-11-age in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 25
+  lnp: 26
+  onp: 26
+  grn: 12
+  others: 11
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.theage.com.au/politics/federal/labor-s-primary-vote-crashes-to-its-lowest-point-this-term-20261207-p61k5c.html
+    publisher: The Age
+    title: "Anthony Albanese polling: Labor's primary vote crashes to 25 per cent, its lowest point this term"
+    published: 2026-12-07
+    accessed: 2026-12-14
+  - url: https://www.pollbludger.net/2026/12/08/resolve-strategic-labor-25-coalition-26-one-nation-26-open-thread/
+    publisher: The Poll Bludger
+    title: "Resolve Strategic: Labor 25, Coalition 26, One Nation 26 (open thread)"
+    published: 2026-12-08
+    accessed: 2026-12-14

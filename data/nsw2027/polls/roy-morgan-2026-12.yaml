@@ -1,0 +1,37 @@
+id: roy-morgan-2026-12
+pollster: roy-morgan
+commissioner: self
+commissioner_type: self
+fieldwork_start: 2026-12-08
+fieldwork_end: 2026-12-09
+sample_size: 2118
+design_effect: null
+mode: sms
+population: nsw-electors
+question_notes: >-
+  Special SMS Roy Morgan survey of New South Wales statewide Legislative
+  Assembly voting intention, n=2,118 electors. Roy Morgan's lead paragraph says
+  8-9 December 2026 (one later line says 8-10 December); the 8-9 Dec dates used
+  here. Primaries: ALP 29, L-NP Coalition 22.5, One Nation 23, Greens 14.5,
+  other minor parties and Independents 11. Reported 2PP ALP 52.5-47.5 over
+  L-NP and 59-41 over One Nation, not encoded. Supersedes roy-morgan-2026-02 in
+  the average via one-poll-per-pollster de-dupe.
+primaries:
+  alp: 29
+  lnp: 22.5
+  onp: 23
+  grn: 14.5
+  others: 11
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+eligibility_exception: null
+sources:
+  - url: https://www.roymorgan.com/findings/10421-new-south-wales-state-voting-intention-december-2026
+    publisher: Roy Morgan Research
+    title: >-
+      New South Wales State Voting Intention: ALP (29%) strengthens primary vote
+      and takes decisive lead over both One Nation (23%) and L-NP Coalition
+      (22.5%)
+    published: 2026-12-11
+    accessed: 2026-12-14
