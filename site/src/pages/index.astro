@@ -10,6 +10,7 @@ import StatGrid from "../components/StatGrid.astro";
 import PollAverageBoard from "../components/PollAverageBoard.astro";
 import SurveyInvite from "../components/SurveyInvite.astro";
 import AdRow from "../components/AdRow.astro";
+import { VIC_RESULTS_PATH } from "../lib/vic-results-2026.mjs";
 import { SITE, VIC2026, NSW2027, FEDERAL_49, formatDate } from "../lib/site.mjs";
 import { loadElection, summaryFor } from "../../../scripts/lib/data.mjs";
 import {
@@ -52,6 +53,7 @@ const nswEntry = [
 
 /** Victoria 2026, kept online at its original addresses. */
 const vicArchive = [
+  { href: VIC_RESULTS_PATH, title: "Results: after-preference count (13 Dec 2026)" },
   { href: VIC2026, title: "Victoria 2026 overview" },
   { href: `${VIC2026}/assembly`, title: "Candidates by seat" },
   { href: `${VIC2026}/council`, title: "Council candidates" },
@@ -264,7 +266,8 @@ const schema = [
         <p class="eyebrow">Archived election</p>
         <h2 id="archive-h">2026 Victorian state election</h2>
         <p>
-          Victoria voted on {victoria?.date_label ?? "28 November 2026"}. The full ledger stays
+          Victoria voted on {victoria?.date_label ?? "28 November 2026"}. The Coalition has won government, and our
+          <a href={VIC_RESULTS_PATH}>dated results page</a> shows the latest count (not final: the upper house is still being decided). The full ledger stays
           online at the same addresses: {vicSummary.live_candidates} sourced candidacies across
           88 districts and eight regions, with {vicSummary.sources} cited sources. Last
           source check {formatDate(vicSummary.latest_verified)}. For official results, see the

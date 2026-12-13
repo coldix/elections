@@ -7,6 +7,7 @@ import YouTubeLite from "../components/YouTubeLite.astro";
 import AdRow from "../components/AdRow.astro";
 import { SITE, partyColour, formatDate } from "../lib/site.mjs";
 import { VIDEOS } from "../lib/videos.mjs";
+import { VIC_RESULTS_PATH, AS_AT_DATE } from "../lib/vic-results-2026.mjs";
 import {
   loadElection,
   coverageFor,
@@ -128,6 +129,11 @@ const schema = {
   </section>
 
   <div class="wrap home-body">
+    <p class="notice vic-results-callout" role="status">
+      <strong>Results, as at {AS_AT_DATE}:</strong> all 88 Assembly seats called, Coalition wins government. Upper house still has 7 seats in doubt and the VEC has not finished declaring.
+      <a href={VIC_RESULTS_PATH}><strong>See the dated after-preference count</strong></a>.
+    </p>
+
     <Countdown
       election={data.election}
       keyDates={data.election.dates}
@@ -139,6 +145,7 @@ const schema = {
         url: "https://www.vec.vic.gov.au/voting/2026-state-election",
       }}
       concluded
+      resultsPage={{ label: "Victoria 2026 results: after-preference count", url: VIC_RESULTS_PATH }}
       resultsLink={{
         label: "VEC 2026 state election results",
         url: "https://www.vec.vic.gov.au/results/2026-results",

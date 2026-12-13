@@ -1,0 +1,192 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import { SITE } from "../../../../lib/site.mjs";
+import {
+  SOURCES, AS_AT_DATE, ASSEMBLY, COUNCIL, TWO_PARTY, PRIMARY, DECLARATIONS, MELTON,
+  otherPrimary, coalitionPrimary, nf, VIC_RESULTS_PATH,
+} from "../../../../lib/vic-results-2026.mjs";
+
+const other = otherPrimary();
+const coalition = coalitionPrimary();
+const src = (key) => SOURCES[key];
+
+const schema = {
+  "@type": "WebPage",
+  name: "Victoria 2026 results: after-preference count",
+  description:
+    "Dated count for the 28 November 2026 Victorian state election: Legislative Assembly seats, Legislative Council seats, two-party-preferred vote and first preferences. Not final.",
+  url: `${SITE.url}${VIC_RESULTS_PATH}`,
+  isPartOf: { "@id": `${SITE.url}/#website` },
+  dateModified: "2026-12-13T18:00:16+11:00",
+};
+---
+
+<Base
+  title="Victoria 2026 results: after-preference count"
+  description="Victorian state election 2026 results as at Sunday 13 December 2026: Assembly seats, Council seats in doubt, two-party-preferred vote and first preferences, with sources. Not final."
+  schema={schema}
+  breadcrumbs={[
+    { name: "Victoria 2026", href: "/elections/vic/2026" },
+    { name: "Results", href: VIC_RESULTS_PATH },
+  ]}
+>
+  <div class="wrap wrap-narrow section vr">
+    <p class="eyebrow">Victoria 2026 · election held Saturday 28 November 2026</p>
+    <h1>Victoria 2026 results: after-preference count</h1>
+    <p class="lede">As at <strong>{AS_AT_DATE}</strong>. The newest source we read was timed 6:00 pm AEDT.</p>
+
+    <div class="vr-banner" role="status">
+      <p class="vr-banner-main">All 88 Assembly seats called. Coalition wins government.</p>
+      <p class="vr-banner-sub">
+        Upper house: {COUNCIL.inDoubt} of {COUNCIL.total} seats still in doubt. Official VEC declarations pending:
+        {DECLARATIONS.districtsDeclared} of {DECLARATIONS.districtsTotal} districts and
+        {DECLARATIONS.regionsDeclared} of {DECLARATIONS.regionsTotal} regions declared as at {DECLARATIONS.asAt}.
+      </p>
+      <p class="vr-banner-sub"><strong>This is not the final result.</strong> Counting and rechecking continue, and only the Victorian Electoral Commission declares winners.</p>
+    </div>
+
+    <section aria-labelledby="la-h">
+      <h2 id="la-h">Legislative Assembly: {ASSEMBLY.total} seats</h2>
+      <p class="muted">{ASSEMBLY.asAt}. {ASSEMBLY.counted}. {ASSEMBLY.majority} seats are needed for a majority. Seats in doubt: {ASSEMBLY.inDoubt}.</p>
+      <div class="vr-tally">
+        {ASSEMBLY.parties.map((p) => (
+          <div class="vr-tile" style={`border-top-color:${p.colour}`}>
+            <p class="vr-tile-n">{p.seats}</p>
+            <p class="vr-tile-l">{p.name}</p>
+            {p.note && <p class="muted vr-tile-note">{p.note}</p>}
+          </div>
+        ))}
+        <div class="vr-tile">
+          <p class="vr-tile-n">{ASSEMBLY.inDoubt}</p>
+          <p class="vr-tile-l">In doubt</p>
+        </div>
+      </div>
+      <p>
+        Melton was the last Assembly seat in doubt. It has been called for the Liberals: see the Melton panel below. Seat calls are the ABC's.
+        The VEC declares each district formally over the coming weeks, after postal and other votes are counted and the recheck is done.
+      </p>
+    </section>
+
+    <section aria-labelledby="lc-h">
+      <h2 id="lc-h">Legislative Council: {COUNCIL.total} seats</h2>
+      <p class="muted">{COUNCIL.asAt}.</p>
+      <p><strong>{COUNCIL.total - COUNCIL.inDoubt} of {COUNCIL.total} seats decided, {COUNCIL.inDoubt} still in doubt.</strong></p>
+      <div class="table-scroll">
+        <table class="data">
+          <caption class="visually-hidden">Legislative Council seats decided and in doubt</caption>
+          <thead><tr><th scope="col">Party</th><th scope="col" class="num">Seats decided</th></tr></thead>
+          <tbody>
+            {COUNCIL.decided.map((p) => (
+              <tr>
+                <th scope="row">{p.name}</th>
+                <td class="num">{p.seats}</td>
+              </tr>
+            ))}
+            <tr><th scope="row">In doubt</th><td class="num">{COUNCIL.inDoubt}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">
+        Council seats are filled region by region by preference distribution, and the VEC has declared {DECLARATIONS.regionsDeclared} of {DECLARATIONS.regionsTotal} regions.
+        The ABC also publishes a Council projection. We have left it out because the version we could read did not add up to 40 seats, so we could not verify it.
+      </p>
+    </section>
+
+    <section aria-labelledby="tpp-h">
+      <h2 id="tpp-h">Two-party-preferred vote</h2>
+      <div class="vr-tpp">
+        <div><p class="vr-tile-n">{TWO_PARTY.coalition}</p><p class="vr-tile-l">Coalition</p></div>
+        <div><p class="vr-tile-n">{TWO_PARTY.labor}</p><p class="vr-tile-l">Labor</p></div>
+      </div>
+      <p class="muted">
+        Counted two-party vote as at {TWO_PARTY.asAt}, with {TWO_PARTY.counted}. Source:
+        <a href={src("ace").url} rel="noopener">{src("ace").name}</a>.
+      </p>
+      <div class="notice caveat" role="note">
+        <strong>Read this one carefully.</strong> Neither the VEC nor the ABC publishes a statewide two-party figure during the count.
+        This figure is the counted share published by The Poll Bludger, relayed by ACE Strategies, and we have not found a newer one than
+        11:42 pm on Friday 11 December. In many districts the final two candidates were not Coalition against Labor (for example Coalition against
+        One Nation, the Greens or an independent), so a statewide Coalition against Labor figure is an estimate, not an official count.
+        Official after-preference results are the two-candidate-preferred counts for each district on the
+        <a href={src("vec").url} rel="noopener">VEC results pages</a>.
+      </div>
+    </section>
+
+    <section aria-labelledby="melton-h">
+      <h2 id="melton-h">Melton: the last Assembly seat called</h2>
+      <p>
+        <strong>Liberal gain from Labor.</strong> After preferences, {MELTON.winner} ({MELTON.winnerParty}) beat {MELTON.runnerUp} ({MELTON.runnerUpParty})
+        {nf(MELTON.winnerVotes)} votes ({MELTON.winnerPct}%) to {nf(MELTON.runnerUpVotes)} ({MELTON.runnerUpPct}%).
+      </p>
+      <p>
+        On first preferences {MELTON.primaries.map((p) => `${p.name} ${p.pct}%`).join(", ")}. Labor fell to third at the last exclusion, so its preferences
+        carried the Liberals past One Nation. Not yet formally declared by the VEC: no elected member was listed for Melton on the VEC results page at 6:00 pm AEDT.
+      </p>
+      <p class="muted">
+        Figures as shown on <a href={src("wikiMelton").url} rel="noopener">Wikipedia's Melton page</a>, which cites the VEC. We could not open the VEC's Melton page directly.
+        The call is the ABC's, see <a href={src("abc").url} rel="noopener">ABC live results</a>. Preference distribution notes:
+        <a href={src("pollBludger").url} rel="noopener">The Poll Bludger</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="fp-h">
+      <h2 id="fp-h">First preferences, Legislative Assembly</h2>
+      <p class="muted">
+        VEC, as at {PRIMARY.asAt}. {nf(PRIMARY.counted)} votes counted ({PRIMARY.countedPct}% of {nf(PRIMARY.enrolled)} enrolled),
+        {nf(PRIMARY.formal)} formal and {nf(PRIMARY.informal)} informal. The VEC says these totals will change as the recheck continues.
+      </p>
+      <div class="table-scroll">
+        <table class="data">
+          <caption class="visually-hidden">Assembly first-preference votes counted</caption>
+          <thead><tr><th scope="col">Party</th><th scope="col" class="num">Votes</th><th scope="col" class="num">Share</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Coalition (Liberal plus Nationals)</th><td class="num">{nf(coalition.votes)}</td><td class="num">{coalition.pct}%</td></tr>
+            {PRIMARY.parties.filter((p) => p.name === "Liberal" || p.name === "Nationals").map((p) => (
+              <tr class="vr-sub"><th scope="row">{p.name}</th><td class="num">{nf(p.votes)}</td><td class="num">{p.pct}%</td></tr>
+            ))}
+            {PRIMARY.parties.filter((p) => p.name !== "Liberal" && p.name !== "Nationals").sort((a, b) => b.votes - a.votes).map((p) => (
+              <tr><th scope="row">{p.name}</th><td class="num">{nf(p.votes)}</td><td class="num">{p.pct}%</td></tr>
+            ))}
+            <tr><th scope="row">All other parties and candidates</th><td class="num">{nf(other.votes)}</td><td class="num">{other.pct}%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">
+        Party lines are the VEC's. The Coalition line and the "all other" line are our sums of the VEC's figures.
+        Source: <a href={src("vec").url} rel="noopener">{src("vec").name}</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="src-h">
+      <h2 id="src-h">Sources and what we could not verify</h2>
+      <ul>
+        <li><a href={src("vec").url} rel="noopener">{src("vec").name}</a>: first preferences and declarations, last updated 6:00 pm AEDT, Sunday 13 December 2026.</li>
+        <li><a href={src("vecRegions").url} rel="noopener">{src("vecRegions").name}</a>: Council declarations, same time.</li>
+        <li><a href={src("abc").url} rel="noopener">{src("abc").name}</a>: Assembly seat calls, updated 4:09 pm AEDT, Sunday 13 December 2026.</li>
+        <li><a href={src("wiki").url} rel="noopener">{src("wiki").name}</a>: Liberal and Nationals split, Council seat table, Sunday 13 December 2026.</li>
+        <li><a href={src("ace").url} rel="noopener">{src("ace").name}</a>: statewide two-party figure, 11:42 pm AEDT, Friday 11 December 2026.</li>
+      </ul>
+      <p class="muted">
+        Not verified: a statewide two-party figure newer than Friday night, the ABC's Council page (we rely on its projection as reported by Wikipedia),
+        and the VEC's own Melton page. Where a source could not be reached we have said so rather than fill the gap.
+        This page is a snapshot, not a live feed, and the VEC is authoritative. Back to the
+        <a href="/elections/vic/2026">Victoria 2026 archive</a>.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .vr h2 { margin-top: 2rem; }
+  .vr-banner { border: 2px solid var(--accent); border-left-width: 8px; background: var(--accent-wash); border-radius: var(--radius-sm); padding: 1rem 1.2rem; margin: 1.2rem 0 0.5rem; }
+  .vr-banner-main { font-size: clamp(1.3rem, 4vw, 1.8rem); font-weight: 700; margin: 0 0 0.4rem; color: var(--ink); line-height: 1.2; }
+  .vr-banner-sub { margin: 0.35rem 0 0; color: var(--ink-2); }
+  .vr-tally { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.75rem; margin: 1rem 0; }
+  .vr-tile { border: 1px solid var(--rule); border-top: 5px solid var(--rule-strong); border-radius: var(--radius-sm); padding: 0.7rem 0.8rem; background: var(--surface); }
+  .vr-tile-n { font-size: 2.2rem; font-weight: 700; line-height: 1; margin: 0; color: var(--ink); }
+  .vr-tile-l { margin: 0.25rem 0 0; font-weight: 600; }
+  .vr-tile-note { margin: 0.2rem 0 0; font-size: 0.85rem; }
+  .vr-tpp { display: flex; gap: 2.5rem; margin: 0.8rem 0; }
+  .vr-tpp > div { min-width: 7rem; }
+  .vr-sub th, .vr-sub td { padding-left: 1.5rem; color: var(--ink-2); font-size: 0.92em; }
+</style>

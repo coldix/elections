@@ -36,6 +36,7 @@ const {
   },
   concluded = false,
   resultsLink = null,
+  resultsPage = null,
 } = Astro.props;
 
 const iso = election.election_day;
@@ -68,7 +69,14 @@ const staticText = {
     <p class="muted cd-note">
       {concluded ? (
         <Fragment>
-          The count is finished. Official results are published by the
+          {resultsPage ? (
+            <Fragment>
+              Counting is not finished everywhere. See our <a href={resultsPage.url}>{resultsPage.label}</a>.
+              Official results are published by the
+            </Fragment>
+          ) : (
+            <Fragment>The count is finished. Official results are published by the</Fragment>
+          )}
           <a href={resultsLink ? resultsLink.url : authority.url} rel="noopener">{authority.name}</a>.
         </Fragment>
       ) : (
