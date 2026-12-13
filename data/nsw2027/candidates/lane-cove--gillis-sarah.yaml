@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Sarah Gillis
+  party: animal-justice
+  contest: lane-cove
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-14'
+    source:
+      url: https://nsw.animaljusticeparty.org/sarah_gillis
+      publisher: Animal Justice Party NSW
+      title: Sarah Gillis - Animal Justice Party NSW
+      accessed: '2026-12-14'
+    note: Animal Justice Party NSW candidate page says "In 2027, Sarah is standing as an Animal
+      Justice Party candidate for the Lane Cove electorate." No announcement date given, so
+      the access date is used. Previously held as Wikipedia-only (30 Nov 2026).
+  links:
+  - url: https://nsw.animaljusticeparty.org/sarah_gillis

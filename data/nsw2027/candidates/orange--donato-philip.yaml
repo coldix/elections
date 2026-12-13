@@ -1,0 +1,18 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Philip Donato
+  party: independent
+  contest: orange
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-11-30'
+    source:
+      url: https://www.centralwesterndaily.com.au/story/9400400/orange-mp-phil-donato-confirms-2027-nsw-re-election-bid/
+      publisher: Central Western Daily
+      title: Orange MP Phil Donato is running for re-election, says One Nation will 'be a threat'
+      published: '2026-11-30'
+      accessed: '2026-12-14'
+    note: Sitting independent MP for Orange confirmed he will seek re-election as an independent
+      at the March 2027 election.

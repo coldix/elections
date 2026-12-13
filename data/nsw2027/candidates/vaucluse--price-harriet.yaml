@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Harriet Price
+  party: independent
+  contest: vaucluse
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-03'
+    source:
+      url: https://www.smh.com.au/politics/nsw/it-s-been-done-the-teal-independent-taking-on-nsw-liberal-leader-kellie-sloane-20261203-p61gts.html
+      publisher: The Sydney Morning Herald
+      title: '''It''s been done'': The teal independent taking on NSW Liberal leader Kellie
+        Sloane'
+      published: '2026-12-03'
+      accessed: '2026-12-14'
+    note: Woollahra independent councillor, backed by Climate 200, will challenge Opposition
+      Leader Kellie Sloane in Vaucluse at the March 2027 election.

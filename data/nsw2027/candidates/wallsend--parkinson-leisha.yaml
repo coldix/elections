@@ -1,0 +1,18 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Leisha Parkinson
+  party: independent
+  contest: wallsend
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-14'
+    source:
+      url: https://www.newcastleherald.com.au/story/9408003/leisha-parkinson-to-contest-wallsend-seat-as-an-independent/
+      publisher: Newcastle Herald
+      title: '''Ask the hard questions'': independent hopes to break Labor''s stranglehold'
+      published: '2026-12-14'
+      accessed: '2026-12-14'
+    note: Will run as an independent for Wallsend at the March 2027 election, the seat being
+      vacated by retiring Labor MP Sonia Hornery.

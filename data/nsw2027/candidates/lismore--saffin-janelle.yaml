@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Janelle Saffin
+  party: labor
+  contest: lismore
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2025-08-18'
+    source:
+      url: https://ballinanewsdaily.com.au/2025/08/janelle-saffin-closes-office-confirms-shell-run-again/
+      publisher: Ballina News Daily
+      title: UPDATED - Janelle Saffin Closes Office, Confirms She'll Run Again
+      published: '2025-08-18'
+      accessed: '2026-12-14'
+    note: Sitting Labor MP for Lismore declared she will recontest the next state election.
+      Not yet listed as a candidate on the NSW Labor state team page (listed as a minister,
+      checked 14 Dec 2026), so not marked endorsed.

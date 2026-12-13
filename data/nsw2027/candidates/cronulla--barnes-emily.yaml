@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Emily Barnes
+  party: greens
+  contest: cronulla
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-14'
+    source:
+      url: https://greens.org.au/nsw/person/emily-barnes
+      publisher: The Greens NSW
+      title: Emily Barnes, Candidate for Cronulla
+      accessed: '2026-12-14'
+    note: Greens NSW person page titled "Candidate for Cronulla"; also listed on the Greens
+      NSW state candidates page (greens.org.au/nsw/candidates/state). No announcement date given,
+      so the access date is used.
+  links:
+  - url: https://greens.org.au/nsw/person/emily-barnes

@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Jess Miller
+  party: independent
+  contest: balmain
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-14'
+    source:
+      url: https://www.jessmillersydney.com/balmain
+      publisher: Jess Miller (campaign site)
+      title: Jess Miller | Candidate for Balmain
+      accessed: '2026-12-14'
+    note: 'Own campaign site: "I''m running to be a strong independent voice for Balmain in
+      NSW Parliament." Former City of Sydney Deputy Lord Mayor. No announcement date on the
+      page, so the access date is used.'
+  links:
+  - url: https://www.jessmillersydney.com/balmain

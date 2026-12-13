@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Takoda Mossman
+  party: greens
+  contest: granville
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-14'
+    source:
+      url: https://greens.org.au/nsw/person/takoda-mossman
+      publisher: The Greens NSW
+      title: Takoda Mossman, Candidate for Granville
+      accessed: '2026-12-14'
+    note: 'Greens NSW person page: "I''m your Greens candidate for the state electorate of Granville."
+      Also listed on the Greens NSW state candidates page. No announcement date given, so the
+      access date is used.'
+  links:
+  - url: https://greens.org.au/nsw/person/takoda-mossman

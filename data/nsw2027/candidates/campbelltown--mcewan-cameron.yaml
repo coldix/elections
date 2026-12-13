@@ -1,0 +1,21 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Cameron McEwan
+  party: sustainable-australia
+  contest: campbelltown
+  chamber: assembly
+  status: endorsed
+  history:
+  - status: endorsed
+    date: '2026-12-14'
+    source:
+      url: https://www.sustainableaustralia.org.au/2027_campbelltown_nsw_election
+      publisher: Sustainable Australia Party
+      title: 2027 NSW Election - Campbelltown | Affordable Housing Now - Sustainable Australia
+        Party
+      accessed: '2026-12-14'
+    note: Named as the Sustainable Australia Party Legislative Assembly candidate for Campbelltown
+      on the party's seat page (a Campbelltown City councillor). No announcement date given,
+      so the access date is used.
+  links:
+  - url: https://www.sustainableaustralia.org.au/2027_campbelltown_nsw_election

@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Kristyn Haywood
+  party: independent
+  contest: wahroonga
+  chamber: assembly
+  status: announced
+  history:
+  - status: announced
+    date: '2026-12-14'
+    source:
+      url: https://kristynhaywood4wahroonga.com/
+      publisher: Kristyn Haywood (campaign site)
+      title: Kristyn Haywood, Independent for Wahroonga
+      accessed: '2026-12-14'
+    note: Own campaign site describes her as an independent candidate for Wahroonga. No announcement
+      date on the page, so the access date is used.
+  links:
+  - url: https://kristynhaywood4wahroonga.com/
