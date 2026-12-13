@@ -12,6 +12,8 @@ export const SOURCES = {
   wiki: { name: "Wikipedia, 2026 Victorian state election (cites VEC and ABC)", url: "https://en.wikipedia.org/wiki/2026_Victorian_state_election" },
   wikiMelton: { name: "Wikipedia, Electoral district of Melton (cites VEC)", url: "https://en.wikipedia.org/wiki/Electoral_district_of_Melton" },
   ace: { name: "ACE Strategies, Victorian election results 2026 (Poll Bludger two-party figure)", url: "https://acestrategies.au/victoria-election-2026/results/" },
+  aceOneNation: { name: "ACE Strategies, One Nation's Rise Part 5: A Fifth of the Vote", url: "https://acestrategies.au/news/one-nation-rise-part-5-a-fifth-of-the-vote/" },
+  tallyRoomPrefs: { name: "The Tally Room, Victorian preference distribution liveblog (Ben Raue)", url: "https://www.tallyroom.com.au/69309" },
   pollBludger: { name: "The Poll Bludger, preference distributions live", url: "https://www.pollbludger.net/2026/12/11/victorian-election-preference-distributions-live/" },
 };
 
@@ -104,3 +106,27 @@ export function coalitionPrimary() {
 }
 
 export const nf = (n) => n.toLocaleString("en-AU");
+
+// One Nation after preferences. Added Monday 14 December 2026.
+// Preference flows are ACE Strategies' summary of Ben Raue's (The Tally Room) samples,
+// figures as counted at 12:45 pm on Saturday 5 December 2026, 84.8% counted.
+// The Coalition against One Nation split is Election Tracker's own rough calculation.
+export const ON_PREFS_ADDED = "Monday 14 December 2026";
+
+export const ON_PREFS = {
+  asAt: "12:45 pm AEDT, Saturday 5 December 2026",
+  counted: "84.8% of the lower house vote counted",
+  onVsLabor: { seats: 14, onFlowPct: 50.4, estimateOn: 51.5, estimateLabor: 48.5 },
+  onVsCoalition: { seats: 15, onFlowPct: 19.3 },
+  coalitionToOn: { lara: 73, eureka: 75 },
+};
+
+// Apply the 19.3% flow to every vote that was not cast for the Coalition or One Nation.
+export function onVsCoalitionEstimate() {
+  const co = coalitionPrimary();
+  const on = PRIMARY.parties.find((p) => p.name === "One Nation");
+  const rest = PRIMARY.formal - co.votes - on.votes;
+  const onVotes = on.votes + (ON_PREFS.onVsCoalition.onFlowPct / 100) * rest;
+  const onPct = (onVotes / PRIMARY.formal) * 100;
+  return { coalition: Math.round(100 - onPct), oneNation: Math.round(onPct), coalitionRaw: 100 - onPct, oneNationRaw: onPct };
+}

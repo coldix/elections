@@ -3,12 +3,13 @@ import Base from "../../../../layouts/Base.astro";
 import { SITE } from "../../../../lib/site.mjs";
 import {
   SOURCES, AS_AT_DATE, ASSEMBLY, COUNCIL, TWO_PARTY, PRIMARY, DECLARATIONS, MELTON,
-  otherPrimary, coalitionPrimary, nf, VIC_RESULTS_PATH,
+  otherPrimary, coalitionPrimary, onVsCoalitionEstimate, ON_PREFS, ON_PREFS_ADDED, nf, VIC_RESULTS_PATH,
 } from "../../../../lib/vic-results-2026.mjs";
 
 const other = otherPrimary();
 const coalition = coalitionPrimary();
 const src = (key) => SOURCES[key];
+const onCoal = onVsCoalitionEstimate();
 
 const schema = {
   "@type": "WebPage",
@@ -112,6 +113,57 @@ const schema = {
       </div>
     </section>
 
+    <section aria-labelledby="on-h">
+      <h2 id="on-h">One Nation after preferences</h2>
+      <p class="muted">Section added {ON_PREFS_ADDED}.</p>
+      <p>
+        One Nation came second on first preferences with {PRIMARY.parties.find((p) => p.name === "One Nation").pct}%, ahead of Labor.
+        The two-party figure above only compares the Coalition with Labor, though, and there is no official statewide two-party figure for
+        One Nation. Neither the VEC nor the ABC publishes one.
+      </p>
+      <div class="table-scroll">
+        <table class="data">
+          <caption class="visually-hidden">Estimates of One Nation's vote after preferences</caption>
+          <thead><tr><th scope="col">Contest</th><th scope="col">Estimate</th><th scope="col">What it is based on</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">One Nation v Labor</th>
+              <td>One Nation {ON_PREFS.onVsLabor.estimateOn}, Labor {ON_PREFS.onVsLabor.estimateLabor}</td>
+              <td>Ben Raue (The Tally Room) estimate, applying sampled preference flows to the statewide vote</td>
+            </tr>
+            <tr>
+              <th scope="row">One Nation v Coalition</th>
+              <td>Coalition about {onCoal.coalition}, One Nation about {onCoal.oneNation}</td>
+              <td>Election Tracker's own rough calculation, not a published count</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Against Labor, preferences split almost evenly. In {ON_PREFS.onVsLabor.seats} districts where the final two were One Nation and Labor,
+        One Nation received {ON_PREFS.onVsLabor.onFlowPct}% of preferences on average. Applying those sampled flows statewide, Ben Raue estimates
+        that One Nation would beat Labor {ON_PREFS.onVsLabor.estimateOn} to {ON_PREFS.onVsLabor.estimateLabor}.
+      </p>
+      <p>
+        Against the Coalition it was a different story. In {ON_PREFS.onVsCoalition.seats} districts where One Nation and the Coalition were the final two,
+        One Nation received only {ON_PREFS.onVsCoalition.onFlowPct}% of preferences. If that flow applied to every vote that went to neither the Coalition
+        nor One Nation, using the VEC first preferences above (Coalition {coalition.pct}%, One Nation {PRIMARY.parties.find((p) => p.name === "One Nation").pct}%),
+        the result would be roughly <strong>Coalition {onCoal.coalition}, One Nation {onCoal.oneNation}</strong>. That is our own rough calculation to
+        give a sense of scale. It is not a published count.
+      </p>
+      <p>
+        So finishing second on first preferences did not carry One Nation far. Labor and Greens voters preferenced the Coalition over One Nation by about
+        four to one. In regional seats such as Morwell, Murray Plains and Narracan, One Nation led on first preferences, but Labor and Greens preferences
+        then elected the Coalition candidate. The Tally Room also notes that Coalition preferences went the other way when a Coalition candidate was
+        knocked out: about {ON_PREFS.coalitionToOn.lara}% flowed to One Nation in Lara and about {ON_PREFS.coalitionToOn.eureka}% in Eureka. That happened in few seats.
+      </p>
+      <p class="muted">
+        Preference figures are as counted at {ON_PREFS.asAt}, with {ON_PREFS.counted}, so they are provisional. Sources:
+        <a href={src("aceOneNation").url} rel="noopener">{src("aceOneNation").name}</a> and
+        <a href={src("tallyRoomPrefs").url} rel="noopener">{src("tallyRoomPrefs").name}</a>.
+      </p>
+    </section>
+
     <section aria-labelledby="melton-h">
       <h2 id="melton-h">Melton: the last Assembly seat called</h2>
       <p>
@@ -165,6 +217,8 @@ const schema = {
         <li><a href={src("abc").url} rel="noopener">{src("abc").name}</a>: Assembly seat calls, updated 4:09 pm AEDT, Sunday 13 December 2026.</li>
         <li><a href={src("wiki").url} rel="noopener">{src("wiki").name}</a>: Liberal and Nationals split, Council seat table, Sunday 13 December 2026.</li>
         <li><a href={src("ace").url} rel="noopener">{src("ace").name}</a>: statewide two-party figure, 11:42 pm AEDT, Friday 11 December 2026.</li>
+        <li><a href={src("aceOneNation").url} rel="noopener">{src("aceOneNation").name}</a>: One Nation preference flows and Ben Raue's One Nation v Labor estimate, as at {ON_PREFS.asAt}.</li>
+        <li><a href={src("tallyRoomPrefs").url} rel="noopener">{src("tallyRoomPrefs").name}</a>: Coalition preference flows to One Nation in Lara and Eureka.</li>
       </ul>
       <p class="muted">
         Not verified: a statewide two-party figure newer than Friday night, the ABC's Council page (we rely on its projection as reported by Wikipedia),
