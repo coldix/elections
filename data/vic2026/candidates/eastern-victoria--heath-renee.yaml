@@ -3,32 +3,30 @@ candidate:
   party: liberal
   contest: eastern-victoria
   chamber: council
-  status: nominated
+  status: elected
   history:
     - status: announced
       date: 2026-03-25
       source:
-        url: "https://www.gippslandtimes.com.au/news/2026/03/25/renee-heath-endorsed-by\
-          -libs/"
+        url: "https://www.gippslandtimes.com.au/news/2026/03/25/renee-heath-endorsed-by-libs/"
         publisher: "Gippsland Times"
         title: "Renee Heath endorsed by Libs"
         published: 2026-03-25
         accessed: 2026-11-04
       note: >-
-        Gippsland Times reports the Liberal Party endorsed sitting MLC Renee
-        Heath for Eastern Victoria. No primary party source found yet.
+        Gippsland Times reports the Liberal Party endorsed sitting MLC Renee Heath for Eastern
+        Victoria. No primary party source found yet.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists HEATH, Renee for eastern-victoria
-        (council); spreadsheet row 1101. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists HEATH, Renee for eastern-victoria (council); spreadsheet
+        row 1101. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -37,3 +35,12 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results
+        title: Eastern Victoria Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists HEATH, Renee Liberal as 1st elected for Eastern Victoria Region.
+        Legislative Council results were declared on 17 December 2026.

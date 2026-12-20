@@ -3,11 +3,11 @@ candidate:
   party: animal-justice
   contest: laverton
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Software engineer"
   background: >-
-    Software engineer; founded a children's education charity; animal rights and
-    environmental volunteer in Melbourne's west.
+    Software engineer; founded a children's education charity; animal rights and environmental
+    volunteer in Melbourne's west.
   history:
     - status: endorsed
       date: 2026-09-14
@@ -17,21 +17,20 @@ candidate:
         title: Shohre Mansouri for Laverton
         accessed: 2026-09-14
       note: >-
-        Official Animal Justice Party Victoria candidate page for Laverton. Page
-        does not show a separate endorsement publish date; accessed 14 September
-        2026.
+        Official Animal Justice Party Victoria candidate page for Laverton. Page does not show a
+        separate endorsement publish date; accessed 14 September 2026.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists MANSOURI JAJAEE, Shohre for laverton
-        (assembly); spreadsheet row 523. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists MANSOURI JAJAEE, Shohre for laverton (assembly);
+        spreadsheet row 523. Only candidate name, electorate and party were extracted, not contact
+        details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -40,6 +39,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results
+        title: Laverton election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists CONNOLLY, Sarah Australian Labor Party as the elected member
+        for Laverton District; JAJAEE, Shohre Mansouri contested and was not elected.
   links:
     - url: https://vic.animaljusticeparty.org/shohre-mansouri
       kind: party-profile
@@ -47,12 +55,12 @@ candidate:
     - date: 2026-11-11
       was: Shohre Mansouri, laverton (assembly)
       now: Shohre Mansouri Jajaee, laverton (assembly)
-      reason: Reconcile ballot name with the unique VEC entry for the same party and
-        electorate. Existing endorsement sources are retained.
+      reason: Reconcile ballot name with the unique VEC entry for the same party and electorate. Existing
+        endorsement sources are retained.
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11

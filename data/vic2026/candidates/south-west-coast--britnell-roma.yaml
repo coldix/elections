@@ -3,36 +3,32 @@ candidate:
   party: liberal
   contest: south-west-coast
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Nurse"
-  background: "Registered nurse for more than 30 years before parliament; MLA for
-    South-West Coast"
+  background: "Registered nurse for more than 30 years before parliament; MLA for South-West Coast"
   history:
     - status: announced
       date: 2026-07-27
       note: >-
-        Sitting Liberal MLA. Listed as "Roma Britnell MP" in Bev McArthur MP
-        Fresh Start Tour post of Coalition candidates for the 28 November
-        election.
+        Sitting Liberal MLA. Listed as "Roma Britnell MP" in Bev McArthur MP Fresh Start Tour post
+        of Coalition candidates for the 28 November election.
       source:
         url: https://www.facebook.com/BevMcArthurMP/posts/the-fresh-start-tour-has-come-to-an-end-but-the-real-work-is-only-just-beginning/1630601579064974/
         publisher: Facebook (Bev McArthur MP)
-        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl. Roma
-          Britnell MP)
+        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl. Roma Britnell MP)
         published: 2026-07-27
         accessed: 2026-07-30
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists BRITNELL, Roma for south-west-coast
-        (assembly); spreadsheet row 960. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists BRITNELL, Roma for south-west-coast (assembly); spreadsheet
+        row 960. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,6 +37,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-14
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results
+        title: South-West Coast election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists BRITNELL, Roma Liberal as the elected member for South-West
+        Coast District. VEC declaration schedule lists the South-West Coast declaration as completed
+        on 2 pm, Monday 14 December.
   links:
     - url: https://romabritnell.com.au/
       kind: campaign-site

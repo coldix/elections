@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: George Bate
+  party: sustainable-australia
+  contest: orange
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://www.sustainableaustralia.org.au/2027_orange_nsw_election
+        publisher: Sustainable Australia Party
+        title: 2027 NSW Election - Orange | Affordable Housing Now - Sustainable Australia Party
+        accessed: 2026-12-21
+      note: Named as the Sustainable Australia Party Legislative Assembly candidate for Orange on the
+        party's seat page. No announcement date given, so the access date is used.
+  links:
+    - url: https://www.sustainableaustralia.org.au/2027_orange_nsw_election

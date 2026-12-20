@@ -3,16 +3,16 @@ candidate:
   party: liberal
   contest: macedon
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Mayor"
   background: "Macedon Ranges mayor; Liberal candidate for Macedon"
   history:
     - status: announced
       date: 2026-07-21
       source:
-        url: "https://midlandexpress.com.au/latest-news/2026/07/21/macedon-ranges-mayor\
-          -kate-kendall-has-been-announced-the-victorian-liberal-candidate-for-\
-          the-seat-of-macedon-at-novembers-state-election/"
+        url: "https://midlandexpress.com.au/latest-news/2026/07/21/macedon-ranges-mayor-kate-kendall-has-be\
+          en-announced-the-victorian-liberal-candidate-for-the-seat-of-macedon-at-novembers-state-e\
+          lection/"
         title: Kendall to contest Macedon seat
         publisher: Midland Express
         published: 2026-07-21
@@ -25,22 +25,20 @@ candidate:
         publisher: Liberal Victoria
         accessed: 2026-09-28
       note: >-
-        Liberal Victoria team profile lists Kate Kendall. Midland Express (21
-        July 2026) reported she had been announced as the Victorian Liberal
-        candidate for Macedon. Status upgraded from announced to endorsed;
-        party-profile link added (GitHub issue #41).
+        Liberal Victoria team profile lists Kate Kendall. Midland Express (21 July 2026) reported
+        she had been announced as the Victorian Liberal candidate for Macedon. Status upgraded from
+        announced to endorsed; party-profile link added (GitHub issue #41).
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists KENDALL, Kate for macedon (assembly);
-        spreadsheet row 550. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists KENDALL, Kate for macedon (assembly); spreadsheet row 550.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -49,6 +47,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results
+        title: Macedon election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists KENDALL, Kate Liberal as the elected member for Macedon
+        District. VEC declaration schedule lists the Macedon declaration as completed on 2 pm,
+        Tuesday 15 December.
   links:
     - url: https://vicliberal.org.au/team/kate-kendall
       kind: party-profile

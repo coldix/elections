@@ -3,7 +3,7 @@ candidate:
   party: greens
   contest: footscray
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Councillor"
   background: "Maribyrnong City councillor; Greens candidate for Footscray"
   history:
@@ -11,22 +11,20 @@ candidate:
       date: 2026-02-18
       source:
         url: "https://greens.org.au/vic/person/elena-pereyra"
-        title: "Elena Pereyra: Candidate for Footscray and Councillor for Maribyrnong
-          City Council - Wattle"
+        title: "Elena Pereyra: Candidate for Footscray and Councillor for Maribyrnong City Council - Wattle"
         publisher: Victorian Greens
         accessed: 2026-02-18
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists PEREYRA, Elena for footscray
-        (assembly); spreadsheet row 341. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists PEREYRA, Elena for footscray (assembly); spreadsheet row
+        341. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -35,6 +33,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results
+        title: Footscray election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists PEREYRA, Elena The Greens as the elected member for Footscray
+        District. VEC declaration schedule lists the Footscray declaration as completed on 10 am,
+        Tuesday 15 December.
   links:
     - url: https://greens.org.au/vic/person/elena-pereyra
       kind: party-profile

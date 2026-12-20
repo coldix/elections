@@ -3,13 +3,12 @@ candidate:
   party: labor
   contest: sydenham
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: announced
       date: 2026-03-16
       source:
-        url: "https://www.facebook.com/photo/?fbid=1523060449379370&set=a.3606516056202\
-          66"
+        url: "https://www.facebook.com/photo/?fbid=1523060449379370&set=a.360651605620266"
         title: "Introducing Labor's candidate for Sydenham, Uros Rasic"
         publisher: Facebook
         published: 2026-03-16
@@ -18,14 +17,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists RASIC, Uros for sydenham (assembly);
-        spreadsheet row 1003. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists RASIC, Uros for sydenham (assembly); spreadsheet row 1003.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -34,6 +32,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-16
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results
+        title: Sydenham election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists MOUSSI, Nathalie Liberal as the elected member for Sydenham
+        District; RASIC, Uros contested and was not elected.
   links:
     - url: https://www.viclabor.org.au/our-team/uros-rasic
       kind: party-profile

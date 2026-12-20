@@ -3,7 +3,7 @@ candidate:
   party: labor
   contest: richmond
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-08-23
@@ -13,23 +13,21 @@ candidate:
         title: "Sarah McKenzie: Labor Candidates"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Labor candidates page states "Candidate for
-        Richmond". Verified 23 August 2026. This replaces an earlier
-        announced-status entry whose citation did not resolve (see corrections);
-        the 6 March 2026 announcement is retained below only as a dated claim,
-        not as the supporting source.
+        Official Victorian Labor candidates page states "Candidate for Richmond". Verified 23 August
+        2026. This replaces an earlier announced-status entry whose citation did not resolve (see
+        corrections); the 6 March 2026 announcement is retained below only as a dated claim, not as
+        the supporting source.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists MCKENZIE, Sarah for richmond
-        (assembly); spreadsheet row 872. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists MCKENZIE, Sarah for richmond (assembly); spreadsheet row
+        872. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,17 +36,24 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results
+        title: Richmond election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists de VIETRI, Gabrielle The Greens as the elected member for
+        Richmond District; MCKENZIE, Sarah contested and was not elected.
   corrections:
     - date: 2026-08-23
-      was: "announced 2026-03-06, source.url
-        https://en.wikipedia.org/wiki/Harriet_Shing (publisher recorded as
-        Instagram)"
+      was: "announced 2026-03-06, source.url https://en.wikipedia.org/wiki/Harriet_Shing (publisher
+        recorded as Instagram)"
       now: "endorsed, sourced to https://www.viclabor.org.au/our-team/sarah-mckenzie"
       reason: >-
-        The citation named Instagram as publisher but linked to the Wikipedia
-        biography of an unrelated MP, so it did not evidence the candidacy. The
-        original post could not be located, so the record is now carried by the
-        official party page instead of an unresolvable citation.
+        The citation named Instagram as publisher but linked to the Wikipedia biography of an
+        unrelated MP, so it did not evidence the candidacy. The original post could not be located,
+        so the record is now carried by the official party page instead of an unresolvable citation.
       source:
         url: https://www.viclabor.org.au/our-team/sarah-mckenzie
         publisher: Victorian Labor

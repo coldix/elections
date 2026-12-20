@@ -3,7 +3,7 @@ candidate:
   party: greens
   contest: western-metropolitan
   chamber: council
-  status: nominated
+  status: defeated
   history:
     - status: nominated
       date: 2026-11-09
@@ -25,6 +25,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results
+        title: Western Metropolitan Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists the 5 elected members for Western Metropolitan Region; HEINS,
+        Ebony contested and was not elected. Legislative Council results were declared on 17
+        December 2026.
   links:
     - url: https://www.vec.vic.gov.au/voting/2026-state-election/find-candidates
       kind: commission

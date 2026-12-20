@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: nepean
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-07-27
@@ -13,26 +13,24 @@ candidate:
         title: Candidates (archived 27 Nov 2026)
         accessed: 2026-07-27
       note: >-
-        Party's own site currently lists Hercus as the One Nation candidate for
-        Nepean. He previously contested the 2 May 2026 Nepean by-election as the One
-        Nation candidate and was defeated (Liberal's Anthony Marsh won on
-        preferences). This entry reflects his current live listing for the seat, not a
-        separately dated Nov 2026 re-endorsement announcement — the party page carries
-        no publish date. Re-verify closer to nominations (13 Nov 2026). The original
-        page (vic.onenation.org.au/candidates) returns 404 after the 28 November 2026
+        Party's own site currently lists Hercus as the One Nation candidate for Nepean. He
+        previously contested the 2 May 2026 Nepean by-election as the One Nation candidate and was
+        defeated (Liberal's Anthony Marsh won on preferences). This entry reflects his current live
+        listing for the seat, not a separately dated Nov 2026 re-endorsement announcement — the
+        party page carries no publish date. Re-verify closer to nominations (13 Nov 2026). The
+        original page (vic.onenation.org.au/candidates) returns 404 after the 28 November 2026
         election; linked to the Wayback Machine copy of 27 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists HERCUS, Darren for nepean (assembly);
-        spreadsheet row 723. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists HERCUS, Darren for nepean (assembly); spreadsheet row 723.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,6 +39,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results
+        title: Nepean election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists MARSH, Anthony Liberal as the elected member for Nepean
+        District; HERCUS, Darren contested and was not elected.
   links:
     - url: https://web.archive.org/web/20260902061956/https://vic.onenation.org.au/darren-hercus
       kind: candidate-profile

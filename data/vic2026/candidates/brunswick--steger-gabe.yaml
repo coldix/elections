@@ -3,13 +3,12 @@ candidate:
   party: labor
   contest: brunswick
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: announced
       date: 2026-04-13
       source:
-        url: "https://brunswickvoice.com.au/labor-opts-for-fresh-face-in-battle-for-bru\
-          nswick/"
+        url: "https://brunswickvoice.com.au/labor-opts-for-fresh-face-in-battle-for-brunswick/"
         title: Labor opts for fresh face in battle for Brunswick
         publisher: Brunswick Voice
         published: 2026-04-13
@@ -22,22 +21,20 @@ candidate:
         publisher: Victorian Labor
         accessed: 2026-10-26
       note: >-
-        Victorian Labor's Our Team page lists Gabe Steger under Candidates as
-        "Candidate for Brunswick". Page carries no publication date; status
-        dated to when verified on the party site. The earlier profile URL
-        (our-team/gabriel-steger) now redirects to this page.
+        Victorian Labor's Our Team page lists Gabe Steger under Candidates as "Candidate for
+        Brunswick". Page carries no publication date; status dated to when verified on the party
+        site. The earlier profile URL (our-team/gabriel-steger) now redirects to this page.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists STEGER, Gabe for brunswick (assembly);
-        spreadsheet row 169. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists STEGER, Gabe for brunswick (assembly); spreadsheet row 169.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,6 +43,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results
+        title: Brunswick election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists PULFORD, Adam The Greens as the elected member for Brunswick
+        District; STEGER, Gabe contested and was not elected.
   links:
     - url: https://www.viclabor.org.au/our-team/gabe-steger
       kind: party-profile
@@ -53,12 +59,12 @@ candidate:
     - date: 2026-11-11
       was: Gabriel Steger, brunswick (assembly)
       now: Gabe Steger, brunswick (assembly)
-      reason: Reconcile ballot name with the unique VEC entry for the same party and
-        electorate. Existing endorsement sources are retained.
+      reason: Reconcile ballot name with the unique VEC entry for the same party and electorate. Existing
+        endorsement sources are retained.
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11

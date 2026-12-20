@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: preston
   chamber: assembly
-  status: disendorsed
+  status: defeated
   history:
     - status: endorsed
       date: 2026-10-12
@@ -13,20 +13,20 @@ candidate:
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-12
       note: >-
-        Party candidates page lists Franco Guardiani as One Nation's candidate for
-        Preston. The original page (vic.onenation.org.au/candidates) returns 404 after
-        the 28 November 2026 election; linked to the Wayback Machine copy of 27
-        November 2026.
+        Party candidates page lists Franco Guardiani as One Nation's candidate for Preston. The
+        original page (vic.onenation.org.au/candidates) returns 404 after the 28 November 2026
+        election; linked to the Wayback Machine copy of 27 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
         url: "https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls"
-        title: "Candidate Contact Persons' Details Summary Report — State Election 2026 (as at 9 Nov 2026 7:58 pm)"
+        title: "Candidate Contact Persons' Details Summary Report — State Election 2026 (as at 9 Nov 2026
+          7:58 pm)"
         publisher: Victorian Electoral Commission
         accessed: 2026-11-11
       note: >-
-        VEC final nominations spreadsheet lists Franco Guardiani as a
-        candidate for Preston District for One Nation Victoria.
+        VEC final nominations spreadsheet lists Franco Guardiani as a candidate for Preston District
+        for One Nation Victoria.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,9 +44,17 @@ candidate:
         published: 2026-11-10
         accessed: 2026-11-11
       note: >-
-        One Nation Victoria leader Warren Pickering said Guardiani was no
-        longer part of the party after social media posts about Hitler and
-        the Holocaust circulated.
+        One Nation Victoria leader Warren Pickering said Guardiani was no longer part of the party
+        after social media posts about Hitler and the Holocaust circulated.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results
+        title: Preston election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists SANGARYA, Loki The Greens as the elected member for Preston
+        District; GUARDIANI, Franco contested and was not elected.
   links:
     - url: https://web.archive.org/web/20261127104917/https://vic.onenation.org.au/candidates
       kind: party

@@ -3,34 +3,31 @@ candidate:
   party: liberal
   contest: evelyn
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Automotive industry"
   background: "16 years in automotive industry before parliament; MLA for Evelyn"
   history:
     - status: announced
       date: 2026-07-09
       note: >-
-        Sitting Liberal MLA. Jess Wilson Fresh Start Tour video names Vallence
-        on her team in Evelyn.
+        Sitting Liberal MLA. Jess Wilson Fresh Start Tour video names Vallence on her team in Evelyn.
       source:
         url: https://www.instagram.com/reel/DaYq7stDUrY/
         publisher: Instagram (Jess Wilson MP)
-        title: "Evelyn locals know Victoria needs a fresh start, and with Bridget
-          Vallence on my team…"
+        title: "Evelyn locals know Victoria needs a fresh start, and with Bridget Vallence on my team…"
         published: 2026-07-09
         accessed: 2026-07-30
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists VALLENCE, Bridget for evelyn
-        (assembly); spreadsheet row 332. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists VALLENCE, Bridget for evelyn (assembly); spreadsheet row
+        332. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -39,6 +36,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results
+        title: Evelyn election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists VALLENCE, Bridget Liberal as the elected member for Evelyn
+        District. VEC declaration schedule lists the Evelyn declaration as completed on 3 pm,
+        Tuesday 15 December.
   links:
     - url: https://www.bridgetvallence.com.au
       kind: campaign-site

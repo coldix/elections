@@ -1,0 +1,18 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Alexander Smallwood
+  party: libertarian
+  contest: sydney
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://www.lpnsw.org.au/state_candidates
+        publisher: Libertarian Party NSW
+        title: Candidates - Libertarian Party NSW
+        accessed: 2026-12-21
+      note: Listed for Sydney in the Libertarian Party NSW candidate directory for the 2027 state
+        election (accessed 21 Dec 2026). No announcement date given, so the access date is
+        used.

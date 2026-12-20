@@ -3,7 +3,7 @@ candidate:
   party: family-first
   contest: eureka
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: nominated
       date: 2026-11-09
@@ -24,6 +24,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results
+        title: Eureka election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists BALLINGER, Paul One Nation Victoria as the elected member for
+        Eureka District; HARKNESS, Ian Maxwell contested and was not elected.
   links:
     - url: https://www.vec.vic.gov.au/voting/2026-state-election/find-candidates
       kind: commission

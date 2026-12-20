@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Karen van Lonkhuyzen
+  party: greens
+  contest: port-stephens
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://greens.org.au/nsw/person/karen-van-lonkhuyzen
+        publisher: The Greens NSW
+        title: Karen van Lonkhuyzen, Candidate for Port Stephens
+        accessed: 2026-12-21
+      note: Greens NSW person page titled "Candidate for Port Stephens"; also listed on the Greens
+        NSW state candidates page (greens.org.au/nsw/candidates/state). No announcement date
+        given, so the access date is used.
+  links:
+    - url: https://greens.org.au/nsw/person/karen-van-lonkhuyzen

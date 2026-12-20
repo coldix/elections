@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: glen-waverley
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Television producer"
   background: "More than 35 years in media and business; NDIS community advocate."
   history:
@@ -15,23 +15,21 @@ candidate:
         publisher: Pauline Hanson's One Nation Victoria
         accessed: 2026-10-05
       note: >-
-        Party candidate page lists Brad as One Nation's candidate for Glen Waverley.
-        Page carries no publication date; status dated to when verified on the party
-        site. The original page (vic.onenation.org.au/brad-cox) returns 404 after the
-        28 November 2026 election; linked to the Wayback Machine copy of 23 October
-        2026.
+        Party candidate page lists Brad as One Nation's candidate for Glen Waverley. Page carries no
+        publication date; status dated to when verified on the party site. The original page
+        (vic.onenation.org.au/brad-cox) returns 404 after the 28 November 2026 election; linked to
+        the Wayback Machine copy of 23 October 2026.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists COX, Brad for glen-waverley (assembly);
-        spreadsheet row 411. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists COX, Brad for glen-waverley (assembly); spreadsheet row
+        411. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -40,6 +38,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results
+        title: Glen Waverley election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists SUN, Jacky Liberal as the elected member for Glen Waverley
+        District; COX, Brad contested and was not elected.
   links:
     - url: https://web.archive.org/web/20261023040227/https://vic.onenation.org.au/brad-cox
       kind: party-profile

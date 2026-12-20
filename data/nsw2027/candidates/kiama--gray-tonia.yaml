@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Tonia Gray
+  party: greens
+  contest: kiama
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://greens.org.au/nsw/person/tonia-gray
+        publisher: The Greens NSW
+        title: Tonia Gray, Candidate for Kiama
+        accessed: 2026-12-21
+      note: Greens NSW person page titled "Candidate for Kiama"; also listed on the Greens NSW state
+        candidates page (greens.org.au/nsw/candidates/state). No announcement date given, so
+        the access date is used.
+  links:
+    - url: https://greens.org.au/nsw/person/tonia-gray

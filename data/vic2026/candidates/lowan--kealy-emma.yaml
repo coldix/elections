@@ -3,35 +3,33 @@ candidate:
   party: nationals
   contest: lowan
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Member of Parliament"
   background: "MLA for Lowan; Deputy Leader of The Nationals (Victoria)"
   history:
     - status: announced
       date: 2026-07-27
       note: >-
-        Sitting Nationals MLA (deputy leader). Official Liberal MLC Facebook
-        post for the Fresh Start Tour lists "Emma Kealy for Lowan" among the
-        Coalition candidate team for the 28 November election.
+        Sitting Nationals MLA (deputy leader). Official Liberal MLC Facebook post for the Fresh
+        Start Tour lists "Emma Kealy for Lowan" among the Coalition candidate team for the 28
+        November election.
       source:
         url: https://www.facebook.com/BevMcArthurMP/posts/the-fresh-start-tour-has-come-to-an-end-but-the-real-work-is-only-just-beginning/1630601579064974/
         publisher: Facebook (Bev McArthur MP)
-        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl. Emma
-          Kealy for Lowan)
+        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl. Emma Kealy for Lowan)
         published: 2026-07-27
         accessed: 2026-07-30
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists KEALY, Emma for lowan (assembly);
-        spreadsheet row 533. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists KEALY, Emma for lowan (assembly); spreadsheet row 533. Only
+        candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -40,6 +38,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-14
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results
+        title: Lowan election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists KEALY, Emma The Nationals as the elected member for Lowan
+        District. VEC declaration schedule lists the Lowan declaration as completed on 4 pm, Monday
+        14 December.
   links:
     - url: https://www.parliament.vic.gov.au/members/emma-kealy/
       kind: parliament

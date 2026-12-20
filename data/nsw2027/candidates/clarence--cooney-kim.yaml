@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Kim Cooney
+  party: animal-justice
+  contest: clarence
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://nsw.animaljusticeparty.org/kim_cooney
+        publisher: Animal Justice Party NSW
+        title: Kim Cooney - Animal Justice Party NSW
+        accessed: 2026-12-21
+      note: Animal Justice Party NSW candidate page lists Kim Cooney as the 2027 state candidate for
+        Clarence. No announcement date given, so the access date is used.
+  links:
+    - url: https://nsw.animaljusticeparty.org/kim_cooney

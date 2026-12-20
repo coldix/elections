@@ -3,7 +3,7 @@ candidate:
   party: labor
   contest: evelyn
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-08-31
@@ -13,8 +13,7 @@ candidate:
         publisher: Victorian Labor
         accessed: 2026-09-07
       note: >-
-        Victorian Labor candidate page lists Analise Sherlock as Candidate for
-        Evelyn.
+        Victorian Labor candidate page lists Analise Sherlock as Candidate for Evelyn.
     - status: endorsed
       date: 2026-08-31
       source:
@@ -24,20 +23,19 @@ candidate:
         published: 2026-08-31
         accessed: 2026-09-07
       note: >-
-        Local news: Victorian Labor announced Sherlock for Evelyn; notes prior
-        candidate Indah Johannes withdrew due to a personal health battle.
+        Local news: Victorian Labor announced Sherlock for Evelyn; notes prior candidate Indah
+        Johannes withdrew due to a personal health battle.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists SHERLOCK, Analise for evelyn
-        (assembly); spreadsheet row 329. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists SHERLOCK, Analise for evelyn (assembly); spreadsheet row
+        329. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,6 +44,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results
+        title: Evelyn election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists VALLENCE, Bridget Liberal as the elected member for Evelyn
+        District; SHERLOCK, Analise contested and was not elected.
   links:
     - url: https://www.viclabor.org.au/our-team/analise-sherlock
       kind: party-profile

@@ -3,35 +3,32 @@ candidate:
   party: liberal
   contest: hawthorn
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Lawyer"
-  background: "Former legal and corporate practice; MLA for Hawthorn; former
-    Liberal leader"
+  background: "Former legal and corporate practice; MLA for Hawthorn; former Liberal leader"
   history:
     - status: announced
       date: 2026-07-16
       note: >-
-        Sitting Liberal MLA. Jess Wilson Fresh Start Tour video names Pesutto on
-        her team in Hawthorn.
+        Sitting Liberal MLA. Jess Wilson Fresh Start Tour video names Pesutto on her team in
+        Hawthorn.
       source:
         url: https://www.instagram.com/reel/DaakG0bj_s1/
         publisher: Instagram (Jess Wilson MP)
-        title: "Hawthorn locals know Victoria needs a fresh start, and with John Pesutto
-          on my team…"
+        title: "Hawthorn locals know Victoria needs a fresh start, and with John Pesutto on my team…"
         published: 2026-07-16
         accessed: 2026-07-30
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists PESUTTO, John for hawthorn (assembly);
-        spreadsheet row 450. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists PESUTTO, John for hawthorn (assembly); spreadsheet row 450.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -40,6 +37,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-14
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results
+        title: Hawthorn election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists PESUTTO, John Liberal as the elected member for Hawthorn
+        District. VEC declaration schedule lists the Hawthorn declaration as completed on 4 pm,
+        Monday 14 December.
   links:
     - url: https://johnpesutto.com.au
       kind: campaign-site

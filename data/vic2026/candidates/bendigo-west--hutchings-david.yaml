@@ -3,7 +3,7 @@ candidate:
   party: nationals
   contest: bendigo-west
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Accountant; CFA volunteer"
   history:
     - status: endorsed
@@ -14,20 +14,19 @@ candidate:
         publisher: The Nationals Victoria
         accessed: 2026-09-07
       note: >-
-        Nationals Victoria candidate page lists David Hutchings as the candidate
-        for Bendigo West; also listed on the party Our Team page.
+        Nationals Victoria candidate page lists David Hutchings as the candidate for Bendigo West;
+        also listed on the party Our Team page.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists HUTCHINGS, David for bendigo-west
-        (assembly); spreadsheet row 93. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists HUTCHINGS, David for bendigo-west (assembly); spreadsheet
+        row 93. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -36,6 +35,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results
+        title: Bendigo West election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists HUTCHINGS, David The Nationals as the elected member for
+        Bendigo West District. VEC declaration schedule lists the Bendigo West declaration as
+        completed on 11 am, Tuesday 15 December.
   links:
     - url: https://vic.nationals.org.au/candidates-david-hutchings/
       kind: party-profile

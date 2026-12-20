@@ -3,7 +3,7 @@ candidate:
   party: liberal
   contest: point-cook
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Migration agent; small business owner"
   history:
     - status: endorsed
@@ -15,20 +15,19 @@ candidate:
         published: 2026-08-22
         accessed: 2026-09-07
       note: >-
-        Local outlet reports the Liberals selected Raja Reddy as Point Cook
-        candidate, completing the party’s Wyndham lower-house line-up.
+        Local outlet reports the Liberals selected Raja Reddy as Point Cook candidate, completing
+        the party’s Wyndham lower-house line-up.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists REDDY, Raja for point-cook (assembly);
-        spreadsheet row 820. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists REDDY, Raja for point-cook (assembly); spreadsheet row 820.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -37,3 +36,13 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results
+        title: Point Cook election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists REDDY, Raja Liberal as the elected member for Point Cook
+        District. VEC declaration schedule lists the Point Cook declaration as completed on 3:30 pm,
+        Tuesday 15 December.

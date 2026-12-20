@@ -3,10 +3,9 @@ candidate:
   party: greens
   contest: kalkallo
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Engineer; technology advisor; family violence advocate"
-  background: "Local mum, engineer, technology advisor, family violence advocate
-    and union member."
+  background: "Local mum, engineer, technology advisor, family violence advocate and union member."
   history:
     - status: endorsed
       date: 2026-09-14
@@ -16,20 +15,19 @@ candidate:
         publisher: Victorian Greens
         accessed: 2026-09-14
       note: >-
-        Victorian Greens person page lists Payal as Candidate for Kalkallo. Also
-        listed on the party candidates index.
+        Victorian Greens person page lists Payal as Candidate for Kalkallo. Also listed on the party
+        candidates index.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists TIWARI, Payal for kalkallo (assembly);
-        spreadsheet row 472. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists TIWARI, Payal for kalkallo (assembly); spreadsheet row 472.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,6 +36,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results
+        title: Kalkallo election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists DADISHO, Eddie Liberal as the elected member for Kalkallo
+        District; TIWARI, Payal contested and was not elected.
   links:
     - url: https://greens.org.au/vic/person/payal-tiwari
       kind: party-profile

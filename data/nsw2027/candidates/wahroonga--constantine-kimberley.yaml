@@ -1,0 +1,20 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Kimberley Constantine
+  party: animal-justice
+  contest: wahroonga
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://nsw.animaljusticeparty.org/kimberley_constantine
+        publisher: Animal Justice Party NSW
+        title: Kimberley Constantine - Animal Justice Party NSW
+        accessed: 2026-12-21
+      note: Animal Justice Party NSW candidate page names Kimberley Constantine as the candidate for
+        Wahroonga at the 2027 NSW state election. No announcement date given, so the access
+        date is used.
+  links:
+    - url: https://nsw.animaljusticeparty.org/kimberley_constantine

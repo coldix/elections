@@ -1,0 +1,19 @@
+# NSW 2027 candidacy record. Same schema as data/vic2026/candidates.
+candidate:
+  name: Sarah Qian
+  party: animal-justice
+  contest: cabramatta
+  chamber: assembly
+  status: endorsed
+  history:
+    - status: endorsed
+      date: 2026-12-21
+      source:
+        url: https://nsw.animaljusticeparty.org/sarah_qian
+        publisher: Animal Justice Party NSW
+        title: Sarah Qian - Animal Justice Party NSW
+        accessed: 2026-12-21
+      note: Animal Justice Party NSW candidate page names Sarah Qian as the candidate for Cabramatta
+        at the 2027 NSW state election. No announcement date given, so the access date is used.
+  links:
+    - url: https://nsw.animaljusticeparty.org/sarah_qian

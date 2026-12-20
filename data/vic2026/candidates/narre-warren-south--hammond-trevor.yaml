@@ -3,33 +3,33 @@ candidate:
   party: one-nation
   contest: narre-warren-south
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-08-19
       source:
         url: https://www.news24.com.au/politics/australian-politics/former-essendon-premiership-player-john-barnes-tops-latest-list-of-one-nations-victorian-election-candidates/news-story/d046fce8f931f1e91b896e145ca398ab
         publisher: News24
-        title: Former Essendon premiership player John Barnes tops latest list of One
-          Nation's Victorian election candidates
+        title: Former Essendon premiership player John Barnes tops latest list of One Nation's Victorian
+          election candidates
         published: 2026-08-19
         accessed: 2026-08-19
       note: >-
-        News24 (Patrick Hannaford, 19 August 2026) reports ten new One Nation
-        lower-house candidates. Wikipedia’s candidates table cites that article
-        for Hammond in Narre Warren South. Party page not yet verified.
+        News24 (Patrick Hannaford, 19 August 2026) reports ten new One Nation lower-house
+        candidates. Wikipedia’s candidates table cites that article for Hammond in Narre Warren
+        South. Party page not yet verified.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists HAMMOND, Trevor for narre-warren-south
-        (assembly); spreadsheet row 710. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists HAMMOND, Trevor for narre-warren-south (assembly);
+        spreadsheet row 710. Only candidate name, electorate and party were extracted, not contact
+        details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,6 +38,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results
+        title: Narre Warren South election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists PETERSON, Norliah Liberal as the elected member for Narre
+        Warren South District; HAMMOND, Trevor contested and was not elected.
   links:
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

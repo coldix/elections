@@ -3,7 +3,7 @@ candidate:
   party: legalise-cannabis
   contest: carrum
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Energy industry and public policy (self-stated)"
   background: "Four decades in the energy industry and public policy (party profile)."
   history:
@@ -11,28 +11,26 @@ candidate:
       date: 2026-11-07
       source:
         url: "https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls"
-        title: "Candidate Contact Persons' Details Summary Report — State Election 2026
-          (as at 7 Nov 2026 3:01 pm)"
+        title: "Candidate Contact Persons' Details Summary Report — State Election 2026 (as at 7 Nov 2026
+          3:01 pm)"
         publisher: Victorian Electoral Commission
         accessed: 2026-11-08
       note: >-
-        VEC interim nominations spreadsheet lists Harley Mackenzie as a
-        nominated candidate for Carrum District for Legalise Cannabis Victoria.
-        Also listed on the party's Our Candidates page and individual profile
-        (https://www.lcvicparty.org.au/harley_mackenzie_candidate_for_carrum,
-        accessed 2026-11-08).
+        VEC interim nominations spreadsheet lists Harley Mackenzie as a nominated candidate for
+        Carrum District for Legalise Cannabis Victoria. Also listed on the party's Our Candidates
+        page and individual profile
+        (https://www.lcvicparty.org.au/harley_mackenzie_candidate_for_carrum, accessed 2026-11-08).
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: Final VEC nominations report reconfirms MACKENZIE, Harley for carrum
-        (assembly); spreadsheet row 203. The earlier interim nomination evidence
-        is retained.
+      note: Final VEC nominations report reconfirms MACKENZIE, Harley for carrum (assembly); spreadsheet
+        row 203. The earlier interim nomination evidence is retained.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,6 +39,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results
+        title: Carrum election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists SHELLEY, Jeff Liberal as the elected member for Carrum
+        District; MACKENZIE, Harley contested and was not elected.
   links:
     - url: https://www.lcvicparty.org.au/harley_mackenzie_candidate_for_carrum
       kind: party-profile

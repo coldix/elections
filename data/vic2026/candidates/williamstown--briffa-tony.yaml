@@ -3,7 +3,7 @@ candidate:
   party: independent
   contest: williamstown
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "Former Hobsons Bay councillor and mayor"
   background: "Former Hobsons Bay mayor; Honorary Fellow of Victoria University."
   history:
@@ -11,25 +11,23 @@ candidate:
       date: 2026-08-31
       source:
         url: https://briffaindependent.com.au/
-        title: "Tony Briffa, Independent for Williamstown District - Putting our
-          community first"
+        title: "Tony Briffa, Independent for Williamstown District - Putting our community first"
         publisher: Tony Briffa Independent
         accessed: 2026-08-31
       note: >-
-        Campaign site states Briffa is the community independent candidate for
-        the State Electorate of Williamstown. Tip via GitHub issue #33.
+        Campaign site states Briffa is the community independent candidate for the State Electorate
+        of Williamstown. Tip via GitHub issue #33.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists BRIFFA, Tony for williamstown
-        (assembly); spreadsheet row 1078. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists BRIFFA, Tony for williamstown (assembly); spreadsheet row
+        1078. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,6 +36,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results
+        title: Williamstown election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists HOCKING, Ben The Greens as the elected member for Williamstown
+        District; BRIFFA, Tony contested and was not elected.
   links:
     - url: https://briffaindependent.com.au/
       kind: campaign

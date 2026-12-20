@@ -3,10 +3,10 @@ candidate:
   party: one-nation
   contest: st-albans
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: Construction professional
-  background: Born and raised in Western Victoria; lived in Melbourne’s western
-    suburbs since 2019, including St Albans since 2023.
+  background: Born and raised in Western Victoria; lived in Melbourne’s western suburbs since 2019,
+    including St Albans since 2023.
   history:
     - status: endorsed
       date: 2026-09-16
@@ -17,22 +17,20 @@ candidate:
         published: 2026-09-16
         accessed: 2026-09-19
       note: >-
-        Party candidate page lists John as One Nation's candidate for St Albans. The
-        original page (vic.onenation.org.au/john-cowell) returns 404 after the 28
-        November 2026 election; linked to the Wayback Machine copy of 16 September
-        2026.
+        Party candidate page lists John as One Nation's candidate for St Albans. The original page
+        (vic.onenation.org.au/john-cowell) returns 404 after the 28 November 2026 election; linked
+        to the Wayback Machine copy of 16 September 2026.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists COWELL, John for st-albans (assembly);
-        spreadsheet row 973. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists COWELL, John for st-albans (assembly); spreadsheet row 973.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -41,6 +39,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-14
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results
+        title: St Albans election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists SULEYMAN, Natalie Australian Labor Party as the elected member
+        for St Albans District; COWELL, John contested and was not elected.
   links:
     - url: https://web.archive.org/web/20260916042534/https://vic.onenation.org.au/john-cowell
       kind: party-profile

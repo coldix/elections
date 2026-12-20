@@ -3,13 +3,12 @@ candidate:
   party: socialist-alliance
   contest: pascoe-vale
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: announced
       date: 2026-02-13
       source:
-        url: "https://www.facebook.com/photo/?fbid=1357591489733430&set=pb.100064477760\
-          752.-2207520000"
+        url: "https://www.facebook.com/photo/?fbid=1357591489733430&set=pb.100064477760752.-2207520000"
         title: Jacob Andrewartha for Pascoe Vale
         publisher: Facebook
         accessed: 2026-02-13
@@ -17,14 +16,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists ANDREWARTHA, Jacob for pascoe-vale
-        (assembly); spreadsheet row 805. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists ANDREWARTHA, Jacob for pascoe-vale (assembly); spreadsheet
+        row 805. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -33,3 +31,12 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results
+        title: Pascoe Vale election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists PANOPOULOS, Angelica The Greens as the elected member for
+        Pascoe Vale District; ANDREWARTHA, Jacob contested and was not elected.

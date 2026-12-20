@@ -3,7 +3,7 @@ candidate:
   party: liberal
   contest: northern-victoria
   chamber: council
-  status: nominated
+  status: elected
   history:
     - status: endorsed
       date: 2026-03-14
@@ -13,10 +13,9 @@ candidate:
         title: Candidates of the 2026 Victorian state election
         accessed: 2026-07-31
       note: >-
-        Listed as Liberal Legislative Council candidate for Northern Victoria
-        (ticket following Wendy Lovell’s departure). March 2026 Liberal
-        convention coverage reported endorsement; the party site blocked
-        automated fetch on 2026-07-31. Superseded as evidence by the party page
+        Listed as Liberal Legislative Council candidate for Northern Victoria (ticket following
+        Wendy Lovell’s departure). March 2026 Liberal convention coverage reported endorsement; the
+        party site blocked automated fetch on 2026-07-31. Superseded as evidence by the party page
         below.
     - status: endorsed
       date: 2026-08-23
@@ -26,22 +25,20 @@ candidate:
         title: "Steve Brooks - Liberal for Northern Victoria Region"
         accessed: 2026-08-23
       note: >-
-        Official Liberal Victoria team page, confirmed 23 August 2026 by
-        rendering the page in a browser — the site is client-rendered, which is
-        why the earlier automated fetch failed rather than the page being
-        absent.
+        Official Liberal Victoria team page, confirmed 23 August 2026 by rendering the page in a
+        browser — the site is client-rendered, which is why the earlier automated fetch failed
+        rather than the page being absent.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists BROOKS, Steve for northern-victoria
-        (council); spreadsheet row 1243. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists BROOKS, Steve for northern-victoria (council); spreadsheet
+        row 1243. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -50,6 +47,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results
+        title: Northern Victoria Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists BROOKS, Steve Liberal as 1st elected for Northern Victoria
+        Region. Legislative Council results were declared on 17 December 2026.
   links:
     - url: https://vic.liberal.org.au/team/steve-brooks
       kind: party-profile

@@ -3,13 +3,12 @@ candidate:
   party: labor
   contest: bass
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: announced
       date: 2025-11-05
       source:
-        url: "https://www.sgst.com.au/news/labor-names-chris-buckingham-as-its-candidat\
-          e-for-bass"
+        url: "https://www.sgst.com.au/news/labor-names-chris-buckingham-as-its-candidate-for-bass"
         title: Labor names Chris Buckingham as its candidate for Bass
         publisher: South Gippsland Times
         published: 2025-11-05
@@ -18,14 +17,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists BUCKINGHAM, Chris for bass (assembly);
-        spreadsheet row 37. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists BUCKINGHAM, Chris for bass (assembly); spreadsheet row 37.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -34,6 +32,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results
+        title: Bass election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists HALSTEAD, Rochelle Liberal as the elected member for Bass
+        District; BUCKINGHAM, Chris contested and was not elected.
   links:
     - url: https://www.viclabor.org.au/our-team/chris-buckingham
       kind: party-profile

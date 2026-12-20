@@ -3,7 +3,7 @@ candidate:
   party: victorian-socialists
   contest: tarneit
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-07-13
@@ -16,14 +16,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists VAN KEULEN, Leah for tarneit
-        (assembly); spreadsheet row 1014. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists VAN KEULEN, Leah for tarneit (assembly); spreadsheet row
+        1014. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -32,13 +31,21 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results
+        title: Tarneit election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists UPPARLAPALLE, Venkat Ram Liberal as the elected member for
+        Tarneit District; KEULEN, Leah Van contested and was not elected.
   corrections:
     - date: 2026-10-26
       was: "name Leah Van Koulen"
       now: "name Leah Van Keulen"
       reason: >-
-        Name was misspelt. The Victorian Socialists candidate page spells it
-        "Leah Van Keulen".
+        Name was misspelt. The Victorian Socialists candidate page spells it "Leah Van Keulen".
       source:
         url: https://www.victoriansocialists.org.au/candidates/leah-van-keulen
         publisher: Victorian Socialists

@@ -3,10 +3,9 @@ candidate:
   party: one-nation
   contest: pakenham
   chamber: assembly
-  status: nominated
+  status: defeated
   occupation: "One Nation Victorian leader and state president"
-  background: "Former bricklayer, Australian Army combat engineer and
-    coal-industry worker."
+  background: "Former bricklayer, Australian Army combat engineer and coal-industry worker."
   history:
     - status: endorsed
       date: 2026-08-03
@@ -17,20 +16,19 @@ candidate:
         published: 2026-08-03
         accessed: 2026-08-03
       note: >-
-        One Nation announced Pickering as its Victorian leader and Legislative
-        Assembly candidate for Pakenham at the party's state campaign launch.
+        One Nation announced Pickering as its Victorian leader and Legislative Assembly candidate
+        for Pakenham at the party's state campaign launch.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists PICKERING, Warren for pakenham
-        (assembly); spreadsheet row 793. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists PICKERING, Warren for pakenham (assembly); spreadsheet row
+        793. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -39,6 +37,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results
+        title: Pakenham election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists DYSON, Radmila Liberal as the elected member for Pakenham
+        District; PICKERING, Warren contested and was not elected.
   links:
     - url: https://web.archive.org/web/20261001040517/https://vic.onenation.org.au/warren-pickering
       kind: candidate-profile

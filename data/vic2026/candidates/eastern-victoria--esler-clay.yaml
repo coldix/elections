@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: eastern-victoria
   chamber: council
-  status: nominated
+  status: elected
   history:
     - status: endorsed
       date: 2026-10-26
@@ -15,25 +15,23 @@ candidate:
         publisher: "Pauline Hanson's One Nation Victoria"
         accessed: 2026-10-26
       note: >-
-        One Nation Victoria's candidates index names Clay Esler as the party's
-        lead candidate for Eastern Victoria Region, and his profile page
-        describes him as a One Nation candidate for the Legislative Council. The
-        profile page title misspells the surname as "Ester"; the candidates
-        index and his party email address use "Esler". Page carries no
-        publication date; status dated to when verified on the party site. He
-        stood as an independent in Gippsland South in 2022.
+        One Nation Victoria's candidates index names Clay Esler as the party's lead candidate for
+        Eastern Victoria Region, and his profile page describes him as a One Nation candidate for
+        the Legislative Council. The profile page title misspells the surname as "Ester"; the
+        candidates index and his party email address use "Esler". Page carries no publication date;
+        status dated to when verified on the party site. He stood as an independent in Gippsland
+        South in 2022.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists ESLER, Clay for eastern-victoria
-        (council); spreadsheet row 1098. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists ESLER, Clay for eastern-victoria (council); spreadsheet row
+        1098. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -42,6 +40,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results
+        title: Eastern Victoria Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists ESLER, Clay One Nation Victoria as 2nd elected for Eastern
+        Victoria Region. Legislative Council results were declared on 17 December 2026.
   links:
     - url: https://vic.onenation.org.au/clay-esler
       kind: party-profile

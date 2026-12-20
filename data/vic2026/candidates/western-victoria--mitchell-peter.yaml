@@ -3,7 +3,7 @@ candidate:
   party: legalise-cannabis
   contest: western-victoria
   chamber: council
-  status: nominated
+  status: defeated
   history:
     - status: endorsed
       date: 2026-10-07
@@ -13,22 +13,20 @@ candidate:
         title: "Peter Mitchell - Candidate for Western Victoria"
         accessed: 2026-10-07
       note: >-
-        Listed as Legalise Cannabis Victoria's candidate for the Western
-        Victoria Region on the party's official Our Candidates page
-        (https://www.lcvicparty.org.au/ourcandidates, accessed 2026-10-07). Page
-        does not show a separate endorsement publish date.
+        Listed as Legalise Cannabis Victoria's candidate for the Western Victoria Region on the
+        party's official Our Candidates page (https://www.lcvicparty.org.au/ourcandidates, accessed
+        2026-10-07). Page does not show a separate endorsement publish date.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists MITCHELL, Peter for western-victoria
-        (council); spreadsheet row 1395. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists MITCHELL, Peter for western-victoria (council); spreadsheet
+        row 1395. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -37,6 +35,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results
+        title: Western Victoria Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists the 5 elected members for Western Victoria Region; MITCHELL,
+        Peter contested and was not elected. Legislative Council results were declared on 17
+        December 2026.
   links:
     - url: https://www.lcvicparty.org.au/peter_mitchell_candidate_for_western_victoria
       kind: party-profile

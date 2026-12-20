@@ -3,14 +3,13 @@ candidate:
   party: liberal
   contest: rowville
   chamber: assembly
-  status: nominated
+  status: elected
   history:
     - status: announced
       date: 2025-11-28
       source:
-        url: "https://www.facebook.com/VicYoungLiberals/photos/lets-go-max-from-the-yls\
-          -to-candidacy-you-will-be-a-powerful-voice-for-young-vic/127517157797\
-          0438/"
+        url: "https://www.facebook.com/VicYoungLiberals/photos/lets-go-max-from-the-yls-to-candidacy-you-wi\
+          ll-be-a-powerful-voice-for-young-vic/1275171577970438/"
         title: "Lets go Max!"
         publisher: Facebook
         published: 2025-11-28
@@ -19,14 +18,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists WILLIAMS, Max for rowville (assembly);
-        spreadsheet row 912. Only candidate name, electorate and party were
-        extracted, not contact details.
+      note: VEC final nominations report lists WILLIAMS, Max for rowville (assembly); spreadsheet row 912.
+        Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -35,3 +33,13 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-14
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results
+        title: Rowville election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists WILLIAMS, Max Liberal as the elected member for Rowville
+        District. VEC declaration schedule lists the Rowville declaration as completed on 2 pm,
+        Monday 14 December.

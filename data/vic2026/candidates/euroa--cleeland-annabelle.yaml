@@ -3,16 +3,15 @@ candidate:
   party: nationals
   contest: euroa
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Journalist"
   background: "Former Fairfax Media agricultural journalist; MLA for Euroa"
   history:
     - status: announced
       date: 2026-05-31
       note: >-
-        Sitting Nationals MLA. Official campaign Facebook post seeks volunteers,
-        donors and support "ahead of November" with Nationals donate-to-euroa
-        link.
+        Sitting Nationals MLA. Official campaign Facebook post seeks volunteers, donors and support
+        "ahead of November" with Nationals donate-to-euroa link.
       source:
         url: https://www.facebook.com/Annabelle4Euroa/posts/it-truly-takes-a-village-there-are-so-many-people-who-make-this-job-possible-who/967778249389089/
         publisher: Facebook (Annabelle Cleeland MP / Annabelle4Euroa)
@@ -23,14 +22,13 @@ candidate:
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists CLEELAND, Annabelle for euroa
-        (assembly); spreadsheet row 318. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists CLEELAND, Annabelle for euroa (assembly); spreadsheet row
+        318. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -39,6 +37,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results
+        title: Euroa election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists CLEELAND, Annabelle The Nationals as the elected member for
+        Euroa District. VEC declaration schedule lists the Euroa declaration as completed on 2:45
+        pm, Tuesday 15 December.
   links:
     - url: https://www.annabellecleeland.com.au
       kind: campaign-site

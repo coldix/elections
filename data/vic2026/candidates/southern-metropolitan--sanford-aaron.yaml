@@ -3,7 +3,7 @@ candidate:
   party: one-nation
   contest: southern-metropolitan
   chamber: council
-  status: nominated
+  status: defeated
   occupation: "Criminal lawyer"
   history:
     - status: endorsed
@@ -15,21 +15,21 @@ candidate:
         published: 2026-08-03
         accessed: 2026-08-03
       note: >-
-        News report citing One Nation's statewide announcement and naming
-        Sanford as the party's lead Legislative Council candidate for the
-        Southern Metropolitan region at the November 2026 state election.
+        News report citing One Nation's statewide announcement and naming Sanford as the party's
+        lead Legislative Council candidate for the Southern Metropolitan region at the November 2026
+        state election.
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists SANFORD, Aaron for
-        southern-metropolitan (council); spreadsheet row 1310. Only candidate
-        name, electorate and party were extracted, not contact details.
+      note: VEC final nominations report lists SANFORD, Aaron for southern-metropolitan (council);
+        spreadsheet row 1310. Only candidate name, electorate and party were extracted, not contact
+        details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -38,3 +38,13 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-17
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results
+        title: Southern Metropolitan Region election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC region results page lists the 5 elected members for Southern Metropolitan Region; SANFORD,
+        Aaron contested and was not elected. Legislative Council results were declared on 17
+        December 2026.

@@ -3,19 +3,19 @@ candidate:
   party: one-nation
   contest: northcote
   chamber: assembly
-  status: nominated
+  status: defeated
   history:
     - status: nominated
       date: 2026-11-09
       source:
         url: "https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls"
-        title: "Candidate Contact Persons' Details Summary Report — State Election 2026 (as at 9 Nov 2026 7:58 pm)"
+        title: "Candidate Contact Persons' Details Summary Report — State Election 2026 (as at 9 Nov 2026
+          7:58 pm)"
         publisher: Victorian Electoral Commission
         accessed: 2026-11-11
       note: >-
-        VEC final nominations spreadsheet (after nominations closed at noon
-        on 9 November 2026) lists Christopher Bradbury as a candidate for Northcote District for
-        One Nation Victoria.
+        VEC final nominations spreadsheet (after nominations closed at noon on 9 November 2026)
+        lists Christopher Bradbury as a candidate for Northcote District for One Nation Victoria.
     - status: nominated
       date: 2026-11-09
       source:
@@ -24,6 +24,15 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: defeated
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results
+        title: Northcote election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists GOME, Campbell The Greens as the elected member for Northcote
+        District; BRADBURY, Christopher contested and was not elected.
   links:
     - url: https://www.vec.vic.gov.au/voting/2026-state-election/find-candidates
       kind: commission

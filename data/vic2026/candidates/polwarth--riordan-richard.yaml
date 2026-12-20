@@ -3,35 +3,32 @@ candidate:
   party: liberal
   contest: polwarth
   chamber: assembly
-  status: nominated
+  status: elected
   occupation: "Company director"
-  background: "Managing director of family retail business before parliament; MLA
-    for Polwarth"
+  background: "Managing director of family retail business before parliament; MLA for Polwarth"
   history:
     - status: announced
       date: 2026-07-27
       note: >-
-        Sitting Liberal MLA. Listed by name in Bev McArthur MP Fresh Start Tour
-        post of Coalition candidates for the 28 November election.
+        Sitting Liberal MLA. Listed by name in Bev McArthur MP Fresh Start Tour post of Coalition
+        candidates for the 28 November election.
       source:
         url: https://www.facebook.com/BevMcArthurMP/posts/the-fresh-start-tour-has-come-to-an-end-but-the-real-work-is-only-just-beginning/1630601579064974/
         publisher: Facebook (Bev McArthur MP)
-        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl.
-          Richard Riordan)
+        title: Fresh Start Tour — Coalition candidates for Western Victoria (incl. Richard Riordan)
         published: 2026-07-27
         accessed: 2026-07-30
     - status: nominated
       date: 2026-11-09
       source:
         url: https://www.vec.vic.gov.au/-/media/f487c2abe7274ed4b5bb60daa2b001ad.xls
-        title: Candidate Contact Persons' Details Summary Report, State Election 2026
-          (as at 9 Nov 2026 7:58 pm AEDT)
+        title: Candidate Contact Persons' Details Summary Report, State Election 2026 (as at 9 Nov 2026 7:58
+          pm AEDT)
         publisher: Victorian Electoral Commission
         published: 2026-11-09
         accessed: 2026-11-11
-      note: VEC final nominations report lists RIORDAN, Richard for polwarth
-        (assembly); spreadsheet row 827. Only candidate name, electorate and
-        party were extracted, not contact details.
+      note: VEC final nominations report lists RIORDAN, Richard for polwarth (assembly); spreadsheet row
+        827. Only candidate name, electorate and party were extracted, not contact details.
     - status: nominated
       date: 2026-11-09
       source:
@@ -40,6 +37,16 @@ candidate:
         publisher: Victorian Electoral Commission
         accessed: 2026-11-14
       note: Official VEC nominations page for this electorate.
+    - status: elected
+      date: 2026-12-15
+      source:
+        url: https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results
+        title: Polwarth election results 2026
+        publisher: Victorian Electoral Commission
+        accessed: 2026-12-21
+      note: VEC district results page lists RIORDAN, Richard Liberal as the elected member for Polwarth
+        District. VEC declaration schedule lists the Polwarth declaration as completed on 10 am,
+        Tuesday 15 December.
   links:
     - url: https://richardriordan.com.au/
       kind: campaign-site
