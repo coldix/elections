@@ -1,0 +1,31 @@
+id: demosau-2026-12-mrp-capital-brief
+pollster: DemosAU
+commissioner: capital-brief
+commissioner_type: media
+fieldwork_start: 2026-10-13
+fieldwork_end: 2026-12-02
+sample_size: 7874
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "DemosAU federal MRP ('mega-poll') for Capital Brief, the fourth DemosAU MRP of 2026, published 18 Dec 2026. DemosAU: Labor 25, One Nation 26, Coalition 24, Greens 13, Others 12; 'based on 7,874 respondents from fieldwork between 13 October to 2 December 2026'. Seat ranges (Labor 47-70, Coalition 43-75, One Nation 10-37, Others 6-13, Greens 0-4) not encoded. Mode online per Wikipedia. Ledgered only: MRP with a seven-week fieldwork window, and docs/poll-methodology.md keeps MRP out of the v1 average."
+primaries:
+  alp: 25
+  lnp: 24
+  onp: 26
+  grn: 13
+  others: 12
+undecided_handling: not-stated
+eligible_for_average: false
+exclusion_reason: "MRP model pooled over 13 Oct - 2 Dec fieldwork; methodology keeps MRP out of the v1 average. Ledgered for transparency only."
+sources:
+  - url: https://demosau.com/news/latest-demosau-mega-poll-shows-labor-would-lose-government-if-election-held-today/
+    publisher: DemosAU
+    title: "Latest DemosAU mega-poll shows Labor would lose government if election held today"
+    published: 2026-12-18
+    accessed: 2026-12-21
+  - url: https://www.pollbludger.net/2026/12/18/redbridge-group-and-demosau-mrp-polls-open-thread/
+    publisher: The Poll Bludger
+    title: "RedBridge Group and DemosAU MRP polls (open thread)"
+    published: 2026-12-18
+    accessed: 2026-12-21

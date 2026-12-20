@@ -1,0 +1,31 @@
+id: roy-morgan-2026-12-14
+pollster: "Roy Morgan"
+commissioner: self
+commissioner_type: self
+fieldwork_start: 2026-11-30
+fieldwork_end: 2026-12-13
+sample_size: 2714
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Federal primary voting intention. Finding 10418, published 14 Dec 2026. Roy Morgan: 'conducted November 30 - December 13, 2026, with a representative Australia-wide cross-section of 2,714 electors'. Primaries L-NP 27.5 (Liberals 24.5 + Nationals 3), ONP 23, ALP 22.5, GRN 16, Independent/Others 11. Respondent-allocated 2PP L-NP 54-46 ALP, 2025-flows L-NP 51-49 ALP, and ALP 52-48 over One Nation not encoded. Wikipedia lists the fieldwork as '1 Nov - 13 Dec', which conflicts with Roy Morgan's own 30 Nov start; Roy Morgan's dates used. Supersedes roy-morgan-2026-11-30 in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 22.5
+  lnp: 27.5
+  onp: 23
+  grn: 16
+  others: 11
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.roymorgan.com/findings/10418-federal-voting-intention-december-14-2026
+    publisher: Roy Morgan
+    title: "Federal L-NP Coalition extends lead over the ALP after landslide election win in Victoria"
+    published: 2026-12-14
+    accessed: 2026-12-21
+  - url: https://www.pollbludger.net/2026/12/16/federal-polls-yougov-and-roy-morgan-open-thread-8/
+    publisher: The Poll Bludger
+    title: "Federal polls: YouGov and Roy Morgan (open thread)"
+    published: 2026-12-16
+    accessed: 2026-12-21

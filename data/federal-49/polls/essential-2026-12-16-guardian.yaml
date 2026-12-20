@@ -1,0 +1,36 @@
+id: essential-2026-12-16-guardian
+pollster: Essential
+commissioner: the-guardian
+commissioner_type: media
+fieldwork_start: 2026-12-09
+fieldwork_end: 2026-12-14
+sample_size: 1010
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Guardian Essential Report federal voting intention, published 16 Dec 2026 (final monthly Essential poll for 2026). The Guardian: Labor and One Nation 'locked on primary vote, with 27% each', Coalition 26%, of 1,010 voters 'last week'. Essential Report Political Insights Primary+ chart (16 Dec 2026): Labor 27, Coalition 26, Greens 12, One Nation 27, Independent or Other Party 4, Undecided 5. Others 8 is the residual 100 - (ALP 27 + L-NP 26 + GRN 12 + ONP 27), per the poll-methodology Others rule; Essential's published components are Independent or Other Party 4 + Undecided 5 = 9, which sum with the named parties to 101 by rounding (Polling Forecast also lists others 9). Poll Bludger (18 Dec) says Greens 'down one to 13' and n=1,003; Essential's own chart shows 12 and The Guardian's 1,010 are used. Fieldwork Wed 9 - Mon 14 Dec per Poll Bludger ('last Wednesday to Monday') and Wikipedia. Respondent-allocated 2PP+ Coalition 53-42 Labor not encoded. Supersedes essential-2026-11-24-guardian in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 27
+  lnp: 26
+  onp: 27
+  grn: 12
+  others: 8
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic
+    publisher: The Guardian
+    title: "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics"
+    published: 2026-12-16
+    accessed: 2026-12-21
+  - url: https://essentialreport.com.au/reports/federal-political-insights
+    publisher: The Essential Report
+    title: "The Essential Report: Political Insights (Primary+ chart, 16 December 2026)"
+    published: 2026-12-16
+    accessed: 2026-12-21
+  - url: https://www.pollbludger.net/2026/12/18/redbridge-group-and-demosau-mrp-polls-open-thread/
+    publisher: The Poll Bludger
+    title: "RedBridge Group and DemosAU MRP polls (open thread)"
+    published: 2026-12-18
+    accessed: 2026-12-21

@@ -1,0 +1,31 @@
+id: redbridge-accent-2026-12-16-afr-mrp
+pollster: "RedBridge / Accent"
+commissioner: australian-financial-review
+commissioner_type: media
+fieldwork_start: 2026-11-16
+fieldwork_end: 2026-12-03
+sample_size: 4461
+design_effect: null
+mode: other
+population: australian-electors
+question_notes: "AFR / RedBridge Group / Accent Research federal MRP poll, published 16 Dec 2026. AFR: 'sampled 4461 voters between November 16 and December 3'; Labor primary 25%, Coalition 26%. Poll Bludger (18 Dec): primary votes ONP 27, Coalition 26, Labor 25, Greens 13; n=4,461, 16 Nov - 3 Dec. Others 9 is the residual after the four named parties. Seat projections (median Coalition 68 per Poll Bludger, 67 per AFR snippet; Labor 49; One Nation 23-24) not encoded. Interview mode not stated in accessible text. Ledgered only: MRP, and docs/poll-methodology.md keeps MRP out of the v1 average; its fieldwork also overlaps the regular RedBridge/Accent wave redbridge-accent-2026-12-06-afr (23 Nov - 3 Dec)."
+primaries:
+  alp: 25
+  lnp: 26
+  onp: 27
+  grn: 13
+  others: 9
+undecided_handling: not-stated
+eligible_for_average: false
+exclusion_reason: "MRP poll (seat-projection model over 16 Nov - 3 Dec fieldwork overlapping the regular RedBridge/Accent December wave); methodology keeps MRP out of the v1 average. Ledgered for transparency only."
+sources:
+  - url: https://www.afr.com/politics/federal/labor-could-lose-half-its-seats-poll-20261216-p61m0n
+    publisher: Australian Financial Review
+    title: "Labor could lose half its seats: poll"
+    published: 2026-12-16
+    accessed: 2026-12-21
+  - url: https://www.pollbludger.net/2026/12/18/redbridge-group-and-demosau-mrp-polls-open-thread/
+    publisher: The Poll Bludger
+    title: "RedBridge Group and DemosAU MRP polls (open thread)"
+    published: 2026-12-18
+    accessed: 2026-12-21

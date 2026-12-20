@@ -1,0 +1,36 @@
+id: yougov-2026-12-15-news24
+pollster: YouGov
+commissioner: news24
+commissioner_type: media
+fieldwork_start: 2026-12-08
+fieldwork_end: 2026-12-15
+sample_size: 1504
+design_effect: null
+mode: online
+population: australian-electors
+question_notes: "Federal primary voting intention (fortnightly News24 Pulse / YouGov), published 15 Dec 2026. Fieldwork 8-15 Dec per Wikipedia and Polling Forecast (Poll Bludger says 7-15 Dec). Sample 1,504 per Poll Bludger (Wikipedia and Polling Forecast list 1,500; Poll Bludger figure used, as for yougov-2026-12-01-news24). Primaries ALP 23, L/NP 24, ONP 27, GRN 16 per Poll Bludger, Wikipedia and Polling Forecast; others 10 is the residual after the four named parties (Wikipedia splits 3 independent, 1 Community Strong Australia, 6 other; Polling Forecast's primary table lists others 12). Previous-election-flows 2PP Coalition 51-49 Labor and respondent-allocated Labor v One Nation 53-47 not encoded. The News24 article returned HTTP 404 to automated fetches on 21 Dec 2026, so figures rest on the secondary sources. Supersedes yougov-2026-12-01-news24 in the average via one-poll-per-pollster de-dupe."
+primaries:
+  alp: 23
+  lnp: 24
+  onp: 27
+  grn: 16
+  others: 10
+undecided_handling: allocated
+eligible_for_average: true
+exclusion_reason: null
+sources:
+  - url: https://www.news24.com.au/politics/australian-politics/labor-plunges-to-worst-ever-polling-position-in-latest-news24-pulse-as-one-nation-leads-in-the-primary-vote-for-the-first-time/news-story/8ef0f93d2f6cd4712b8ab69177adf07e
+    publisher: News24
+    title: "Labor plunges to worst ever polling position in latest News24 Pulse, Coalition climbs into outright second"
+    published: 2026-12-15
+    accessed: 2026-12-21
+  - url: https://www.pollbludger.net/2026/12/16/federal-polls-yougov-and-roy-morgan-open-thread-8/
+    publisher: The Poll Bludger
+    title: "Federal polls: YouGov and Roy Morgan (open thread)"
+    published: 2026-12-16
+    accessed: 2026-12-21
+  - url: https://www.pollingforecast.com/au/polls/1001814
+    publisher: Polling Forecast
+    title: "YouGov Australia poll, 15 December 2026: Next federal election"
+    published: 2026-12-15
+    accessed: 2026-12-21
