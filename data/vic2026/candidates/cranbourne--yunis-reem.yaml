@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-02-12
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/reem-yunis"
-        title: "Reem Yunis: Candidate for Cranbourne"
+        url: https://web.archive.org/web/20260810104248/https://www.victoriansocialists.org.au/candidates/reem-yunis
+        title: "Reem Yunis: Candidate for Cranbourne (archived 10 Aug 2026)"
         publisher: victoriansocialists.org.au
         accessed: 2026-02-12
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists TRIPODI, Gino Liberal as the elected member for Cranbourne
         District; YUNIS, Reem contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/reem-yunis
+    - url: https://web.archive.org/web/20260810104248/https://www.victoriansocialists.org.au/candidates/reem-yunis
       kind: party-profile

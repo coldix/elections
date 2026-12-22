@@ -8,13 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-14
       source:
-        url: https://www.viclabor.org.au/our-team/kevin-gibson
+        url: https://web.archive.org/web/20261118173554/https://www.viclabor.org.au/our-team/kevin-gibson
         publisher: Victorian Labor
-        title: "Kevin Gibson | Labor Candidates"
+        title: "Kevin Gibson | Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-09-14
       note: >-
-        Official Victorian Labor candidates page states "Candidate for Eildon". Verified 14
-        September 2026.
+        Official Victorian Labor candidates page states "Candidate for Eildon".
+        Verified 14 September 2026. The original page
+        (www.viclabor.org.au/our-team/kevin-gibson) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,5 +47,5 @@ candidate:
       note: VEC district results page lists MCLEISH, Cindy Liberal as the elected member for Eildon
         District; GIBSON, Kevin contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/kevin-gibson
+    - url: https://web.archive.org/web/20261118173554/https://www.viclabor.org.au/our-team/kevin-gibson
       kind: party-profile

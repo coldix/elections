@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/yasemin-shamsili"
-        title: Yasemin Shamsili – Victorian Socialists
+        url: https://web.archive.org/web/20261123070402/https://www.victoriansocialists.org.au/candidates/yasemin-shamsili
+        title: "Yasemin Shamsili – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists PANOPOULOS, Angelica The Greens as the elected member for
         Pascoe Vale District; SHAMSILI, Yasemin contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/yasemin-shamsili
+    - url: https://web.archive.org/web/20261123070402/https://www.victoriansocialists.org.au/candidates/yasemin-shamsili
       kind: party-profile

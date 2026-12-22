@@ -8,14 +8,18 @@ candidate:
     - status: endorsed
       date: 2026-07-01
       source:
-        url: https://www.victoriansocialists.org.au/candidates/chris-meagher
+        url: https://web.archive.org/web/20260813202617/https://www.victoriansocialists.org.au/candidates/chris-meagher
         publisher: Victorian Socialists
-        title: "Chris Meagher – Victorian Socialists"
+        title: "Chris Meagher – Victorian Socialists (archived 13 Aug 2026)"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Socialists candidate page states "Candidate for Wendouree". Party does
-        not publish a preselection date; 2026-07-01 is the earliest date the profile is evidenced
-        (Wikipedia citation access date). Page independently verified 23 August 2026.
+        Official Victorian Socialists candidate page states "Candidate for
+        Wendouree". Party does not publish a preselection date; 2026-07-01 is
+        the earliest date the profile is evidenced (Wikipedia citation access
+        date). Page independently verified 23 August 2026. The original page
+        (www.victoriansocialists.org.au/candidates/chris-meagher) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 13 August 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,7 +49,7 @@ candidate:
       note: VEC district results page lists RONAN, Gav Liberal as the elected member for Wendouree
         District; MEAGHER, Chris contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/chris-meagher
+    - url: https://web.archive.org/web/20260813202617/https://www.victoriansocialists.org.au/candidates/chris-meagher
       kind: party-profile
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

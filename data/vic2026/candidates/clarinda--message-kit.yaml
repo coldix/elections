@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-16
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/kit-message"
-        title: Kit Message – Victorian Socialists
+        url: https://web.archive.org/web/20260810103408/https://www.victoriansocialists.org.au/candidates/kit-message
+        title: "Kit Message – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-16
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists PAGANIS, John Liberal as the elected member for Clarinda
         District; MESSAGE, Kit contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/kit-message
+    - url: https://web.archive.org/web/20260810103408/https://www.victoriansocialists.org.au/candidates/kit-message
       kind: party-profile

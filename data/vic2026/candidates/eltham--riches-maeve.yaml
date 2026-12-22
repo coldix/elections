@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-07-14
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/maeve-riches"
-        title: Maeve Riches – Victorian Socialists
+        url: https://web.archive.org/web/20261019124915/https://www.victoriansocialists.org.au/candidates/maeve-riches
+        title: "Maeve Riches – Victorian Socialists (archived 19 Oct 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-07-14
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists BYRNES, Paul Liberal as the elected member for Eltham
         District; RICHES, Maeve contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/maeve-riches
+    - url: https://web.archive.org/web/20261019124915/https://www.victoriansocialists.org.au/candidates/maeve-riches
       kind: party-profile

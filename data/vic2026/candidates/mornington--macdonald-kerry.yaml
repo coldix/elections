@@ -8,14 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-10-19
       source:
-        url: https://www.viclabor.org.au/our-team/kerry-macdonald
-        title: "Kerry Macdonald: Candidate for Mornington"
+        url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/kerry-macdonald
+        title: "Kerry Macdonald: Candidate for Mornington (archived 18 Nov 2026)"
         publisher: "Victorian Labor"
         accessed: 2026-10-19
       note: >-
         Official Victorian Labor team page lists Kerry Macdonald as Candidate
         for Mornington. Page carries no publication date; status dated to when
-        verified on the party site.
+        verified on the party site. The original page
+        (www.viclabor.org.au/our-team/kerry-macdonald) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -48,5 +51,5 @@ candidate:
         elected member for Mornington District; MACDONALD, Kerry contested and
         was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/kerry-macdonald
+    - url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/kerry-macdonald
       kind: party-profile

@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-10-26
       source:
-        url: https://www.viclabor.org.au/our-team/rebecca-paterson
-        title: "Rebecca Paterson | Labor"
+        url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/rebecca-paterson
+        title: "Rebecca Paterson | Labor (archived 18 Nov 2026)"
         publisher: "Victorian Labor"
         accessed: 2026-10-26
       note: >-
@@ -19,7 +19,10 @@ candidate:
         the support they need", and links the RebeccaForWarrandyte campaign
         accounts. The page does not carry the "Candidate for" label used on
         other Labor profiles. Page carries no publication date; status dated to
-        when verified on the party site.
+        when verified on the party site. The original page
+        (www.viclabor.org.au/our-team/rebecca-paterson) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -52,5 +55,5 @@ candidate:
         member for Warrandyte District; PATERSON, Rebecca contested and was
         not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/rebecca-paterson
+    - url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/rebecca-paterson
       kind: party-profile

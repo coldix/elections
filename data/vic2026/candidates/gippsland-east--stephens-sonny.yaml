@@ -19,12 +19,15 @@ candidate:
     - status: endorsed
       date: 2026-08-14
       source:
-        url: https://www.viclabor.org.au/our-team/sonny-stephens
-        title: Sonny Stephens | Labor Candidates
+        url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/sonny-stephens
+        title: "Sonny Stephens | Labor Candidates (archived 18 Nov 2026)"
         publisher: Victorian Labor
         accessed: 2026-09-14
       note: >-
-        Party candidate page lists Sonny Stephens as Candidate for Gippsland East.
+        Party candidate page lists Sonny Stephens as Candidate for Gippsland
+        East. The original page (www.viclabor.org.au/our-team/sonny-stephens)
+        returns 404 after the 28 November 2026 election; linked to the Wayback
+        Machine copy of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -62,10 +65,10 @@ candidate:
         running for Gippsland South. Victorian Labor's own candidate page is the primary source and
         lists Gippsland East. GitHub issue #35 flagged the mismatch.
       source:
-        url: https://www.viclabor.org.au/our-team/sonny-stephens
+        url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/sonny-stephens
         publisher: Victorian Labor
-        title: Sonny Stephens | Labor Candidates
+        title: "Sonny Stephens | Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-09-14
   links:
-    - url: https://www.viclabor.org.au/our-team/sonny-stephens
+    - url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/sonny-stephens
       kind: party-profile

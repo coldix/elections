@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-22
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/alec-ferguson"
-        title: Alec Ferguson – Victorian Socialists
+        url: https://web.archive.org/web/20261123134536/https://www.victoriansocialists.org.au/candidates/alec-ferguson
+        title: "Alec Ferguson – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-22
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists KITCHEN, David Liberal as the elected member for Bayswater
         District; FERGUSON, Alec contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/alec-ferguson
+    - url: https://web.archive.org/web/20261123134536/https://www.victoriansocialists.org.au/candidates/alec-ferguson
       kind: party-profile

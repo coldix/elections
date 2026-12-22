@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-03-19
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/nalinda-amarasiri-gunawardana"
-        title: "Nalinda Amarasiri Gunawardana: Candidate for Berwick"
+        url: https://web.archive.org/web/20261123102726/https://www.victoriansocialists.org.au/candidates/nalinda-amarasiri-gunawardana
+        title: "Nalinda Amarasiri Gunawardana: Candidate for Berwick (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-03-19
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists BATTIN, Brad Liberal as the elected member for Berwick
         District; GUNAWARDANA, Nalinda Amarasiri contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/nalinda-amarasiri-gunawardana
+    - url: https://web.archive.org/web/20261123102726/https://www.victoriansocialists.org.au/candidates/nalinda-amarasiri-gunawardana
       kind: party-profile

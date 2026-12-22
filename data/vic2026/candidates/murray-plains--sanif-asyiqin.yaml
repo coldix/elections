@@ -8,15 +8,19 @@ candidate:
     - status: endorsed
       date: 2026-10-26
       source:
-        url: https://www.victoriansocialists.org.au/candidates/asyiqin-sanif
-        title: "Asyiqin Sanif – Victorian Socialists"
+        url: https://web.archive.org/web/20261126015508/https://www.victoriansocialists.org.au/candidates/asyiqin-sanif
+        title: "Asyiqin Sanif – Victorian Socialists (archived 26 Nov 2026)"
         publisher: "Victorian Socialists"
         accessed: 2026-10-26
       note: >-
-        Party candidate page lists Asyiqin as the Victorian Socialists candidate for Murray Plains.
-        Page carries no publication date; status dated to when verified on the party site. The
-        Riverine Herald (23 October 2026) reported she replaces Hamish Bethune, who withdrew for
-        personal reasons; Bethune was not previously recorded in this ledger.
+        Party candidate page lists Asyiqin as the Victorian Socialists candidate
+        for Murray Plains. Page carries no publication date; status dated to
+        when verified on the party site. The Riverine Herald (23 October 2026)
+        reported she replaces Hamish Bethune, who withdrew for personal reasons;
+        Bethune was not previously recorded in this ledger. The original page
+        (www.victoriansocialists.org.au/candidates/asyiqin-sanif) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 26 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,7 +50,7 @@ candidate:
       note: VEC district results page lists HOSKING, Brett The Nationals as the elected member for Murray
         Plains District; SANIF, Asyiqin contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/asyiqin-sanif
+    - url: https://web.archive.org/web/20261126015508/https://www.victoriansocialists.org.au/candidates/asyiqin-sanif
       kind: party-profile
     - url: https://www.riverineherald.com.au/news/socialist-switch-up-confirmed/
       kind: news

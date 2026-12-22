@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-21
       source:
-        url: "https://www.viclabor.org.au/our-team/anastasia-sagris-desmond"
-        title: "Anastasia Sagris-Desmond: Labor Candidates"
+        url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/anastasia-sagris-desmond
+        title: "Anastasia Sagris-Desmond: Labor Candidates (archived 18 Nov 2026)"
         publisher: Victorian Labor
         accessed: 2026-06-21
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
         member for Sandringham District; SAGRIS-DESMOND, Anastasia contested
         and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/anastasia-sagris-desmond
+    - url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/anastasia-sagris-desmond
       kind: party-profile

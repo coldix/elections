@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/leanna-nguyen"
-        title: Leanna Nguyen – Victorian Socialists
+        url: https://web.archive.org/web/20261115135838/https://www.victoriansocialists.org.au/candidates/leanna-nguyen
+        title: "Leanna Nguyen – Victorian Socialists (archived 15 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists SULEYMAN, Natalie Australian Labor Party as the elected member
         for St Albans District; NGUYEN, Leanna contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/leanna-nguyen
+    - url: https://web.archive.org/web/20261115135838/https://www.victoriansocialists.org.au/candidates/leanna-nguyen
       kind: party-profile

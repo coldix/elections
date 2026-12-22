@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-25
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/tayne-shalevski"
-        title: Tayne Shalevski – Victorian Socialists
+        url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/tayne-shalevski
+        title: "Tayne Shalevski – Victorian Socialists (archived 15 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-25
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists HUTCHINGS, David The Nationals as the elected member for
         Bendigo West District; SHALEVSKI, Tayne contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/tayne-shalevski
+    - url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/tayne-shalevski
       kind: party-profile

@@ -8,12 +8,15 @@ candidate:
     - status: endorsed
       date: 2026-09-28
       source:
-        url: https://www.victoriansocialists.org.au/candidates/zoe-lyle
-        title: Zoe Lyle – Victorian Socialists
+        url: https://web.archive.org/web/20261123143115/https://www.victoriansocialists.org.au/candidates/zoe-lyle
+        title: "Zoe Lyle – Victorian Socialists (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-28
       note: >-
-        Party candidate page lists Zoe as Candidate for Euroa.
+        Party candidate page lists Zoe as Candidate for Euroa. The original page
+        (www.victoriansocialists.org.au/candidates/zoe-lyle) returns 404 after
+        the 28 November 2026 election; linked to the Wayback Machine copy of 23
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -43,7 +46,7 @@ candidate:
       note: VEC district results page lists CLEELAND, Annabelle The Nationals as the elected member for
         Euroa District; LYLE, Zoe contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/zoe-lyle
+    - url: https://web.archive.org/web/20261123143115/https://www.victoriansocialists.org.au/candidates/zoe-lyle
       kind: party-profile
-    - url: https://www.victoriansocialists.org.au/candidates
+    - url: https://web.archive.org/web/20261123143036/https://www.victoriansocialists.org.au/candidates
       kind: party

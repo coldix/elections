@@ -8,15 +8,19 @@ candidate:
     - status: endorsed
       date: 2026-08-23
       source:
-        url: https://www.viclabor.org.au/our-team/sarah-mckenzie
+        url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/sarah-mckenzie
         publisher: Victorian Labor
-        title: "Sarah McKenzie: Labor Candidates"
+        title: "Sarah McKenzie: Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Labor candidates page states "Candidate for Richmond". Verified 23 August
-        2026. This replaces an earlier announced-status entry whose citation did not resolve (see
-        corrections); the 6 March 2026 announcement is retained below only as a dated claim, not as
-        the supporting source.
+        Official Victorian Labor candidates page states "Candidate for
+        Richmond". Verified 23 August 2026. This replaces an earlier
+        announced-status entry whose citation did not resolve (see corrections);
+        the 6 March 2026 announcement is retained below only as a dated claim,
+        not as the supporting source. The original page
+        (www.viclabor.org.au/our-team/sarah-mckenzie) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -55,10 +59,10 @@ candidate:
         unrelated MP, so it did not evidence the candidacy. The original post could not be located,
         so the record is now carried by the official party page instead of an unresolvable citation.
       source:
-        url: https://www.viclabor.org.au/our-team/sarah-mckenzie
+        url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/sarah-mckenzie
         publisher: Victorian Labor
-        title: "Sarah McKenzie: Labor Candidates"
+        title: "Sarah McKenzie: Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-08-23
   links:
-    - url: https://www.viclabor.org.au/our-team/sarah-mckenzie
+    - url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/sarah-mckenzie
       kind: party-profile

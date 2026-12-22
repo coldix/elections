@@ -8,13 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-07
       source:
-        url: https://www.victoriansocialists.org.au/candidates/lucas-deviesseux
-        title: "Lucas Deviesseux – Victorian Socialists"
+        url: https://web.archive.org/web/20260810103621/https://www.victoriansocialists.org.au/candidates/lucas-deviesseux
+        title: "Lucas Deviesseux – Victorian Socialists (archived 10 Aug 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-07
       note: >-
-        Party candidate page lists Lucas as a Victorian Socialists candidate for North-Eastern
-        Metropolitan.
+        Party candidate page lists Lucas as a Victorian Socialists candidate for
+        North-Eastern Metropolitan. The original page
+        (www.victoriansocialists.org.au/candidates/lucas-deviesseux) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 10 August 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,5 +49,5 @@ candidate:
         DEVIESSEUX, Lucas contested and was not elected. Legislative Council results were declared
         on 17 December 2026.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/lucas-deviesseux
+    - url: https://web.archive.org/web/20260810103621/https://www.victoriansocialists.org.au/candidates/lucas-deviesseux
       kind: party-profile

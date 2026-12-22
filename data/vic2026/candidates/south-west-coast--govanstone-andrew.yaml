@@ -11,12 +11,15 @@ candidate:
     - status: endorsed
       date: 2026-08-06
       source:
-        url: https://www.viclabor.org.au/our-team/andrew-govanstone
+        url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/andrew-govanstone
         publisher: Victorian Labor
-        title: "Andrew Govanstone: Candidate for South-West Coast"
+        title: "Andrew Govanstone: Candidate for South-West Coast (archived 18 Nov 2026)"
         accessed: 2026-08-14
       note: >-
         Official Victorian Labor candidates page (Wikipedia cites 2026 profile).
+        The original page (www.viclabor.org.au/our-team/andrew-govanstone)
+        returns 404 after the 28 November 2026 election; linked to the Wayback
+        Machine copy of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -47,7 +50,7 @@ candidate:
       note: VEC district results page lists BRITNELL, Roma Liberal as the elected member for South-West
         Coast District; GOVANSTONE, Andrew contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/andrew-govanstone
+    - url: https://web.archive.org/web/20261118173557/https://www.viclabor.org.au/our-team/andrew-govanstone
       kind: party-profile
     - url: https://www.facebook.com/AndrewForSouthWestCoast/
       kind: campaign-site

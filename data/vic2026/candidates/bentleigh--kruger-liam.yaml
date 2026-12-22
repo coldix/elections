@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-07-22
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/liam-kruger"
-        title: "Liam Kruger: Candidate for Bentleigh"
+        url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/liam-kruger
+        title: "Liam Kruger: Candidate for Bentleigh (archived 11 Aug 2026)"
         publisher: Victorian Socialists
         accessed: 2026-07-22
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists PUTT, Tynan Liberal as the elected member for Bentleigh
         District; KRUGER, Liam contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/liam-kruger
+    - url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/liam-kruger
       kind: party-profile

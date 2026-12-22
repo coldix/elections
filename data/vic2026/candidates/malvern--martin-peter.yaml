@@ -8,14 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-11-06
       source:
-        url: "https://www.viclabor.org.au/our-team/peter-martin"
-        title: "Peter Martin | Labor Candidates"
+        url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/peter-martin
+        title: "Peter Martin | Labor Candidates (archived 18 Nov 2026)"
         publisher: "Victorian Labor"
         accessed: 2026-11-06
       note: >-
         Official Victorian Labor candidates page lists "Candidate for Malvern".
         Party does not publish a preselection date; 6 November 2026 is the date
-        the official profile was verified for this ledger.
+        the official profile was verified for this ledger. The original page
+        (www.viclabor.org.au/our-team/peter-martin) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -48,5 +51,5 @@ candidate:
         member for Malvern District; MARTIN, Peter contested and was not
         elected.
   links:
-    - url: "https://www.viclabor.org.au/our-team/peter-martin"
+    - url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/peter-martin
       kind: party-profile

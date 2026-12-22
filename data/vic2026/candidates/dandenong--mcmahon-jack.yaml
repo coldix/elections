@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/jack-mcmahon"
-        title: Jack McMahon – Victorian Socialists
+        url: https://web.archive.org/web/20260810113636/https://www.victoriansocialists.org.au/candidates/jack-mcmahon
+        title: "Jack McMahon – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists WILLIAMS, Gabrielle Australian Labor Party as the elected
         member for Dandenong District; MCMAHON, Jack contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/jack-mcmahon
+    - url: https://web.archive.org/web/20260810113636/https://www.victoriansocialists.org.au/candidates/jack-mcmahon
       kind: party-profile

@@ -8,13 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-07
       source:
-        url: https://www.victoriansocialists.org.au/candidates/louisa-bassini
-        title: "Louisa Bassini – Victorian Socialists"
+        url: https://web.archive.org/web/20261123143216/https://www.victoriansocialists.org.au/candidates/louisa-bassini
+        title: "Louisa Bassini – Victorian Socialists (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-07
       note: >-
-        Party candidate page lists Louisa as a Victorian Socialists candidate for Northern
-        Metropolitan.
+        Party candidate page lists Louisa as a Victorian Socialists candidate
+        for Northern Metropolitan. The original page
+        (www.victoriansocialists.org.au/candidates/louisa-bassini) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 23 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,5 +49,5 @@ candidate:
         Louisa contested and was not elected. Legislative Council results were declared on 17
         December 2026.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/louisa-bassini
+    - url: https://web.archive.org/web/20261123143216/https://www.victoriansocialists.org.au/candidates/louisa-bassini
       kind: party-profile

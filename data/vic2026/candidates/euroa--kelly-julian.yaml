@@ -8,14 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-11-04
       source:
-        url: https://www.viclabor.org.au/our-team/julian-kelly
+        url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/julian-kelly
         publisher: Victorian Labor
-        title: "Julian Kelly | Labor Candidates"
+        title: "Julian Kelly | Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-11-04
       note: >-
-        Official Victorian Labor candidates page lists "Candidate for Euroa". Party does not publish
-        a preselection date; 4 November 2026 is the date the official profile was verified for this
-        ledger.
+        Official Victorian Labor candidates page lists "Candidate for Euroa".
+        Party does not publish a preselection date; 4 November 2026 is the date
+        the official profile was verified for this ledger. The original page
+        (www.viclabor.org.au/our-team/julian-kelly) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,5 +48,5 @@ candidate:
       note: VEC district results page lists CLEELAND, Annabelle The Nationals as the elected member for
         Euroa District; KELLY, Julian contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/julian-kelly
+    - url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/julian-kelly
       kind: party-profile

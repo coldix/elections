@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-10-12
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/jos-downey"
-        title: Jos Downey – Victorian Socialists
+        url: https://web.archive.org/web/20261123143057/https://www.victoriansocialists.org.au/candidates/jos-downey
+        title: "Jos Downey – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-10-12
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists KEALY, Emma The Nationals as the elected member for Lowan
         District; DOWNEY, Jos contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/jos-downey
+    - url: https://web.archive.org/web/20261123143057/https://www.victoriansocialists.org.au/candidates/jos-downey
       kind: party-profile

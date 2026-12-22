@@ -11,6 +11,8 @@ candidate:
       date: 2026-08-17
       source:
         url: https://www.michael4macedon.com.au/s/Media-Release-Michael-Seton-Independent-for-Macedon.pdf
+        status: removed
+        removed_on: 2026-12-23
         title: "Independent candidate to run for Macedon in the State Election"
         publisher: Michael Seton (campaign)
         published: 2026-08-17
@@ -48,5 +50,5 @@ candidate:
       note: VEC district results page lists KENDALL, Kate Liberal as the elected member for Macedon
         District; SETON, Michael contested and was not elected.
   links:
-    - url: https://www.michael4macedon.com.au/
+    - url: https://web.archive.org/web/20261115124826/https://www.michael4macedon.com.au/
       kind: campaign-site

@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/michal-kedem"
-        title: Michal Kedem – Victorian Socialists
+        url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/michal-kedem
+        title: "Michal Kedem – Victorian Socialists (archived 15 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists LE DEUX, Tommy Liberal as the elected member for Essendon
         District; KEDEM, Michal contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/michal-kedem
+    - url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/michal-kedem
       kind: party-profile

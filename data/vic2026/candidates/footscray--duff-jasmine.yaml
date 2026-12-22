@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/jasmine-duff"
-        title: Jasmine Duff – Victorian Socialists
+        url: https://web.archive.org/web/20261123114235/https://www.victoriansocialists.org.au/candidates/jasmine-duff
+        title: "Jasmine Duff – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists PEREYRA, Elena The Greens as the elected member for Footscray
         District; DUFF, Jasmine contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/jasmine-duff
+    - url: https://web.archive.org/web/20261123114235/https://www.victoriansocialists.org.au/candidates/jasmine-duff
       kind: party-profile

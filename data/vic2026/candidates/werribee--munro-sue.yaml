@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-19
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/sue-munro"
-        title: Sue Munro – Victorian Socialists
+        url: https://web.archive.org/web/20260810104651/https://www.victoriansocialists.org.au/candidates/sue-munro
+        title: "Sue Munro – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-19
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists CLARK, Reece Liberal as the elected member for Werribee
         District; MUNRO, Sue contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/sue-munro
+    - url: https://web.archive.org/web/20260810104651/https://www.victoriansocialists.org.au/candidates/sue-munro
       kind: party-profile

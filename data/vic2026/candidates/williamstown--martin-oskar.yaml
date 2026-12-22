@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/oskar-martin"
-        title: Oskar Martin – Victorian Socialists
+        url: https://web.archive.org/web/20261126010441/https://www.victoriansocialists.org.au/candidates/oskar-martin
+        title: "Oskar Martin – Victorian Socialists (archived 26 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists HOCKING, Ben The Greens as the elected member for Williamstown
         District; MARTIN, Oskar contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/oskar-martin
+    - url: https://web.archive.org/web/20261126010441/https://www.victoriansocialists.org.au/candidates/oskar-martin
       kind: party-profile
