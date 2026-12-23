@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-27
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/nicholas-siow"
-        title: Nicholas Siow – Victorian Socialists
+        url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/nicholas-siow
+        title: "Nicholas Siow – Victorian Socialists (archived 15 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-27
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists SUN, Jacky Liberal as the elected member for Glen Waverley
         District; SIOW, Nicholas contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/nicholas-siow
+    - url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/nicholas-siow
       kind: party-profile

@@ -8,13 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-10-05
       source:
-        url: https://www.viclabor.org.au/our-team/sue-pavlovich
+        url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/sue-pavlovich
         publisher: Victorian Labor
-        title: "Sue Pavlovich: Candidate for Lowan"
+        title: "Sue Pavlovich: Candidate for Lowan (archived 18 Nov 2026)"
         accessed: 2026-10-05
       note: >-
-        Official Victorian Labor team page lists Sue Pavlovich as Candidate for Lowan. Page carries
-        no publication date; status dated to when verified on the party site.
+        Official Victorian Labor team page lists Sue Pavlovich as Candidate for
+        Lowan. Page carries no publication date; status dated to when verified
+        on the party site. The original page
+        (www.viclabor.org.au/our-team/sue-pavlovich) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,5 +48,5 @@ candidate:
       note: VEC district results page lists KEALY, Emma The Nationals as the elected member for Lowan
         District; PAVLOVICH, Sue contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/sue-pavlovich
+    - url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/sue-pavlovich
       kind: party-profile

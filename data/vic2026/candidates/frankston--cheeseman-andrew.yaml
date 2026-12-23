@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-02-12
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/andrew-cheeseman"
-        title: "Andrew Cheeseman: Candidate for Frankston"
+        url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/andrew-cheeseman
+        title: "Andrew Cheeseman: Candidate for Frankston (archived 11 Aug 2026)"
         publisher: Victorian Socialists
         accessed: 2026-02-12
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists AMBRY, Bree Liberal as the elected member for Frankston
         District; CHEESEMAN, Andrew contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/andrew-cheeseman
+    - url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/andrew-cheeseman
       kind: party-profile

@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-04-14
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/gavin-leonard"
-        title: "Gavin Leonard: Candidate for Malvern"
+        url: https://web.archive.org/web/20261123143109/https://www.victoriansocialists.org.au/candidates/gavin-leonard
+        title: "Gavin Leonard: Candidate for Malvern (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-04-14
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
         member for Malvern District; LEONARD, Gavin contested and was not
         elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/gavin-leonard
+    - url: https://web.archive.org/web/20261123143109/https://www.victoriansocialists.org.au/candidates/gavin-leonard
       kind: party-profile

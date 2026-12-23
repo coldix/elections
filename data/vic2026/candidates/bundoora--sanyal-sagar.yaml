@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-21
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/sagar-sanyal"
-        title: Sagar Sanyal – Victorian Socialists
+        url: https://web.archive.org/web/20261123115701/https://www.victoriansocialists.org.au/candidates/sagar-sanyal
+        title: "Sagar Sanyal – Victorian Socialists (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-06-21
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists PARR, Chris Liberal as the elected member for Bundoora
         District; SANYAL, Sagar contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/sagar-sanyal
+    - url: https://web.archive.org/web/20261123115701/https://www.victoriansocialists.org.au/candidates/sagar-sanyal
       kind: party-profile

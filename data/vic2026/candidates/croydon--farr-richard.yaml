@@ -19,13 +19,17 @@ candidate:
     - status: endorsed
       date: 2026-08-23
       source:
-        url: https://www.viclabor.org.au/our-team/richard-farr
+        url: https://web.archive.org/web/20261118173554/https://www.viclabor.org.au/our-team/richard-farr
         publisher: Victorian Labor
-        title: "Richard Farr: Labor Candidates"
+        title: "Richard Farr: Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Labor candidates page states "Candidate for Croydon". Verified 23 August
-        2026; supersedes the social post as the primary source for this candidacy.
+        Official Victorian Labor candidates page states "Candidate for Croydon".
+        Verified 23 August 2026; supersedes the social post as the primary
+        source for this candidacy. The original page
+        (www.viclabor.org.au/our-team/richard-farr) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 18
+        November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -63,10 +67,10 @@ candidate:
         who made the post, so the record did not resolve to the evidence it claimed. Replaced with
         the post itself, and the candidacy re-sourced to the official party page.
       source:
-        url: https://www.viclabor.org.au/our-team/richard-farr
+        url: https://web.archive.org/web/20261118173554/https://www.viclabor.org.au/our-team/richard-farr
         publisher: Victorian Labor
-        title: "Richard Farr: Labor Candidates"
+        title: "Richard Farr: Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-08-23
   links:
-    - url: https://www.viclabor.org.au/our-team/richard-farr
+    - url: https://web.archive.org/web/20261118173554/https://www.viclabor.org.au/our-team/richard-farr
       kind: party-profile

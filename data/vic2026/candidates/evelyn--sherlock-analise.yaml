@@ -8,12 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-08-31
       source:
-        url: https://www.viclabor.org.au/our-team/analise-sherlock
-        title: Analise Sherlock
+        url: https://web.archive.org/web/20261127094054/https://www.viclabor.org.au/our-team/analise-sherlock
+        title: "Analise Sherlock (archived 27 Nov 2026)"
         publisher: Victorian Labor
         accessed: 2026-09-07
       note: >-
-        Victorian Labor candidate page lists Analise Sherlock as Candidate for Evelyn.
+        Victorian Labor candidate page lists Analise Sherlock as Candidate for
+        Evelyn. The original page
+        (www.viclabor.org.au/our-team/analise-sherlock) returns 404 after the 28
+        November 2026 election; linked to the Wayback Machine copy of 27
+        November 2026.
     - status: endorsed
       date: 2026-08-31
       source:
@@ -54,5 +58,5 @@ candidate:
       note: VEC district results page lists VALLENCE, Bridget Liberal as the elected member for Evelyn
         District; SHERLOCK, Analise contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/analise-sherlock
+    - url: https://web.archive.org/web/20261127094054/https://www.viclabor.org.au/our-team/analise-sherlock
       kind: party-profile

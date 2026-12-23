@@ -8,14 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-09-18
       source:
-        url: https://www.viclabor.org.au/our-team/brenton-baldwin
+        url: https://web.archive.org/web/20261118173553/https://www.viclabor.org.au/our-team/brenton-baldwin
         publisher: Victorian Labor
-        title: "Brenton Baldwin | Labor Candidates"
+        title: "Brenton Baldwin | Labor Candidates (archived 18 Nov 2026)"
         accessed: 2026-09-28
       note: >-
-        Official Victorian Labor candidates page states "Candidate for Bendigo West". Castlemaine
-        Mail (18 September 2026) reported Labor's announcement of new Bendigo East and Bendigo West
-        candidates.
+        Official Victorian Labor candidates page states "Candidate for Bendigo
+        West". Castlemaine Mail (18 September 2026) reported Labor's
+        announcement of new Bendigo East and Bendigo West candidates. The
+        original page (www.viclabor.org.au/our-team/brenton-baldwin) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,7 +48,7 @@ candidate:
       note: VEC district results page lists HUTCHINGS, David The Nationals as the elected member for
         Bendigo West District; BALDWIN, Brenton contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/brenton-baldwin
+    - url: https://web.archive.org/web/20261118173553/https://www.viclabor.org.au/our-team/brenton-baldwin
       kind: party-profile
     - url: https://castlemainemail.com.au/latest-news/2026/09/18/bendigo-labor-candidates-announced/
       kind: news

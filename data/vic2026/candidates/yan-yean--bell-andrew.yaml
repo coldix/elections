@@ -8,14 +8,18 @@ candidate:
     - status: endorsed
       date: 2026-04-21
       source:
-        url: https://www.victoriansocialists.org.au/candidates/andrew-bell
+        url: https://web.archive.org/web/20261119044219/https://www.victoriansocialists.org.au/candidates/andrew-bell
         publisher: Victorian Socialists
-        title: "Andrew Bell – Victorian Socialists"
+        title: "Andrew Bell – Victorian Socialists (archived 19 Nov 2026)"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Socialists candidate page states "Candidate for Yan Yean". Party does not
-        publish a preselection date; 2026-04-21 is the earliest date the profile is evidenced
-        (Wikipedia citation access date). Page independently verified 23 August 2026.
+        Official Victorian Socialists candidate page states "Candidate for Yan
+        Yean". Party does not publish a preselection date; 2026-04-21 is the
+        earliest date the profile is evidenced (Wikipedia citation access date).
+        Page independently verified 23 August 2026. The original page
+        (www.victoriansocialists.org.au/candidates/andrew-bell) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 19 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,7 +49,7 @@ candidate:
       note: VEC district results page lists DOW, Amanda Liberal as the elected member for Yan Yean
         District; BELL, Andrew contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/andrew-bell
+    - url: https://web.archive.org/web/20261119044219/https://www.victoriansocialists.org.au/candidates/andrew-bell
       kind: party-profile
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

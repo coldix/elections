@@ -8,14 +8,17 @@ candidate:
     - status: provisional
       date: 2026-11-04
       source:
-        url: https://www.viclabor.org.au/our-team/juliana-addison
+        url: https://web.archive.org/web/20261118173558/https://www.viclabor.org.au/our-team/juliana-addison
         publisher: Victorian Labor
-        title: "Juliana Addison | Labor State Team"
+        title: "Juliana Addison | Labor State Team (archived 18 Nov 2026)"
         accessed: 2026-11-04
       note: >-
-        Victorian Labor profile lists Juliana Addison as State Member for Wendouree. No retirement
-        announced. Provisional: expected to recontest, but the party has not yet officially named
-        them as its 2026 candidate.
+        Victorian Labor profile lists Juliana Addison as State Member for
+        Wendouree. No retirement announced. Provisional: expected to recontest,
+        but the party has not yet officially named them as its 2026 candidate.
+        The original page (www.viclabor.org.au/our-team/juliana-addison) returns
+        404 after the 28 November 2026 election; linked to the Wayback Machine
+        copy of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,5 +48,5 @@ candidate:
       note: VEC district results page lists RONAN, Gav Liberal as the elected member for Wendouree
         District; ADDISON, Juliana contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/juliana-addison
+    - url: https://web.archive.org/web/20261118173558/https://www.viclabor.org.au/our-team/juliana-addison
       kind: party-profile

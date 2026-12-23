@@ -12,12 +12,15 @@ candidate:
     - status: endorsed
       date: 2026-08-12
       source:
-        url: https://www.viclabor.org.au/our-team/stefan-koomen
+        url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/stefan-koomen
         publisher: Victorian Labor
-        title: "Stefan Koomen: Candidate for Narre Warren South"
+        title: "Stefan Koomen: Candidate for Narre Warren South (archived 18 Nov 2026)"
         accessed: 2026-08-14
       note: >-
         Official Victorian Labor candidates page (Wikipedia cites August 2026).
+        The original page (www.viclabor.org.au/our-team/stefan-koomen) returns
+        404 after the 28 November 2026 election; linked to the Wayback Machine
+        copy of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -48,7 +51,7 @@ candidate:
       note: VEC district results page lists PETERSON, Norliah Liberal as the elected member for Narre
         Warren South District; KOOMEN, Stefan contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/stefan-koomen
+    - url: https://web.archive.org/web/20261118173556/https://www.viclabor.org.au/our-team/stefan-koomen
       kind: party-profile
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

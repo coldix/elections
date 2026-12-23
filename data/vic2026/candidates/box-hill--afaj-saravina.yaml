@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-02-14
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/saravina-afaj"
-        title: "Saravina Afaj: Candidate for Box Hill"
+        url: https://web.archive.org/web/20261123143220/https://www.victoriansocialists.org.au/candidates/saravina-afaj
+        title: "Saravina Afaj: Candidate for Box Hill (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-02-14
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists HOUGUET, Sally Liberal as the elected member for Box Hill
         District; AFAJ, Saravina contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/saravina-afaj
+    - url: https://web.archive.org/web/20261123143220/https://www.victoriansocialists.org.au/candidates/saravina-afaj
       kind: party-profile

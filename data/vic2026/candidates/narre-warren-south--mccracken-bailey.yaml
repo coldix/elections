@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-30
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/bailey-mccracken"
-        title: Bailey McCracken – Victorian Socialists
+        url: https://web.archive.org/web/20260810103942/https://www.victoriansocialists.org.au/candidates/bailey-mccracken
+        title: "Bailey McCracken – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-30
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists PETERSON, Norliah Liberal as the elected member for Narre
         Warren South District; MCCRACKEN, Bailey contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/bailey-mccracken
+    - url: https://web.archive.org/web/20260810103942/https://www.victoriansocialists.org.au/candidates/bailey-mccracken
       kind: party-profile

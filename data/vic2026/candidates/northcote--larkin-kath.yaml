@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/kath-larkin"
-        title: Kath Larkin – Victorian Socialists
+        url: https://web.archive.org/web/20260810110355/https://www.victoriansocialists.org.au/candidates/kath-larkin
+        title: "Kath Larkin – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists GOME, Campbell The Greens as the elected member for Northcote
         District; LARKIN, Kath contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/kath-larkin
+    - url: https://web.archive.org/web/20260810110355/https://www.victoriansocialists.org.au/candidates/kath-larkin
       kind: party-profile

@@ -10,8 +10,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/priya-reddy"
-        title: Priya Reddy – Victorian Socialists
+        url: https://web.archive.org/web/20261123144353/https://www.victoriansocialists.org.au/candidates/priya-reddy
+        title: "Priya Reddy – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -43,5 +43,5 @@ candidate:
       note: VEC district results page lists STOJCEVSKI, Belinda Liberal as the elected member for
         Thomastown District; REDDY, Priya contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/priya-reddy
+    - url: https://web.archive.org/web/20261123144353/https://www.victoriansocialists.org.au/candidates/priya-reddy
       kind: party-profile

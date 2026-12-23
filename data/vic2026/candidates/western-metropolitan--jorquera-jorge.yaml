@@ -8,13 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-07
       source:
-        url: https://www.victoriansocialists.org.au/candidates/jorge-jorquera
-        title: "Jorge Jorquera – Victorian Socialists"
+        url: https://web.archive.org/web/20261124144108/https://www.victoriansocialists.org.au/candidates/jorge-jorquera
+        title: "Jorge Jorquera – Victorian Socialists (archived 24 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-07
       note: >-
-        Party candidate page lists Jorge as a Victorian Socialists candidate for Western
-        Metropolitan.
+        Party candidate page lists Jorge as a Victorian Socialists candidate for
+        Western Metropolitan. The original page
+        (www.victoriansocialists.org.au/candidates/jorge-jorquera) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 24 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -46,5 +49,5 @@ candidate:
         Jorge contested and was not elected. Legislative Council results were declared on 17
         December 2026.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/jorge-jorquera
+    - url: https://web.archive.org/web/20261124144108/https://www.victoriansocialists.org.au/candidates/jorge-jorquera
       kind: party-profile

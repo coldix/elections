@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-07-22
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/beth-grimshaw"
-        title: Beth Grimshaw – Victorian Socialists
+        url: https://web.archive.org/web/20260810111929/https://www.victoriansocialists.org.au/candidates/beth-grimshaw
+        title: "Beth Grimshaw – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-07-22
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists WOOLDRIDGE, Toby Liberal as the elected member for Croydon
         District; GRIMSHAW, Beth contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/beth-grimshaw
+    - url: https://web.archive.org/web/20260810111929/https://www.victoriansocialists.org.au/candidates/beth-grimshaw
       kind: party-profile

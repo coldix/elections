@@ -8,13 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-10-26
       source:
-        url: https://www.victoriansocialists.org.au/candidates/james-scanlon
-        title: "James Scanlon – Victorian Socialists"
+        url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/james-scanlon
+        title: "James Scanlon – Victorian Socialists (archived 15 Nov 2026)"
         publisher: "Victorian Socialists"
         accessed: 2026-10-26
       note: >-
-        Party candidate page lists James as the Victorian Socialists candidate for Evelyn. Page
-        carries no publication date; status dated to when verified on the party site.
+        Party candidate page lists James as the Victorian Socialists candidate
+        for Evelyn. Page carries no publication date; status dated to when
+        verified on the party site. The original page
+        (www.victoriansocialists.org.au/candidates/james-scanlon) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 15 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,5 +48,5 @@ candidate:
       note: VEC district results page lists VALLENCE, Bridget Liberal as the elected member for Evelyn
         District; SCANLON, James contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/james-scanlon
+    - url: https://web.archive.org/web/20261115193237/https://www.victoriansocialists.org.au/candidates/james-scanlon
       kind: party-profile

@@ -8,14 +8,17 @@ candidate:
     - status: provisional
       date: 2026-11-04
       source:
-        url: https://www.viclabor.org.au/our-team/paul-edbrooke
+        url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/paul-edbrooke
         publisher: Victorian Labor
-        title: "Paul Edbrooke | Labor State Team"
+        title: "Paul Edbrooke | Labor State Team (archived 18 Nov 2026)"
         accessed: 2026-11-04
       note: >-
-        Victorian Labor profile lists Paul Edbrooke as State Member for Frankston. No retirement
-        announced. Provisional: expected to recontest, but the party has not yet officially named
-        them as its 2026 candidate.
+        Victorian Labor profile lists Paul Edbrooke as State Member for
+        Frankston. No retirement announced. Provisional: expected to recontest,
+        but the party has not yet officially named them as its 2026 candidate.
+        The original page (www.viclabor.org.au/our-team/paul-edbrooke) returns
+        404 after the 28 November 2026 election; linked to the Wayback Machine
+        copy of 18 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,5 +48,5 @@ candidate:
       note: VEC district results page lists AMBRY, Bree Liberal as the elected member for Frankston
         District; EDBROOKE, Paul contested and was not elected.
   links:
-    - url: https://www.viclabor.org.au/our-team/paul-edbrooke
+    - url: https://web.archive.org/web/20261118173555/https://www.viclabor.org.au/our-team/paul-edbrooke
       kind: party-profile

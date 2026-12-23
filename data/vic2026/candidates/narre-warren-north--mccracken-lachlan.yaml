@@ -8,12 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-28
       source:
-        url: https://www.victoriansocialists.org.au/candidates/lachlan-mccracken
-        title: Lachlan McCracken – Victorian Socialists
+        url: https://web.archive.org/web/20261016020521/https://www.victoriansocialists.org.au/candidates/lachlan-mccracken
+        title: "Lachlan McCracken – Victorian Socialists (archived 16 Oct 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-28
       note: >-
         Party candidate page lists Lachlan as Candidate for Narre Warren North.
+        The original page
+        (www.victoriansocialists.org.au/candidates/lachlan-mccracken) returns
+        404 after the 28 November 2026 election; linked to the Wayback Machine
+        copy of 16 October 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,7 +48,7 @@ candidate:
       note: VEC district results page lists NATHANIELSZ, Shemane Liberal as the elected member for Narre
         Warren North District; MCCRACKEN, Lachlan contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/lachlan-mccracken
+    - url: https://web.archive.org/web/20261016020521/https://www.victoriansocialists.org.au/candidates/lachlan-mccracken
       kind: party-profile
-    - url: https://www.victoriansocialists.org.au/candidates
+    - url: https://web.archive.org/web/20261123143036/https://www.victoriansocialists.org.au/candidates
       kind: party

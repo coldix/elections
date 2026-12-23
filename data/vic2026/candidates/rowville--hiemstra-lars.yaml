@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/lars-hiemstra"
-        title: Lars Hiemstra – Victorian Socialists
+        url: https://web.archive.org/web/20260810112714/https://www.victoriansocialists.org.au/candidates/lars-hiemstra
+        title: "Lars Hiemstra – Victorian Socialists (archived 10 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists WILLIAMS, Max Liberal as the elected member for Rowville
         District; HIEMSTRA, Lars contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/lars-hiemstra
+    - url: https://web.archive.org/web/20260810112714/https://www.victoriansocialists.org.au/candidates/lars-hiemstra
       kind: party-profile

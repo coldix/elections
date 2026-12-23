@@ -8,14 +8,17 @@ candidate:
     - status: endorsed
       date: 2026-10-19
       source:
-        url: https://www.victoriansocialists.org.au/candidates/gene-brownlie
-        title: "Gene Brownlie – Victorian Socialists"
+        url: https://web.archive.org/web/20261119044224/https://www.victoriansocialists.org.au/candidates/gene-brownlie
+        title: "Gene Brownlie – Victorian Socialists (archived 19 Nov 2026)"
         publisher: "Victorian Socialists"
         accessed: 2026-10-19
       note: >-
         Party candidate page lists Gene as the Victorian Socialists candidate
         for Mornington. Page carries no publication date; status dated to when
-        verified on the party site.
+        verified on the party site. The original page
+        (www.victoriansocialists.org.au/candidates/gene-brownlie) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 19 November 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -48,5 +51,5 @@ candidate:
         elected member for Mornington District; BROWNLIE, Gene contested and
         was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/gene-brownlie
+    - url: https://web.archive.org/web/20261119044224/https://www.victoriansocialists.org.au/candidates/gene-brownlie
       kind: party-profile

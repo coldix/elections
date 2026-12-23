@@ -8,14 +8,18 @@ candidate:
     - status: endorsed
       date: 2026-04-04
       source:
-        url: https://www.victoriansocialists.org.au/candidates/denali-norsen
+        url: https://web.archive.org/web/20260810113709/https://www.victoriansocialists.org.au/candidates/denali-norsen
         publisher: Victorian Socialists
-        title: "Denali Norsen – Victorian Socialists"
+        title: "Denali Norsen – Victorian Socialists (archived 10 Aug 2026)"
         accessed: 2026-08-23
       note: >-
-        Official Victorian Socialists candidate page states "Candidate for Bendigo East". Party does
-        not publish a preselection date; 2026-04-04 is the earliest date the profile is evidenced
-        (Wikipedia citation access date). Page independently verified 23 August 2026.
+        Official Victorian Socialists candidate page states "Candidate for
+        Bendigo East". Party does not publish a preselection date; 2026-04-04 is
+        the earliest date the profile is evidenced (Wikipedia citation access
+        date). Page independently verified 23 August 2026. The original page
+        (www.victoriansocialists.org.au/candidates/denali-norsen) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 10 August 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -45,7 +49,7 @@ candidate:
       note: VEC district results page lists LETHLEAN, Andrew The Nationals as the elected member for
         Bendigo East District; NORSEN, Denali contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/denali-norsen
+    - url: https://web.archive.org/web/20260810113709/https://www.victoriansocialists.org.au/candidates/denali-norsen
       kind: party-profile
     - url: https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election
       kind: wikipedia

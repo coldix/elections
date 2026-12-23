@@ -9,13 +9,17 @@ candidate:
   - status: endorsed
     date: '2026-11-30'
     source:
-      url: https://nsw.animaljusticeparty.org/ellie_robertson
+      url: https://web.archive.org/web/20250913230155/https://nsw.animaljusticeparty.org/ellie_robertson
       publisher: Animal Justice Party NSW
-      title: Ellie Robertson - Animal Justice Party NSW
+      title: "Ellie Robertson - Animal Justice Party NSW (archived 13 Sep 2025)"
       accessed: '2026-11-30'
-    note: Animal Justice Party NSW candidate page says she is standing for the electorate of Holsworthy. No announcement date given, so the access date is used.
+    note: >-
+      Animal Justice Party NSW candidate page says she is standing for the
+      electorate of Holsworthy. No announcement date given, so the access date
+      is used. The original page (nsw.animaljusticeparty.org/ellie_robertson)
+      now returns 404; linked to the Wayback Machine copy of 13 September 2025.
   links:
-  - url: https://nsw.animaljusticeparty.org/ellie_robertson
+  - url: https://web.archive.org/web/20250913230155/https://nsw.animaljusticeparty.org/ellie_robertson
     kind: party-profile
   - url: https://nsw.animaljusticeparty.org/state_election_candidates_2027
     kind: party

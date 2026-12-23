@@ -8,12 +8,16 @@ candidate:
     - status: endorsed
       date: 2026-09-07
       source:
-        url: https://www.victoriansocialists.org.au/candidates/max-forward
-        title: "Max Forward – Victorian Socialists"
+        url: https://web.archive.org/web/20260810115328/https://www.victoriansocialists.org.au/candidates/max-forward
+        title: "Max Forward – Victorian Socialists (archived 10 Aug 2026)"
         publisher: Victorian Socialists
         accessed: 2026-09-07
       note: >-
-        Party candidate page lists Max as a Victorian Socialists candidate for Eastern Victoria.
+        Party candidate page lists Max as a Victorian Socialists candidate for
+        Eastern Victoria. The original page
+        (www.victoriansocialists.org.au/candidates/max-forward) returns 404
+        after the 28 November 2026 election; linked to the Wayback Machine copy
+        of 10 August 2026.
     - status: nominated
       date: 2026-11-09
       source:
@@ -44,5 +48,5 @@ candidate:
         contested and was not elected. Legislative Council results were declared on 17 December
         2026.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/max-forward
+    - url: https://web.archive.org/web/20260810115328/https://www.victoriansocialists.org.au/candidates/max-forward
       kind: party-profile

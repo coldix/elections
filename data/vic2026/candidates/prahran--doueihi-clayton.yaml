@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-06-19
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/clayton-doueihi"
-        title: "Clayton Douehi: Candidate for Prahran"
+        url: https://web.archive.org/web/20261115133028/https://www.victoriansocialists.org.au/candidates/clayton-doueihi
+        title: "Clayton Douehi: Candidate for Prahran (archived 15 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-06-19
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists WESTAWAY, Rachel Liberal as the elected member for Prahran
         District; DOUEIHI, Clayton contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/clayton-doueihi
+    - url: https://web.archive.org/web/20261115133028/https://www.victoriansocialists.org.au/candidates/clayton-doueihi
       kind: party-profile

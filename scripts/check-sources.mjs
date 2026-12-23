@@ -4,7 +4,12 @@
 // Soft-fail (WARN, exit 0) for bot walls, rate limits, and timeouts.
 // Sources marked `status: removed` (original page deleted, no archive copy)
 // are skipped when every reference to the URL is marked removed. They are
-// listed separately as REMOVED and never count as FAILs. For each FAIL the
+// listed separately as REMOVED and never count as FAILs.
+// A 404 served by CloudFront from Amazon S3 ("Error from cloudfront", S3
+// NoSuchKey XML) is not the site's own not-found page. Since mid December 2026
+// aec.gov.au answers GitHub-hosted runners that way for every page, including
+// its home page, while the same URLs return 200 elsewhere. Such a 404 is
+// reported as WARN (CDN block), not FAIL. For each FAIL the
 // output suggests the next step: use a Wayback copy if one exists, otherwise
 // mark the source removed. Nothing here edits data.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -118,7 +123,8 @@ async function probe(url) {
       });
     }
     clearTimeout(timer);
-    return { ok: res.ok, status: res.status, error: null };
+    const cdnBlock = await isCdnBlock404(res);
+    return { ok: res.ok, status: res.status, error: null, cdnBlock };
   } catch (e) {
     clearTimeout(timer);
     const msg = e.name === "AbortError" ? "timeout" : e.message || String(e);
@@ -139,7 +145,26 @@ async function mapPool(items, limit, fn) {
   return results;
 }
 
+/**
+ * True when a 404/410 response was produced by CloudFront's S3 origin rather
+ * than by the site itself (see header comment).
+ */
+async function isCdnBlock404(res) {
+  if (res.status !== 404 && res.status !== 410) return false;
+  const xcache = res.headers.get("x-cache") || "";
+  const server = res.headers.get("server") || "";
+  if (!/error from cloudfront/i.test(xcache) || !/amazons3/i.test(server)) return false;
+  if (res.bodyUsed || res.headers.get("content-length") === "0") return true;
+  try {
+    const body = await res.text();
+    return !body || /<Code>NoSuchKey<\/Code>|<Code>NotFound<\/Code>/.test(body);
+  } catch {
+    return true;
+  }
+}
+
 function classify(result) {
+  if (result.cdnBlock) return "warn";
   if (result.error) {
     if (/timeout/i.test(result.error)) return "warn";
     if (/ENOTFOUND|EAI_AGAIN|getaddrinfo|DNS/i.test(result.error)) return "fail";
@@ -210,7 +235,7 @@ function printGroup(label, list, suggest = false) {
   if (!list.length) return;
   console.log(`\n=== ${label} (${list.length}) ===`);
   for (const o of list) {
-    const status = o.error ? o.error : `HTTP ${o.status}`;
+    const status = o.error ? o.error : `HTTP ${o.status}${o.cdnBlock ? " (CDN block, not the site's own 404)" : ""}`;
     console.log(`${status}\t${o.url}`);
     if (suggest) console.log(`    ${nextStep(o)}`);
     for (const ref of (refs.get(o.url) || []).slice(0, 3)) {
@@ -249,4 +274,4 @@ console.log("\nSource health: OK (warnings allowed)");
 process.exit(0);
 }
 
-export { isRemovedUrl, findWayback, nextStep };
+export { isRemovedUrl, findWayback, nextStep, isCdnBlock404, classify };

@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-07-22
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/lauren-stevenson"
-        title: "Lauren Stevenson: Candidate for Sandringham"
+        url: https://web.archive.org/web/20261123072010/https://www.victoriansocialists.org.au/candidates/lauren-stevenson
+        title: "Lauren Stevenson: Candidate for Sandringham (archived 23 Nov 2026)"
         publisher: Victorian Socialists
         accessed: 2026-07-22
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
         member for Sandringham District; STEVENSON, Lauren contested and was
         not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/lauren-stevenson
+    - url: https://web.archive.org/web/20261123072010/https://www.victoriansocialists.org.au/candidates/lauren-stevenson
       kind: party-profile

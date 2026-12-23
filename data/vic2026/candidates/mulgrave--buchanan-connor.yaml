@@ -11,8 +11,8 @@ candidate:
     - status: endorsed
       date: 2026-06-01
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/connor-buchanan"
-        title: Connor Buchanan – Victorian Socialists
+        url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/connor-buchanan
+        title: "Connor Buchanan – Victorian Socialists (archived 11 Aug 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-06-01
     - status: nominated
@@ -44,5 +44,5 @@ candidate:
       note: VEC district results page lists TRAN, Charles Liberal as the elected member for Mulgrave
         District; BUCHANAN, Connor contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/connor-buchanan
+    - url: https://web.archive.org/web/20260811012905/https://www.victoriansocialists.org.au/candidates/connor-buchanan
       kind: party-profile

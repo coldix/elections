@@ -8,8 +8,8 @@ candidate:
     - status: endorsed
       date: 2026-10-12
       source:
-        url: "https://www.victoriansocialists.org.au/candidates/dylan-little"
-        title: Dylan Little – Victorian Socialists
+        url: https://web.archive.org/web/20261123110303/https://www.victoriansocialists.org.au/candidates/dylan-little
+        title: "Dylan Little – Victorian Socialists (archived 23 Nov 2026)"
         publisher: www.victoriansocialists.org.au
         accessed: 2026-10-12
     - status: nominated
@@ -41,5 +41,5 @@ candidate:
       note: VEC district results page lists MCLEISH, Cindy Liberal as the elected member for Eildon
         District; LITTLE, Dylan contested and was not elected.
   links:
-    - url: https://www.victoriansocialists.org.au/candidates/dylan-little
+    - url: https://web.archive.org/web/20261123110303/https://www.victoriansocialists.org.au/candidates/dylan-little
       kind: party-profile

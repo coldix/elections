@@ -196,6 +196,10 @@ checks HTTP reachability.
 - **FAIL** (exit 1): clear dead links (404, 410, DNS failure).
 - **WARN** (exit 0): 401/403/429/timeouts — often bot-blocking, not proof the
   source is gone. Re-check in a browser; prefer archive URLs when paywalled.
+- **WARN** (exit 0): a 404 that CloudFront served from Amazon S3 rather than
+  the site itself. Since mid December 2026 aec.gov.au answers GitHub-hosted
+  runners this way for every page, including its home page, while the same
+  URLs load normally elsewhere.
 
 Weekly Action: `.github/workflows/source-health.yml` (Mondays UTC + manual
 `workflow_dispatch`). Red check = fix or archive the source; do not ignore
